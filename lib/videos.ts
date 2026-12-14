@@ -145,6 +145,17 @@ export function articleHtml(v: Video): string {
   return marked.parse(readFileSync(file, 'utf8'), { async: false, gfm: true, renderer }) as string;
 }
 
+/** Splits article HTML into its first paragraph (always shown) and the rest (behind
+ *  "Continue reading"), with the rest's reading time in minutes. */
+export function splitArticle(html: string): { lead: string; rest: string; minutes: number } {
+  const end = html.indexOf('</p>');
+  if (end < 0) return { lead: html, rest: '', minutes: 0 };
+  const lead = html.slice(0, end + 4);
+  const rest = html.slice(end + 4).trim();
+  const words = rest.replace(/<[^>]+>/g, ' ').split(/\s+/).filter(Boolean).length;
+  return { lead, rest, minutes: rest ? Math.max(1, Math.round(words / 230)) : 0 };
+}
+
 /** The research behind the video (content/videos/<slug>.research.md) as HTML, or ''. */
 export function researchHtml(v: Video): string {
   const file = join(CONTENT_DIR, `${v.slug}.research.md`);

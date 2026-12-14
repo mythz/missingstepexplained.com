@@ -6,6 +6,7 @@ import '@fontsource-variable/inter';
 import '@fontsource-variable/montserrat';
 import { SiteHeader } from '../components/site-header';
 import { SiteFooter } from '../components/site-footer';
+import { Analytics } from '../components/analytics';
 import { channel } from '../content/channel';
 import { asset } from '../lib/paths';
 import { site } from '../lib/site';
@@ -32,6 +33,6 @@ export default function RootLayout({ children }: { children: ReactNode }) {
     <body><ThemeProvider defaultTheme="dark">
       <a className="skip-link" href="#main">Skip to content</a>
       <SiteHeader /><main id="main" tabIndex={-1}>{children}</main><SiteFooter />
-    </ThemeProvider></body>
+    </ThemeProvider><Analytics /></body>
   </html>;
 }

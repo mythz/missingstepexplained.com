@@ -6,7 +6,7 @@ import { series, seriesById } from '../content/series.ts';
 import { isoDuration, longDate, timestamp } from '../lib/format.ts';
 import { jsonLd } from '../lib/structured-data.ts';
 import { isPublished, nextPublishTime, previewUnpublished } from '../lib/visibility.ts';
-import { CONTENT_DIR, validateVideo } from '../lib/videos.ts';
+import { CONTENT_DIR, splitArticle, validateVideo } from '../lib/videos.ts';
 
 const NOW = Date.parse('2026-12-14T12:00:00Z');
 const base = {
@@ -86,4 +86,13 @@ test('inline JSON-LD escapes closing script content without changing values', ()
   const encoded = jsonLd(value);
   assert.ok(!encoded.includes('<'), 'JSON-LD must escape <');
   assert.deepEqual(JSON.parse(encoded), value);
+});
+
+test('article splits into the first paragraph and the rest, with a reading time', () => {
+  const rest = `<h2>More</h2><p>${'word '.repeat(460)}</p>`;
+  const parts = splitArticle(`<p>First <a href="x">paragraph</a>.</p>\n${rest}`);
+  assert.equal(parts.lead, '<p>First <a href="x">paragraph</a>.</p>');
+  assert.equal(parts.rest, rest);
+  assert.equal(parts.minutes, 2);
+  assert.deepEqual(splitArticle('<p>Only one.</p>'), { lead: '<p>Only one.</p>', rest: '', minutes: 0 });
 });

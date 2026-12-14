@@ -13,7 +13,7 @@ import { longDate, minutes, timestamp } from '../../../lib/format';
 import { absoluteUrl } from '../../../lib/paths';
 import { videoStructuredData } from '../../../lib/structured-data';
 import {
-  articleHtml, researchHtml, getVideo, isPreview, isVisible, mediaUrl, neighbours, publishedVideos, relatedVideos, videoDate,
+  articleHtml, researchHtml, splitArticle, getVideo, isPreview, isVisible, mediaUrl, neighbours, publishedVideos, relatedVideos, videoDate,
 } from '../../../lib/videos';
 
 type Props = { params: Promise<{ slug: string }> };
@@ -59,7 +59,7 @@ export default async function VideoPage({ params }: Props) {
   const video = getVideo((await params).slug);
   if (!video?.videoId) notFound();
   const s = seriesById(video.series);
-  const article = articleHtml(video);
+  const article = splitArticle(articleHtml(video));
   const research = researchHtml(video);
   const { older, newer } = neighbours(video);
   const related = relatedVideos(video, 3).filter(v => v.slug !== older?.slug && v.slug !== newer?.slug);
@@ -115,11 +115,6 @@ export default async function VideoPage({ params }: Props) {
           </details>
         </section> : null}
 
-        {article ? <section aria-labelledby="story">
-          <h2 id="story" className="text-3xl font-extrabold">The full story</h2>
-          <div className="prose-article mt-6" dangerouslySetInnerHTML={{ __html: article }} />
-        </section> : null}
-
         {video.takeaway ? <section className="panel p-6" aria-labelledby="takeaway">
           <p id="takeaway" className="eyebrow">The takeaway</p>
           <p className="mt-3 text-lg font-semibold">{video.takeaway}</p>
@@ -134,6 +129,19 @@ export default async function VideoPage({ params }: Props) {
               {f.source ? <a href={f.source} className="mt-3 inline-block text-xs text-faint hover:text-amber-ink" rel="noopener">Source</a> : null}
             </li>)}
           </ol>
+        </section> : null}
+
+        {article.lead ? <section aria-labelledby="story">
+          <h2 id="story" className="text-2xl font-extrabold">The full story</h2>
+          <div className="prose-article mt-6" dangerouslySetInnerHTML={{ __html: article.lead }} />
+          {article.rest ? <details className="story-more mt-6">
+            <summary className="story-more-button">
+              <span>Continue reading</span>
+              <span className="text-sm font-medium text-muted">{article.minutes} min read</span>
+              <svg aria-hidden="true" viewBox="0 0 20 20" className="h-4 w-4"><path d="M5 7.5l5 5 5-5" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" /></svg>
+            </summary>
+            <div className="prose-article story-more-body" dangerouslySetInnerHTML={{ __html: article.rest }} />
+          </details> : null}
         </section> : null}
 
         {video.transcript.length ? <section aria-labelledby="transcript">
@@ -157,7 +165,9 @@ export default async function VideoPage({ params }: Props) {
             <summary className="flex cursor-pointer list-none items-center justify-between gap-4">
               <span>
                 <h2 id="research" className="text-xl font-extrabold">The research behind this video</h2>
-                <span className="mt-1 block text-sm text-muted">The full research report, its citations, and how each fact was checked.</span>
+                <span className="mt-1 block text-sm text-muted">{/^<h2[^>]*>How we checked it/.test(research.trimStart())
+                  ? 'Each fact in the video, and the source it was checked against.'
+                  : 'The full research report, its citations, and how each fact was checked.'}</span>
               </span>
               <span className="shrink-0 text-sm font-semibold text-amber-ink group-open:hidden">Show</span>
               <span className="hidden shrink-0 text-sm font-semibold text-amber-ink group-open:inline">Hide</span>

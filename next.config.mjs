@@ -17,6 +17,7 @@ const nextConfig = {
     NEXT_PUBLIC_SITE_DESCRIPTION: site.description,
     NEXT_PUBLIC_SITE_DOMAIN: site.domain,
     NEXT_PUBLIC_SITE_TIME_ZONE: site.timeZone,
+    NEXT_PUBLIC_GA_ID: site.gaId,
     NEXT_PUBLIC_SITE_URL: site.siteUrl,
     NEXT_PUBLIC_BASE_PATH: site.basePath,
     JAMSTACKS_SITE: site.siteId,

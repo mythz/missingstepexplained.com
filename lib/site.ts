@@ -6,6 +6,8 @@ export const site = {
   domain: process.env.NEXT_PUBLIC_SITE_DOMAIN ?? '',
   /** IANA time zone for opening hours (site.config.json `timeZone`), or '' when not set. */
   timeZone: process.env.NEXT_PUBLIC_SITE_TIME_ZONE ?? '',
+  /** Google tag (site.config.json `googleTagId`): a GTM-... container or G-... GA4 ID, or ''. */
+  gaId: process.env.NEXT_PUBLIC_GA_ID ?? '',
   /** Absolute deployed URL including any base path, or '' when unknown at build time. */
   url: process.env.NEXT_PUBLIC_SITE_URL ?? '',
   basePath: process.env.NEXT_PUBLIC_BASE_PATH ?? '',

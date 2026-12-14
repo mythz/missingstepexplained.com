@@ -142,6 +142,20 @@
   .reveal .reveal-body { animation: reveal-in .6s ease-out; }
   .reveal[open] .reveal-hint { display: none; }
 
+  /* "Continue reading" (details/summary: works without JavaScript; the text stays indexable). */
+  .story-more summary { list-style: none; }
+  .story-more summary::-webkit-details-marker { display: none; }
+  .story-more-button {
+    display: inline-flex; align-items: center; gap: .75rem; cursor: pointer;
+    padding: .8rem 1.25rem; border-radius: .75rem; border: 1.5px dashed var(--amber);
+    color: var(--amber-ink); font-weight: 700; transition: background-color .2s, box-shadow .2s;
+  }
+  .story-more-button:hover, .story-more-button:focus-visible {
+    background: color-mix(in srgb, var(--amber) 12%, transparent); box-shadow: 0 0 24px -6px var(--amber-glow);
+  }
+  .story-more[open] > summary { display: none; }
+  .story-more[open] > .story-more-body { animation: reveal-in .6s ease-out; }
+
   .prose-article { font-size: 1.08rem; line-height: 1.8; color: var(--text); }
   .prose-article > * + * { margin-top: 1.1em; }
   .prose-article h2 { font-size: 1.6rem; margin-top: 2em; }

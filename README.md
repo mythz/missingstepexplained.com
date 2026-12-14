@@ -72,3 +72,10 @@ of the logo's missing step; Montserrat and Inter (self-hosted, OFL). Dark by def
 `.github/workflows/pages.yml` tests, typechecks, builds and deploys on every push to `main`,
 hourly, and on manual dispatch. The custom domain `missingstepexplained.com` is set in
 `site.config.json` (and as the Pages custom domain in the repository settings).
+
+## Analytics
+
+`googleTagId` in `site.config.json` sets the Google tag: a GA4 measurement ID (`G-…`, sent
+straight to Google Analytics) or a Tag Manager container (`GTM-…`, with GA4 configured inside
+the container). Leave it empty to turn analytics off. It loads only in production builds, never
+in `npm run dev`.
