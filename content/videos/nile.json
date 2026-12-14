@@ -6,10 +6,10 @@
   "publishedAt": "2026-12-12T17:00:08Z",
   "title": "How the Nile Crosses the Sahara Without Drying Up",
   "series": "impossible-places",
-  "summary": "For almost 2,700 km the Nile crosses the Sahara without a single tributary, through country that gets almost no rain at all. It should shrink to nothing. It doesn't. We fly the whole river, in 3D and in real satellite imagery, from Lake Victoria to the Mediterranean, to find out why: the swamp that drinks half its water, the highlands that really feed it, the bend that turns it backwards, and the dam that stores its flood.",
+  "summary": "The Nile crosses almost 2,700 km of the Sahara without a single tributary. It survives because its real water comes from the Ethiopian monsoon, and a lake in the desert stores that flood.",
   "hook": "For almost 2,700 km the Nile crosses the Sahara without a single tributary, through country that gets almost no rain at all. It should shrink to nothing. Why doesn't it?",
   "missingStep": "The water doesn't come from where most people think. Lake Victoria's White Nile loses about half its flow in the Sudd swamp. The river survives the desert because the Ethiopian monsoon floods the Blue Nile and Atbara every summer, supplying about 85% of the water that reaches Egypt, and Lake Nasser now stores that flood and releases it through the year.",
-  "takeaway": "",
+  "takeaway": "A desert river lives on water from somewhere else: the Nile is a delivery system for the rain of the Ethiopian mountains.",
   "durationS": 537,
   "tags": [
     "Nile",
@@ -90,7 +90,36 @@
   "chaptersAreMoments": false,
   "thumbnail": "thumb.webp",
   "ogImage": "og.jpg",
-  "keyFacts": [],
+  "keyFacts": [
+    {
+      "text": "North of the Atbara, the Nile flows almost 2,700 km to the sea without receiving a single tributary.",
+      "source": "https://en.wikipedia.org/wiki/Atbarah_River"
+    },
+    {
+      "text": "About half of the White Nile's flow into the Sudd swamp, around 16 km³ a year, never comes out.",
+      "source": "https://ui.adsabs.harvard.edu/abs/2014WetEM..22..191M/abstract"
+    },
+    {
+      "text": "The Blue Nile alone supplies about 60% of the water reaching Aswan; the Ethiopian rivers together about 85%.",
+      "source": "https://nilebasin.org/sites/default/files/2023-09/Water_Atlas_Main_Nile.pdf"
+    },
+    {
+      "text": "In April and May, the White Nile supplies more than 80% of the main Nile's flow.",
+      "source": "https://www.britannica.com/place/Nile-River/Climate-and-hydrology"
+    },
+    {
+      "text": "Lake Nasser can hold about 162 km³, close to two years of the river's average flow at Aswan.",
+      "source": "https://wldb.ilec.or.jp/Lake/AFR-19"
+    },
+    {
+      "text": "Lake Nasser loses 10 to 16 km³ of water a year to evaporation, about a sixth of the river.",
+      "source": "https://mdpi.com/2073-4441/13/6/769"
+    },
+    {
+      "text": "About 95% of Egyptians live along the Nile valley and delta, on roughly 5% of the land.",
+      "source": "https://www.cia.gov/the-world-factbook/about/archives/2022/countries/egypt"
+    }
+  ],
   "sources": [
     {
       "url": "https://en.wikipedia.org/wiki/Murchison_Falls",
@@ -235,10 +264,10 @@
   ],
   "credits": [
     "NASA Blue Marble Next Generation (NASA Earth Observatory / GIBS), public domain",
-    "Borders, rivers and places: Natural Earth (public domain), naturalearthdata.com",
+    "Borders, rivers and places: Natural Earth (public domain)",
     "Night lights: NASA Black Marble 2016 (NASA Earth Observatory / GIBS), public domain",
-    "Sentinel-2 cloudless – https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016), CC BY 4.0",
-    "Elevation: AWS Terrain Tiles (Mapzen/Tilezen) from SRTM, GMTED2010, ETOPO1 (public domain) and regional sources listed at github.com/tilezen/joerd/blob/master/docs/attribution.md",
+    "Sentinel-2 cloudless by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016), CC BY 4.0",
+    "Elevation: AWS Terrain Tiles (Mapzen/Tilezen) from SRTM, GMTED2010, ETOPO1 (public domain) and regional sources",
     "Relief basemap rendered by the channel from NASA Blue Marble imagery (public domain) and SRTM/GMTED/ETOPO1 elevation via AWS Terrain Tiles",
     "Dror Feitelson, CC BY-SA 3.0",
     "Sjoerdug, CC BY-SA 4.0",
@@ -260,8 +289,8 @@
     "NASA, public domain",
     "CSU/CIRA & NOAA/NESDIS, public domain"
   ],
-  "hasArticle": false,
-  "hasResearch": false,
+  "hasArticle": true,
+  "hasResearch": true,
   "transcript": [
     {
       "t": 0,
@@ -324,5 +353,5 @@
       "text": "The Nile isn't really a river of the desert. It's a delivery system, carrying the rain of the mountains into one of the driest places on Earth. Next, we fly the wall that splits a continent: the Andes, with the driest desert on Earth on one side, and the greatest rainforest on the other."
     }
   ],
-  "exportedAt": "2026-12-14T02:27:04+00:00"
+  "exportedAt": "2026-12-14T03:09:27+00:00"
 }

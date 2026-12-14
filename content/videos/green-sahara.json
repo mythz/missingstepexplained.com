@@ -6,11 +6,11 @@
   "publishedAt": "2026-12-13T17:00:06Z",
   "title": "Why the Sahara Turns Green Every 20,000 Years",
   "series": "impossible-places",
-  "summary": "The Sahara hasn't always been a desert: about every 20,000 years it turns into a savanna of lakes, rivers, hippos and crocodiles, more than 230 times in the last 8 million years. Why? A slow wobble in Earth's axis nudges the African monsoon north, but on its own it is far too weak. The missing step: once the land turns green, it makes its own rain.",
+  "summary": "The Sahara turns into a savanna of lakes and grassland about every 21,000 years. A wobble in Earth's orbit starts it; the land itself does the rest.",
   "hook": "Seven thousand years ago people fished for metre-long Nile perch and hunted hippos in what is now the emptiest part of the Sahara. How does the world's largest hot desert turn into grassland, and back again, without anyone touching it?",
   "missingStep": "The wobble of Earth's axis only moves sunlight around the calendar: about 7% more in the northern summer, the same total over the year. On its own that is far too small to green a desert. The missing step: once the land turns green, it makes its own rain. Darker plants absorb more heat, wet soil and lakes feed water back into the air, and the dust clears; each of those pulls the monsoon further north. A small push gets amplified into a flip, and the same amplifier makes the flip back sudden.",
-  "takeaway": "",
-  "durationS": 483,
+  "takeaway": "A small, slow push can flip a whole landscape when the land amplifies it: green ground makes its own rain, and bare ground stops it.",
+  "durationS": 484,
   "tags": [
     "Sahara",
     "Green Sahara",
@@ -100,7 +100,36 @@
   "chaptersAreMoments": false,
   "thumbnail": "thumb.webp",
   "ogImage": "og.jpg",
-  "keyFacts": [],
+  "keyFacts": [
+    {
+      "text": "During the last green Sahara, the western Sahara got about 640 mm of rain a year, roughly ten times today's.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5242556/"
+    },
+    {
+      "text": "Lake Mega-Chad covered about 361,000 km², roughly the size of Germany, and was up to about 160 m deep.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4507243/"
+    },
+    {
+      "text": "The Sahara has had more than 230 green periods in the last 8 million years.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3797788/"
+    },
+    {
+      "text": "Green phases recur roughly every 21,000 years, the beat of Earth's orbital precession.",
+      "source": "https://www.nature.com/articles/s41467-023-41219-4"
+    },
+    {
+      "text": "At 20°N, July sunlight 10,000 years ago was only about 7.5% stronger than today, and the yearly total was almost unchanged.",
+      "source": "https://cimss.ssec.wisc.edu/climatechange/observations/lesson6/slides/content.html"
+    },
+    {
+      "text": "Losing the dust pushed the monsoon's northern edge about 500 km further north than vegetation alone.",
+      "source": "https://ui.adsabs.harvard.edu/abs/2016E&PSL.434..298P"
+    },
+    {
+      "text": "Dust off Mauritania stayed low from about 14,800 to 5,500 years ago: the most recent green Sahara.",
+      "source": "https://www.whoi.edu/cms/files/demenocal00qsr_219404.pdf"
+    }
+  ],
   "sources": [
     {
       "url": "https://news.uchicago.edu/story/stone-age-graveyard-reveals-lifestyles-green-sahara-two-successive-cultures-thrived-lakeside",
@@ -173,10 +202,18 @@
     {
       "url": "https://en.wikipedia.org/wiki/Sahara",
       "label": "Wikipedia: Sahara"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4507243/",
+      "label": "pmc.ncbi.nlm.nih.gov: PMC4507243"
+    },
+    {
+      "url": "https://cimss.ssec.wisc.edu/climatechange/observations/lesson6/slides/content.html",
+      "label": "cimss.ssec.wisc.edu: content"
     }
   ],
   "credits": [],
-  "hasArticle": false,
+  "hasArticle": true,
   "hasResearch": false,
   "transcript": [
     {
@@ -232,5 +269,5 @@
       "text": "Looking at a map of North Africa today, you see an unmoving wasteland. You are actually looking at one phase of a slow pulse, a landscape breathing in and out. Every desert is a question of timing. To see where the people of the green Sahara survived, click here to see how the Nile crosses the desert without drying up."
     }
   ],
-  "exportedAt": "2026-12-14T02:27:04+00:00"
+  "exportedAt": "2026-12-14T03:09:27+00:00"
 }

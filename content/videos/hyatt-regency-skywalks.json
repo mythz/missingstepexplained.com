@@ -6,10 +6,10 @@
   "publishedAt": "2026-12-12T13:30:03Z",
   "title": "Why Moving One Rod 4 Inches Collapsed Two Skywalks",
   "series": "why-it-failed",
-  "summary": "At 7:05 PM on July 17, 1981, sixty-four tons of concrete and steel tore loose inside the Kansas City Hyatt Regency atrium in under two seconds. The steel wasn't defective. The entire collapse came down to moving one steel rod four inches to the side.",
+  "summary": "In 1981 two suspended walkways fell inside the Kansas City Hyatt Regency, killing 114 people. The steel was sound. A small change from one hanger rod to two doubled the load on a connection that was already too weak.",
   "hook": "On the evening of July 17, 1981, two suspended walkways tore loose inside the Kansas City Hyatt Regency atrium in under two seconds. The steel wasn't defective. So what brought down sixty-four tons of concrete and steel?",
   "missingStep": "One change made on the way from drawing to fabrication: the single continuous hanger rod was split into two offset rods, moved four inches apart. That one change made the fourth-floor walkway's box-beam connection carry its own load plus the second-floor walkway hanging beneath it, roughly double what it was designed for, and the nut pulled through the beam.",
-  "takeaway": "",
+  "takeaway": "A change that looks harmless on a drawing can reroute the load. Whoever changes the path has to check every connection along it.",
   "durationS": 479,
   "tags": [
     "hyatt regency walkway collapse",
@@ -68,16 +68,50 @@
   "chaptersAreMoments": false,
   "thumbnail": "thumb.webp",
   "ogImage": "og.jpg",
-  "keyFacts": [],
-  "sources": [],
+  "keyFacts": [
+    {
+      "text": "114 people were killed and 216 injured when two walkways fell into the atrium on 17 July 1981.",
+      "source": "https://en.wikipedia.org/wiki/Hyatt_Regency_walkway_collapse"
+    },
+    {
+      "text": "The walkways hung from 1.25-inch (32 mm) steel rods, about 120 ft (37 m) across the atrium.",
+      "source": "https://en.wikipedia.org/wiki/Hyatt_Regency_walkway_collapse"
+    },
+    {
+      "text": "Even the original single-rod connection met only about 60% of the Kansas City building code's minimum.",
+      "source": "https://en.wikipedia.org/wiki/Hyatt_Regency_walkway_collapse"
+    },
+    {
+      "text": "The two-rod change made the fourth-floor beams carry both walkways, doubling the load on each connection.",
+      "source": "https://en.wikipedia.org/wiki/Hyatt_Regency_walkway_collapse"
+    },
+    {
+      "text": "As built, the fourth-floor connections were strong enough for only about 30% of the load they carried.",
+      "source": "https://en.wikipedia.org/wiki/Hyatt_Regency_walkway_collapse"
+    },
+    {
+      "text": "Investigators found the cause in the connection design, not in the quality of the steel or the welds.",
+      "source": "https://www.nist.gov/publications/investigation-kansas-city-hyatt-regency-walkways-collapse-nbs-bss-143"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Hyatt_Regency_walkway_collapse",
+      "label": "Wikipedia: Hyatt Regency walkway collapse"
+    },
+    {
+      "url": "https://www.nist.gov/publications/investigation-kansas-city-hyatt-regency-walkways-collapse-nbs-bss-143",
+      "label": "nist.gov: investigation kansas city hyatt regency walkways collapse nbs bss 143"
+    }
+  ],
   "credits": [
     "National Bureau of Standards (NIST), NBSIR 82-2465: Investigation of the Kansas City Hyatt Regency Walkways Collapse (1982, U.S. Gov Public Domain)",
     "Missouri Board for Architects, Professional Engineers and Land Surveyors (1985)",
     "American Society of Civil Engineers (ASCE) Shop Drawing & Peer Review Guidelines",
     "Archival Figures 5.4, 5.6, 5.7, and 5.30a via U.S. National Archives (NARA / NBS, Public Domain)"
   ],
-  "hasArticle": false,
-  "hasResearch": false,
+  "hasArticle": true,
+  "hasResearch": true,
   "transcript": [
     {
       "t": 0,
@@ -132,5 +166,5 @@
       "text": "It is a legal certification that the load path still works. Today, every structural engineering student studies this four-inch diagram in their very first mechanics class. As the National Bureau of Standards concluded, the collapse was entirely preventable. A single unverified shop drawing change erased the structure's margin of safety. In our next investigation, we travel to the North Sea, where a single missing safety interlock turned nine atmospheres of deep sea pressure into one in a fraction of a second."
     }
   ],
-  "exportedAt": "2026-12-14T02:27:04+00:00"
+  "exportedAt": "2026-12-14T03:09:27+00:00"
 }
