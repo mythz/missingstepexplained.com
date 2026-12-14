@@ -1,0 +1,84 @@
+{
+  "slug": "zipper-slider",
+  "videoId": null,
+  "status": "draft",
+  "publishAt": "2026-12-20T17:00:00Z",
+  "publishedAt": null,
+  "title": "How Does a Zipper Know Which Way to Zip?",
+  "series": "how-it-actually-works",
+  "summary": "A zipper slider joins two rows of teeth in one direction and splits the same seam in the other. The fixed fork inside it makes both movements possible.",
+  "hook": "How can the same tiny slider lock two rows of teeth together and split them apart a second later?",
+  "missingStep": "The slider guides the teeth through a fork. Its outside walls bring the two rows together when you close the zipper. Reverse the motion and the center divider sends the joined rows into separate branches.",
+  "takeaway": "Your hand moves the guide, and the teeth hold the arrangement the guide leaves behind.",
+  "durationS": null,
+  "tags": [],
+  "chapters": [],
+  "chaptersAreMoments": true,
+  "thumbnail": null,
+  "ogImage": null,
+  "keyFacts": [
+    {
+      "text": "YKK divides the ordinary zipper mechanism into three main components: elements, slider and tape.",
+      "source": "https://www.ykk.com/english/ykk/tech/01.html"
+    },
+    {
+      "text": "The operating channel has two branches at one end and a single throat at the other.",
+      "source": "https://patents.google.com/patent/US1219881A/en"
+    },
+    {
+      "text": "A conventional one-way separating zipper uses an insert pin and retainer box with the slider at the bottom.",
+      "source": "https://ykkamericas.com/wp-content/uploads/2021/10/ykk-zipper-instruction-manual-compressed.pdf#page=3"
+    },
+    {
+      "text": "Whitcomb Judson’s shoe-clasp patent US 504,038 was granted August 29, 1893.",
+      "source": "https://patents.google.com/patent/US504038A/en"
+    },
+    {
+      "text": "Gideon Sundback’s separable-fastener patent US 1,219,881 was granted March 20, 1917.",
+      "source": "https://patents.google.com/patent/US1219881A/en"
+    },
+    {
+      "text": "Sundback’s separate slider patent US 1,302,606 was granted May 6, 1919.",
+      "source": "https://patents.google.com/patent/US1302606A/en"
+    },
+    {
+      "text": "A 2026 research team demonstrated a specialized slider that joins three flexible 3D-printed strips into a much stiffer triangular-prism section.",
+      "source": "https://hcie.csail.mit.edu/research/y-zipper/y-zipper.html"
+    },
+    {
+      "text": "In one prototype specimen comparison, the closed triangular section had roughly 160 times the bending rigidity of the open state.",
+      "source": "https://hcie.csail.mit.edu/research/y-zipper/y-zipper.html"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.ykk.com/english/ykk/tech/01.html",
+      "label": "ykk.com"
+    },
+    {
+      "url": "https://patents.google.com/patent/US1219881A/en",
+      "label": "patents.google.com: en"
+    },
+    {
+      "url": "https://ykkamericas.com/wp-content/uploads/2021/10/ykk-zipper-instruction-manual-compressed.pdf#page=3",
+      "label": "ykkamericas.com: ykk zipper instruction manual compressed"
+    },
+    {
+      "url": "https://patents.google.com/patent/US504038A/en",
+      "label": "patents.google.com: en"
+    },
+    {
+      "url": "https://patents.google.com/patent/US1302606A/en",
+      "label": "patents.google.com: en"
+    },
+    {
+      "url": "https://hcie.csail.mit.edu/research/y-zipper/y-zipper.html",
+      "label": "hcie.csail.mit.edu: y zipper"
+    }
+  ],
+  "credits": [],
+  "hasArticle": true,
+  "hasResearch": true,
+  "transcript": [],
+  "exportedAt": "2026-12-14T06:01:17+00:00"
+}

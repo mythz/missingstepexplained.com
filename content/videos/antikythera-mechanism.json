@@ -1,0 +1,136 @@
+{
+  "slug": "antikythera-mechanism",
+  "videoId": "FRPv6uG2o8Y",
+  "status": "scheduled",
+  "publishAt": "2026-12-20T17:00:00Z",
+  "publishedAt": "2026-12-14T01:05:05Z",
+  "title": "How the Antikythera mechanism computed the sky",
+  "series": "curiosities",
+  "summary": "The Antikythera mechanism, raised from a shipwreck in 1901, used hand-cut bronze gears to predict eclipses over 2,000 years ago. It worked because Babylonian astronomers had already turned the sky into whole-number ratios, and a gear train is a chain of fractions.",
+  "hook": "In 1901 sponge divers pulled a lump of corroded bronze from a Roman-era shipwreck. Inside it were gears, cut by hand more than 2,000 years ago, and nothing that complex appears again for roughly 1,400 to 1,500 years. How could anyone in the ancient world build a machine that predicted eclipses, and what exactly was it computing?",
+  "missingStep": "A gear is a fraction you can turn, and the ancient world had already turned the sky into fractions. Babylonian astronomers had reduced the Moon and Sun to whole-number cycles, such as 19 years = 235 lunar months and 223 months = one eclipse cycle. Mesh two gears and their tooth counts multiply as a ratio, so the designer only had to cut those numbers into teeth. That's why it has a 223-tooth gear.",
+  "takeaway": "A gear is a fraction you can turn: once the sky was written as whole-number cycles, it could be cut into bronze teeth.",
+  "durationS": 329,
+  "tags": [
+    "How the Antikythera mechanism computed the sky",
+    "science explained",
+    "explainer",
+    "The Missing Step"
+  ],
+  "chapters": [
+    {
+      "t": 19,
+      "title": null,
+      "image": "ch-01.webp"
+    },
+    {
+      "t": 63,
+      "title": null,
+      "image": "ch-02.webp"
+    },
+    {
+      "t": 111,
+      "title": null,
+      "image": "ch-03.webp"
+    },
+    {
+      "t": 159,
+      "title": null,
+      "image": "ch-04.webp"
+    },
+    {
+      "t": 207,
+      "title": null,
+      "image": "ch-05.webp"
+    },
+    {
+      "t": 255,
+      "title": null,
+      "image": "ch-06.webp"
+    }
+  ],
+  "chaptersAreMoments": true,
+  "thumbnail": "thumb.webp",
+  "ogImage": "og.jpg",
+  "keyFacts": [
+    {
+      "text": "82 fragments survive, about a third of the machine, with 30 bronze gears.",
+      "source": "https://en.wikipedia.org/wiki/Antikythera_mechanism"
+    },
+    {
+      "text": "The wreck that held it is dated to roughly 70 to 60 BC.",
+      "source": "https://en.wikipedia.org/wiki/Antikythera_wreck"
+    },
+    {
+      "text": "19 years contain almost exactly 235 lunar months, a difference of about two hours.",
+      "source": "https://en.wikipedia.org/wiki/Metonic_cycle"
+    },
+    {
+      "text": "Eclipses repeat after 223 months, and the mechanism has a 223-tooth gear.",
+      "source": "https://en.wikipedia.org/wiki/Saros_(astronomy)"
+    },
+    {
+      "text": "Its Moon gears multiply out to exactly 254/19: the Moon's 254 laps of the sky in 19 years.",
+      "source": "https://doi.org/10.1038/s41598-021-84310-w"
+    },
+    {
+      "text": "Its pin-and-slot gearing, riding on a turning gear, is the earliest known epicyclic gearing.",
+      "source": "https://en.wikipedia.org/wiki/Antikythera_mechanism"
+    },
+    {
+      "text": "Inscriptions read in 2016 give Venus as 289 cycles in 462 years: accurate, and built from small factors.",
+      "source": "https://doi.org/10.1038/s41598-021-84310-w"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Antikythera_wreck",
+      "label": "Wikipedia: Antikythera wreck"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Antikythera_mechanism",
+      "label": "Wikipedia: Antikythera mechanism"
+    },
+    {
+      "url": "https://doi.org/10.1038/s41598-021-84310-w",
+      "label": "doi.org: s41598 021 84310 w"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Derek_J._de_Solla_Price",
+      "label": "Wikipedia: Derek J. de Solla Price"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Metonic_cycle",
+      "label": "Wikipedia: Metonic cycle"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Saros_(astronomy",
+      "label": "Wikipedia: Saros (astronomy"
+    },
+    {
+      "url": "https://arxiv.org/abs/2504.00327",
+      "label": "arxiv.org"
+    },
+    {
+      "url": "https://en.wikisource.org/wiki/Cicero%27s_Tusculan_Disputations/On_the_Commonwealth/Book_1",
+      "label": "en.wikisource.org: Book 1"
+    },
+    {
+      "url": "https://en.wikisource.org/wiki/Cicero%27s_Tusculan_Disputations/On_the_Nature_of_the_Gods/Book_2",
+      "label": "en.wikisource.org: Book 2"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Astronomical_clock",
+      "label": "Wikipedia: Astronomical clock"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Saros_(astronomy)",
+      "label": "Wikipedia: Saros (astronomy)"
+    }
+  ],
+  "credits": [],
+  "hasArticle": true,
+  "hasResearch": false,
+  "transcript": [],
+  "exportedAt": "2026-12-14T03:09:27+00:00"
+}

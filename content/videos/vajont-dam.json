@@ -1,0 +1,94 @@
+{
+  "slug": "vajont-dam",
+  "videoId": null,
+  "status": "draft",
+  "publishAt": "2026-12-27T17:00:00Z",
+  "publishedAt": null,
+  "title": "Why the Dam Didn't Break — And Still Wiped Out a Town",
+  "series": "why-it-failed",
+  "summary": "In 1963, a massive wave from the Vajont Reservoir wiped out Longarone in four minutes while the 261.6-meter concrete arch dam stood completely intact. Pressurized groundwater inside thin smectite clay seams floated a mountainside off its base and dropped its sliding friction toward zero.",
+  "hook": "At 10:39 PM on October 9, 1963, a 70-meter wall of water erased an Italian valley town in four minutes — yet the world's tallest thin concrete arch dam stood right above the ruins without a single structural crack. If the dam didn't break, what unleashed the megatsunami?",
+  "missingStep": "Raising the reservoir injected pressurized water into thin buried seams of smectite clay inside Monte Toc, lifting part of the mountain's weight off its frictional grip by Terzaghi's principle of effective stress. Once brittle rock bridges snapped and slip speed crossed a few centimeters per second, wet smectite velocity-weakening plunged basal friction toward zero, launching 260 to 270 million cubic meters of limestone into the lake in under 45 seconds.",
+  "takeaway": "A structure can be an engineering masterpiece and still trigger a catastrophe if the living geology around it is treated as a passive container.",
+  "durationS": null,
+  "tags": [
+    "Vajont Dam",
+    "Vajont disaster",
+    "engineering disaster",
+    "geotechnical engineering",
+    "megatsunami",
+    "Longarone",
+    "pore water pressure",
+    "Why It Failed",
+    "The Missing Step"
+  ],
+  "chapters": [],
+  "chaptersAreMoments": true,
+  "thumbnail": null,
+  "ogImage": null,
+  "keyFacts": [
+    {
+      "text": "The double-curved thin concrete Vajont Dam stood 261.60 meters tall with a crest just 3.40 meters thick (a 77-to-1 slenderness ratio) and survived five to eight times its design load without structural cracking.",
+      "source": "https://damfailures.org/case-study/vajont-dam-italy-1963"
+    },
+    {
+      "text": "Thin clay seams 0.5 to 17.5 centimeters thick inside Monte Toc contained 60 to 70 percent smectite clay with residual friction angles of only 8 to 12 degrees.",
+      "source": "http://people.3sr-grenoble.fr/users/bloret/enseee/ai/vaiont/Genevois-Ghirotti-2005.pdf"
+    },
+    {
+      "text": "Coupled seepage modeling shows reservoir filling cut Monte Toc's Factor of Safety by up to 12 percent, while heavy autumn 1963 rainfall added a 3 to 4 percent drop.",
+      "source": "https://www.researchgate.net/publication/257035072_Influence_of_filling-drawdown_cycles_of_the_Vajont_reservoir_on_Mt_Toc_slope_stability"
+    },
+    {
+      "text": "Inverse-velocity analysis of the final 60 days of slope creep fits a straight line (correlation 0.99), showing the collapse date could have been forecast roughly 30 days in advance.",
+      "source": "http://www.fchiarelli.it/vajont/petley_geomorphology.pdf"
+    },
+    {
+      "text": "High-velocity rotary shear tests on wet Vajont smectite gouge show friction falling from 0.17 at slow creep toward zero above 0.70 meters per second.",
+      "source": "https://www.researchgate.net/publication/236585675_Low-_to_high-velocity_frictional_properties_of_the_clay-rich_gouges_from_the_slipping_zone_of_the_1963_Vaiont_slide_northern_Italy_vol_116_B11298_2011"
+    },
+    {
+      "text": "About 50 million cubic meters of water was displaced into two opposing 25-million-cubic-meter surges: opposite-slope run-up reached 245 to 260 meters above the lake near Casso, 100 to 150 meters topped the dam crest, and a 70-meter floodwall reached Longarone in four minutes.",
+      "source": "https://www.aria.developpement-durable.gouv.fr/fiche_detaillee/23607_en/?lang=en"
+    },
+    {
+      "text": "Official judicial and national research registries record 1,910 to 1,917 victims, and Italy's Supreme Court of Cassation ruled in March 1971 that both the landslide and flood were legally foreseeable.",
+      "source": "https://www.unesco.org/en/memory-world/criminal-proceedings-vajont-dam-disaster"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://damfailures.org/case-study/vajont-dam-italy-1963",
+      "label": "damfailures.org: vajont dam italy 1963"
+    },
+    {
+      "url": "http://people.3sr-grenoble.fr/users/bloret/enseee/ai/vaiont/Genevois-Ghirotti-2005.pdf",
+      "label": "people.3sr-grenoble.fr: Genevois Ghirotti 2005"
+    },
+    {
+      "url": "https://www.researchgate.net/publication/257035072_Influence_of_filling-drawdown_cycles_of_the_Vajont_reservoir_on_Mt_Toc_slope_stability",
+      "label": "researchgate.net"
+    },
+    {
+      "url": "http://www.fchiarelli.it/vajont/petley_geomorphology.pdf",
+      "label": "fchiarelli.it: petley geomorphology"
+    },
+    {
+      "url": "https://www.researchgate.net/publication/236585675_Low-_to_high-velocity_frictional_properties_of_the_clay-rich_gouges_from_the_slipping_zone_of_the_1963_Vaiont_slide_northern_Italy_vol_116_B11298_2011",
+      "label": "researchgate.net"
+    },
+    {
+      "url": "https://www.aria.developpement-durable.gouv.fr/fiche_detaillee/23607_en/?lang=en",
+      "label": "aria.developpement-durable.gouv.fr: 23607 en"
+    },
+    {
+      "url": "https://www.unesco.org/en/memory-world/criminal-proceedings-vajont-dam-disaster",
+      "label": "unesco.org: criminal proceedings vajont dam disaster"
+    }
+  ],
+  "credits": [],
+  "hasArticle": true,
+  "hasResearch": true,
+  "transcript": [],
+  "exportedAt": "2026-12-14T04:26:55+00:00"
+}

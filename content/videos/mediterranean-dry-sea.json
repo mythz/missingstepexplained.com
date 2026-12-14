@@ -1,0 +1,199 @@
+{
+  "slug": "mediterranean-dry-sea",
+  "videoId": "ZMhA1Jn-0u4",
+  "status": "scheduled",
+  "publishAt": "2026-12-15T17:00:00Z",
+  "publishedAt": "2026-12-13T05:16:30Z",
+  "title": "Did the Mediterranean Really Dry Up?",
+  "series": "impossible-places",
+  "summary": "Nearly a million cubic kilometres of salt lie buried under the Mediterranean, far more than one sea could hold. The narrow Atlantic gateway explains it: it kept letting salt in after it stopped letting salt out.",
+  "hook": "How did nearly a million cubic kilometres of evaporite minerals end up buried under a sea full of water?",
+  "missingStep": "The ocean gateway can keep letting salt in after it stops letting enough salt out. Restriction can trap salt before it lowers the sea. When inflow falls below the freshwater deficit, the water level falls too. The same gate controls two budgets.",
+  "takeaway": "A narrowing gateway changes the salt budget before the water budget: a sea can fill with salt while it is still full.",
+  "durationS": 326,
+  "tags": [
+    "Did the Mediterranean Really Dry Up",
+    "Mediterranean",
+    "Atlantic",
+    "science explained",
+    "explainer",
+    "The Missing Step"
+  ],
+  "chapters": [
+    {
+      "t": 0,
+      "title": "Glomar Challenger",
+      "image": "ch-01.webp"
+    },
+    {
+      "t": 20,
+      "title": "A 1970 drillship recovered rock salt",
+      "image": "ch-02.webp"
+    },
+    {
+      "t": 78,
+      "title": "The deposit represents the salt of",
+      "image": "ch-03.webp"
+    },
+    {
+      "t": 103,
+      "title": "Gibraltar today has an upper incoming",
+      "image": "ch-04.webp"
+    },
+    {
+      "t": 177,
+      "title": "A shallow gateway can first interrupt",
+      "image": "ch-05.webp"
+    },
+    {
+      "t": 238,
+      "title": "Fully marine conditions return at about",
+      "image": "ch-06.webp"
+    }
+  ],
+  "chaptersAreMoments": false,
+  "thumbnail": "thumb.webp",
+  "ogImage": "og.jpg",
+  "keyFacts": [
+    {
+      "text": "In 1970, a drill hole west of Sardinia ended in rock salt 364 metres below a seabed almost 2.9 km deep.",
+      "source": "https://deepseadrilling.org/13/volume/dsdp13pt1_14.pdf"
+    },
+    {
+      "text": "The deep salt deposit needed the salt of roughly seven to eight modern Mediterraneans of seawater.",
+      "source": "https://doi.org/10.1016/j.gloplacha.2019.103052"
+    },
+    {
+      "text": "The Messinian Salinity Crisis lasted from about 5.97 to 5.33 million years ago.",
+      "source": "https://www.nature.com/articles/23231"
+    },
+    {
+      "text": "At Gibraltar, Atlantic water flows in on top while saltier Mediterranean water flows out along the bottom.",
+      "source": "https://os.copernicus.org/articles/14/1547/2018/"
+    },
+    {
+      "text": "One chlorine-isotope model has 35,000 years of salt forming under a full eastern sea before it fell.",
+      "source": "https://www.nature.com/articles/s41467-024-53781-6"
+    },
+    {
+      "text": "Estimates of the eastern drawdown range from about 600 metres to around 2 kilometres.",
+      "source": "https://cris.huji.ac.il/en/publications/limited-mediterranean-sea-level-drop-during-the-messinian-salinit/"
+    },
+    {
+      "text": "One flood model has about 90% of the refill arriving within a few months to two years.",
+      "source": "https://www.nature.com/articles/nature08555"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://deepseadrilling.org/13/volume/dsdp13pt1_14.pdf#page=7",
+      "label": "deepseadrilling.org: dsdp13pt1 14"
+    },
+    {
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.667521",
+      "label": "doi.pangaea.de: PANGAEA.667521"
+    },
+    {
+      "url": "https://deepseadrilling.org/13/volume/dsdp13pt2_43.pdf",
+      "label": "deepseadrilling.org: dsdp13pt2 43"
+    },
+    {
+      "url": "https://www.nature.com/articles/s41467-024-53781-6",
+      "label": "nature.com: s41467 024 53781 6"
+    },
+    {
+      "url": "https://doi.org/10.1016/j.gloplacha.2019.103052",
+      "label": "doi.org: j.gloplacha.2019.103052"
+    },
+    {
+      "url": "https://doi.org/10.1029/2010JC006302",
+      "label": "doi.org: 2010JC006302"
+    },
+    {
+      "url": "https://os.copernicus.org/articles/14/1547/2018/",
+      "label": "os.copernicus.org"
+    },
+    {
+      "url": "https://www.nature.com/articles/23231",
+      "label": "nature.com"
+    },
+    {
+      "url": "https://www.highstand.org/erohling/Rohling-papers/Krijgsman_24_NREE.pdf",
+      "label": "highstand.org: Krijgsman 24 NREE"
+    },
+    {
+      "url": "https://research.manchester.ac.uk/en/publications/deep-drawdown-of-the-mediterranean-during-the-messinian-salinity-/",
+      "label": "research.manchester.ac.uk: deep drawdown of the mediterranean during the messinian salinity"
+    },
+    {
+      "url": "https://cris.huji.ac.il/en/publications/limited-mediterranean-sea-level-drop-during-the-messinian-salinit/",
+      "label": "cris.huji.ac.il: limited mediterranean sea level drop during the messinian salinit"
+    },
+    {
+      "url": "https://www.nature.com/articles/nature08555",
+      "label": "nature.com: nature08555"
+    },
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/S0012825219302521",
+      "label": "sciencedirect.com: S0012825219302521"
+    },
+    {
+      "url": "https://www.nature.com/articles/s43247-024-01972-w",
+      "label": "nature.com: s43247 024 01972 w"
+    },
+    {
+      "url": "https://iris.unimore.it/handle/11380/1393308",
+      "label": "iris.unimore.it"
+    },
+    {
+      "url": "https://nilebasin.org/sites/default/files/2023-09/State%2520of%2520Basin%25202020%2520lowres.pdf#page=65",
+      "label": "nilebasin.org: State%20of%20Basin%202020%20lowres"
+    },
+    {
+      "url": "https://deepseadrilling.org/13/volume/dsdp13pt1_14.pdf",
+      "label": "deepseadrilling.org: dsdp13pt1 14"
+    }
+  ],
+  "credits": [],
+  "hasArticle": true,
+  "hasResearch": false,
+  "transcript": [
+    {
+      "t": 0,
+      "text": "How do you bury nearly a million cubic kilometers of solid salt underneath a sea completely full of water? In September 1970, a research vessel named the Glomar Challenger parked itself in the Mediterranean, west of Sardinia, and lowered a drill string into the blue. Looking at a cross-section of the water column here, the bit descended through almost three kilometers of water, punched into the seafloor, and bored down another 364 meters. When they pulled the core sample up, they hadn't hit regular crust. They hit halite, solid rock salt."
+    },
+    {
+      "t": 36,
+      "text": "Geologists bounced sound waves deep into the crust across the region, discovering that the halite stretched out in a massive, continuous layer across huge portions of the Mediterranean floor. Finding that much evaporated mineral directly beneath millions of gallons of water poses a massive geological contradiction. Think of it like boiling a pan of seawater, dry on your stove. The crust left on the bottom is exactly the amount of salt that was originally dissolved in that specific volume of water. Keeping an empty pan over the heat doesn't magically generate more crystals."
+    },
+    {
+      "t": 70,
+      "text": "If the ancient Mediterranean simply got cut off from the ocean and dried out, it would only leave behind one basin's worth of salt. But the sheer volume of the underground deposit far exceeds that limit. To create a million cubic kilometers of halite, you would need to evaporate the salt equivalent, which is the equivalent of seven to eight modern Mediterranean seas. The math is rigid. The basin could not have just been severed from the ocean and dried out once. Somewhere, a physical mechanism had to be continuously feeding seawater into the trap."
+    },
+    {
+      "t": 103,
+      "text": "The Strait of Gibraltar operates like a two-way escalator. Near the surface, fresh Atlantic water pours in. Deep underwater, heavy, salty brine flows out. The sun evaporates water, creating a deficit. The sun evaporates water, creating a deficit. The sea stays full because the incoming surface flow is slightly larger, replacing the evaporated water. Imagine a tray on a warm windowsill. A jug pours fresh salt water in, while a siphon near the bottom drains the concentrated water out. As long as the two streams balance against the sun's evaporation, the waterline stays perfectly steady."
+    },
+    {
+      "t": 139,
+      "text": "But if you pinch the bottom siphon closed, the dense salt can't escape. As long as the jug keeps pouring to replace the evaporated water, salt will endlessly pile up inside the tray. Millions of years ago, the rocky seabed connecting the Mediterranean and the Atlantic grew shallower. This raised threshold physically blocked the deep, heavy brine from escaping, while surface water from the ocean continued flowing right over the top. The Atlantic Ocean kept delivering dissolved minerals. Evaporation stripped away the water, and the crystals settled onto the seafloor. The Mediterranean acted as a colossal one-way trap."
+    },
+    {
+      "t": 177,
+      "text": "The Mediterranean acted as a colossal one-way trap. capturing multiple seas' worth of salt, while its surface level remained completely full. In 2024, researchers analyzed stable chlorine isotopes trapped inside ancient halite crystals. The chemical sorting inside those rocks proves the salt accumulated for roughly 35,000 years under a deep column of brine. The connection to the ocean eventually choked off so much that the incoming Atlantic flow could no longer outpace evaporation. Without that replacement water, the sea level plummeted. Within less than 10,000 years, the western Mediterranean dropped by 850 meters."
+    },
+    {
+      "t": 217,
+      "text": "The eastern basin fell even further, dropping roughly 2 kilometers, and leaving only a few intensely salty lakes in the deepest seabed hollows. The basin spent tens of thousands of years actively harvesting salt from the ocean while full, meaning the dramatic drying phase only happened at the very end of the crisis. Exactly 5.33 million years ago, marine sediments reappear in the geological record. The Mediterranean was abruptly restored, kicking off the Zanclean Age. Geologists are still debating exactly how the water came back."
+    },
+    {
+      "t": 253,
+      "text": "One model points to massive buried channels near Gibraltar, arguing for a catastrophic megaflood that carved through the rock and refilled the sea in months. Another points to the final layers of sediment, suggesting a progressive, layered recovery, where the Atlantic slowly crept back in. Regardless of the speed, the buried rock salt guarantees one thing. An astronomical volume of ocean water was required to flush the system and permanently submerge the deposit. The next time you look at a map of Europe and North Africa, focus on that narrow blue gap between Spain and Morocco."
+    },
+    {
+      "t": 290,
+      "text": "Below the surface, that same physical engine is still running today. Millions of gallons of fresh Atlantic water rush in over the top, while dense Mediterranean brine quietly slips out underneath. That continuous exchange, and the delicate balance between those two flows, is the only mechanism keeping a thriving sea from turning back into a million -cubic-kilometer salt desert."
+    }
+  ],
+  "exportedAt": "2026-12-14T03:09:27+00:00"
+}

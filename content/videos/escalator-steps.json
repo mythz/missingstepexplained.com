@@ -1,0 +1,108 @@
+{
+  "slug": "escalator-steps",
+  "videoId": "_pjZMaPmUMg",
+  "status": "deleted",
+  "publishAt": "2026-12-14T17:00:00Z",
+  "publishedAt": null,
+  "title": "Why Escalator Steps Flatten Out",
+  "series": "how-it-actually-works",
+  "summary": "One orange step climbs, goes flat, and vanishes underneath the floor. Follow it around an escalator to see what its two guides do, why the last riser disappears, and where your weight goes.",
+  "hook": "On every escalator, the staircase you ride flattens into a level floor just before the top and then slips out of sight under the comb plate. Each step is a rigid block. How does a staircase turn into a flat floor?",
+  "missingStep": "Each step rides on two rollers running in two separate fixed tracks. Where the tracks run parallel on the incline, neighbouring steps sit at different heights and form a staircase. Near the landing, the tracks bring every step's tread to the same height, so the staircase becomes a flat row of plates before it disappears.",
+  "takeaway": "",
+  "durationS": 323,
+  "tags": [
+    "escalator",
+    "how escalators work",
+    "escalator steps",
+    "escalator mechanism",
+    "everyday engineering",
+    "Second Draft Objects"
+  ],
+  "chapters": [
+    {
+      "t": 0,
+      "title": "Watch one step disappear"
+    },
+    {
+      "t": 63,
+      "title": "What changes at the top?"
+    },
+    {
+      "t": 135,
+      "title": "Beneath the comb plate"
+    },
+    {
+      "t": 225,
+      "title": "What actually holds you up?"
+    },
+    {
+      "t": 299,
+      "title": "A hidden guide you can hold"
+    }
+  ],
+  "chaptersAreMoments": false,
+  "thumbnail": "thumb.webp",
+  "ogImage": "og.jpg",
+  "keyFacts": [],
+  "sources": [
+    {
+      "url": "https://patents.google.com/patent/EP3974369A1/en",
+      "label": "KONE, An escalator, EP3974369A1 (track and step geometry)"
+    },
+    {
+      "url": "https://rb.indianrailways.gov.in/public/ourOrganization/public/pdf/Booklet%20on%20Operation%2C%20Maintenance%20%26%20Testing%20of%20Escalators_5eeb1e7c_1762943511538.pdf",
+      "label": "Indian Railways CAMTECH, Operation, Maintenance & Testing of Escalators, section 2.1"
+    },
+    {
+      "url": "https://www.transport.nsw.gov.au/system/files/media/documents/2018/Escalation-Sensation.pdf",
+      "label": "Transport for NSW, Escalation Sensation, pp. 6–7"
+    },
+    {
+      "url": "https://patents.google.com/patent/US1219881A/en",
+      "label": "Gideon Sundback, Separable Fastener, US1219881A"
+    }
+  ],
+  "credits": [],
+  "hasArticle": false,
+  "hasResearch": false,
+  "transcript": [
+    {
+      "t": 0,
+      "text": "Watch the orange step. It's a stair. Then it's part of the floor. Then it disappears. There it is again. Same piece of metal, upside down. How did the staircase turn into a flat floor without the step changing shape? Look under the orange step. A chain pulls it by this blue axle. The other wheels follow the orange guides. Imagine taking away the orange guide. Same step. Same weight. The chain can still pull it uphill, but there's nothing there to stop the loaded step from tipping around the blue axle."
+    },
+    {
+      "t": 33,
+      "text": "Put the guide back and its wheel has somewhere to push. The two roller paths work together to keep the tread level, even when the machine itself is climbing. Here's why we keep saying pairs. There are two wheels on the near side and two on the far side. Look along each axle and you can see which wheels share a path. Tie both axles to one sloping route and the step would point uphill with it. Separate the roller paths and you can set their relative heights to hold the tread horizontal. Now back up a little. On the slope, both of these steps are flat under your feet, but one is higher than the other. Look at the space between the two gold edges."
+    },
+    {
+      "t": 73,
+      "text": "The one in front levels off first. The one behind is still rising. As it catches up, the height difference between those two edges shrinks. Both treads are still moving. Their difference in height reaches zero. What used to be a row of stairs is now a row of flat slats. Look at the guides at the same spot along the machine. In the incline section, the two paths sit at different heights. The spacing is built into the tracks. Near the landing, the rails come to nearly the same height. They can do that without running into each other, because they're spaced apart across the width."
+    },
+    {
+      "t": 109,
+      "text": "Now for a second thought experiment. Point the passenger section straight at the landing and skip the gradual change near the top. The rigid treads would still reach the end at different heights. You'd have a step up to a fixed edge instead of a flat exit. The curved approach gives those treads time to get level with each other before you reach the seam. From here, you can see why the step seems to melt right into the floor. Look down at the seam. That stationary metal edge has teeth. The moving tread has grooves that run in the direction of travel."
+    },
+    {
+      "t": 143,
+      "text": "Each tooth lines up with a groove. As the tread passes underneath, the stationary fingers sit between the raised ribs. A plain edge has to clear the tops of the ribs. The teeth can reach into the channels between them. That lets the two surfaces meet with a closer fit. The comb stays put. The groove passes beneath it. From above, the orange step looks as if it ends right there. From the side, you can follow it on. The big turn is hidden below. Follow the same step past the landing. It starts to rotate as the chain wraps around a sprocket."
+    },
+    {
+      "t": 177,
+      "text": "The step doesn't have a little motor to turn it over. The chain goes around the end of the loop while the rollers follow the curved guides. That bend changes the orientation of the whole step. Now it's upside down. While people ride the upper row, this step is heading back underneath in the opposite direction. Seen all at once, the two lanes are the same chain. One row carries riders toward the top. Just below it, the other row brings those very same steps back. At the far end, the step goes around another bend, turns upright and reappears flat at the bottom landing."
+    },
+    {
+      "t": 214,
+      "text": "The step comes out flat, just as it went in. It rises into a staircase only after the guides take it into the incline. The bottom transition is the top one in reverse. With the step out in the open, here's one last thing to follow. Put a load on the tread. Its weight goes through the step casting into the two pairs of rollers. The rollers bear on the rails, and the rails are carried by the steel frame. That frame spans from the lower landing to the upper one. You've been standing on a moving step on a stationary bridge."
+    },
+    {
+      "t": 247,
+      "text": "These are two different directions. The chain pulls along the incline. Your weight acts straight down. The rollers have to support the step while letting it travel up the rails. The motor has a different job. It turns the sprocket, and that moves the chain. The chain takes the step somewhere. The guides hold it at the angle you need. The handrail has its own loop above the one we followed. On this escalator both loops get power from the same drive, so your hand can travel with your feet. Put those jobs together and the flat exit makes sense. The motor keeps the chain moving while the guides shape the path. The first tread reaches the flat part just ahead of the next."
+    },
+    {
+      "t": 288,
+      "text": "Next time you step off, look for the last visible riser. It gets smaller before it disappears beside the comb. Look at how much motion is going on under that narrow strip of metal. Those rails do something a zipper does in your hand. A hidden guide controls how solid pieces come together. A zipper just does it one tooth at a time. Try pulling a closed zipper sideways. The teeth hold. But run the slider back and they come apart. That's where we'll look next."
+    }
+  ],
+  "exportedAt": "2026-12-14T03:09:27+00:00"
+}

@@ -1,0 +1,117 @@
+{
+  "slug": "tacoma-narrows",
+  "videoId": "qznTONu7rWk",
+  "status": "scheduled",
+  "publishAt": "2026-12-18T17:00:00Z",
+  "publishedAt": "2026-12-14T00:57:06Z",
+  "title": "Tacoma Narrows Bridge Collapse (1940)",
+  "series": "why-it-failed",
+  "summary": "In 1940 a steady 42 mph wind tore apart the Tacoma Narrows Bridge, which was built to survive a 100 mph design load. The textbook answer, resonance, is wrong. The deck's own twisting made the wind push in time with it.",
+  "hook": "How did a steady 42-mile-per-hour breeze—less than half the wind speed the bridge was built to survive—twist a half-mile of steel and concrete like a wet ribbon until it tore itself apart, and why is the explanation in almost every physics textbook completely wrong?",
+  "missingStep": "It wasn't resonance. A steady wind has no rhythm to match. The deep, solid plate girders made the narrow deck act like a blunt sail, and once it began to twist, the twisting itself steered the wind to push harder in the direction it was already moving. This self-excited flutter pumped energy from a steady breeze into the bridge every half-cycle until the deck tore apart.",
+  "takeaway": "A steady force can drive a growing oscillation when the motion itself steers the force: flutter, not resonance.",
+  "durationS": 469,
+  "tags": [
+    "Tacoma Narrows Bridge Collapse (1940)",
+    "Why It Failed",
+    "science explained",
+    "explainer",
+    "The Missing Step"
+  ],
+  "chapters": [
+    {
+      "t": 27,
+      "title": null,
+      "image": "ch-01.webp"
+    },
+    {
+      "t": 91,
+      "title": null,
+      "image": "ch-02.webp"
+    },
+    {
+      "t": 160,
+      "title": null,
+      "image": "ch-03.webp"
+    },
+    {
+      "t": 229,
+      "title": null,
+      "image": "ch-04.webp"
+    },
+    {
+      "t": 298,
+      "title": null,
+      "image": "ch-05.webp"
+    },
+    {
+      "t": 367,
+      "title": null,
+      "image": "ch-06.webp"
+    }
+  ],
+  "chaptersAreMoments": true,
+  "thumbnail": "thumb.webp",
+  "ogImage": "og.jpg",
+  "keyFacts": [
+    {
+      "text": "The wind on the day of the collapse was a steady 40 to 42 mph; the bridge was designed for a static load equivalent to about 100 mph.",
+      "source": "https://www.aps.org/apsnews/2016/11/collapse-tacoma-narrows-bridge"
+    },
+    {
+      "text": "The deck was only 39 feet wide across a 2,800-foot span: a width-to-span ratio of 1 to 72.",
+      "source": "https://wsdot.wa.gov/about/data/tacoma-narrows-bridge-history"
+    },
+    {
+      "text": "It was stiffened by solid plate girders just 8 feet deep, where the first design had 25-foot open trusses.",
+      "source": "https://wsdot.wa.gov/about/data/tacoma-narrows-bridge-history"
+    },
+    {
+      "text": "The fatal twisting ran at 12 to 14 cycles a minute, about five times slower than the vortices shed by the girders.",
+      "source": "https://doi.org/10.1119/1.16590"
+    },
+    {
+      "text": "The deck tilted up to 35 to 45 degrees, its edges moving through about 28 feet.",
+      "source": "https://resolver.caltech.edu/CaltechAUTHORS:20140724-135616818"
+    },
+    {
+      "text": "No person was killed. The only death was a cocker spaniel named Tubby.",
+      "source": "https://wsdot.wa.gov/about/data/tacoma-narrows-bridge-history"
+    },
+    {
+      "text": "The 1950 replacement uses 33-foot open trusses and a vented deck on the same piers.",
+      "source": "https://wsdot.wa.gov/about/data/tacoma-narrows-bridge-history"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://resolver.caltech.edu/CaltechAUTHORS:20140724-135616818",
+      "label": "resolver.caltech.edu: CaltechAUTHORS:20140724 135616818"
+    },
+    {
+      "url": "https://doi.org/10.1119/1.16590",
+      "label": "doi.org"
+    },
+    {
+      "url": "https://wsdot.wa.gov/about/data/tacoma-narrows-bridge-history",
+      "label": "wsdot.wa.gov: tacoma narrows bridge history"
+    },
+    {
+      "url": "https://www.loc.gov/item/wa0354/",
+      "label": "loc.gov: wa0354"
+    },
+    {
+      "url": "https://www.aps.org/apsnews/2016/11/collapse-tacoma-narrows-bridge",
+      "label": "aps.org: collapse tacoma narrows bridge"
+    },
+    {
+      "url": "https://content.lib.washington.edu/farquharsonweb/",
+      "label": "content.lib.washington.edu: farquharsonweb"
+    }
+  ],
+  "credits": [],
+  "hasArticle": true,
+  "hasResearch": false,
+  "transcript": [],
+  "exportedAt": "2026-12-14T03:09:27+00:00"
+}

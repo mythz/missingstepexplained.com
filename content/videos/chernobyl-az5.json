@@ -1,0 +1,79 @@
+{
+  "slug": "chernobyl-az5",
+  "videoId": null,
+  "status": "draft",
+  "publishAt": "2026-12-30T17:00:00Z",
+  "publishedAt": null,
+  "title": "Why the Emergency Stop Button Blew Up Chernobyl",
+  "series": "why-it-failed",
+  "summary": "At 1:23:40 AM on April 26, 1986, pressing Chernobyl Unit 4's AZ-5 emergency shutdown switch triggered an explosion in three seconds. Shortened 4.5-meter graphite displacers expelled a 1.25-meter bottom water column all at once, turning the emergency brake into a localized accelerator.",
+  "hook": "At 1:23:40 AM on April 26, 1986, inside Chernobyl Reactor 4, an engineer pressed AZ-5 — the reactor's emergency shutdown button — with zero alarms ringing, and three seconds later the core blew apart. How does pressing the emergency brake on a nuclear reactor turn it into an explosion?",
+  "missingStep": "Every top-entry RBMK control rod except 12 automatic rods carried a 4.5-meter graphite displacer hanging above a 1.25-meter column of neutron-absorbing water at the bottom of the 7-meter core. When operators pressed AZ-5 with roughly 140 top-entry rods fully withdrawn and coolant sitting right at its boiling point, the descending graphite tips expelled that bottom water column over the first 3.1 seconds. That localized positive scram surge flashed the bottom coolant into steam, engaging the reactor's +5.0 beta positive void coefficient and driving Unit 4 past prompt criticality before the boron-carbide absorbers could ever reach the bottom.",
+  "takeaway": "An emergency shutdown system is only as safe as its worst-case physics, and a hidden design flaw withheld from operators turns their last line of defense into the trigger.",
+  "durationS": null,
+  "tags": [
+    "Chernobyl",
+    "AZ-5",
+    "RBMK-1000",
+    "positive scram",
+    "positive void coefficient",
+    "nuclear engineering",
+    "engineering disaster",
+    "INSAG-7",
+    "Why It Failed",
+    "The Missing Step"
+  ],
+  "chapters": [],
+  "chaptersAreMoments": true,
+  "thumbnail": null,
+  "ogImage": null,
+  "keyFacts": [
+    {
+      "text": "Chernobyl Unit 4's RBMK-1000 core measured 11.8 meters across by 7.0 meters tall, with roughly 1,700 tonnes of solid graphite moderator, 1,661 pressure tubes (1,659 fueled), and 211 boron-carbide control rods.",
+      "source": "https://www-pub.iaea.org/MTcd/publications/PDF/Pub913e_web.pdf"
+    },
+    {
+      "text": "At 10.3 megawatt-days per kilogram burnup with fixed absorbers removed, Unit 4's positive void coefficient climbed to +4.5 to +4.7 beta at full power and +5.0 beta or higher at low power, violating Soviet safety rule OPB-82.",
+      "source": "https://www-pub.iaea.org/MTcd/publications/PDF/Pub913e_web.pdf"
+    },
+    {
+      "text": "Shortening the graphite displacer from 7.0 to 4.5 meters left a 1.25-meter water column at the bottom of each fully withdrawn channel, so motor-driven insertion at 0.4 meters per second pushed graphite through that bottom water during the first 3.125 seconds.",
+      "source": "https://www-pub.iaea.org/MTcd/publications/PDF/Pub913e_web.pdf"
+    },
+    {
+      "text": "At 01:22:30 AM, 47 physical control rods were partially inserted into the top of the core, giving an Operating Reactivity Margin of only 6 to 8 equivalent manual rods on a SKALA computer located 50 meters from the control console.",
+      "source": "https://www-pub.iaea.org/MTcd/publications/PDF/Pub913e_web.pdf"
+    },
+    {
+      "text": "DREG telemetry logged zero alarms during the 36-second coast-down before AZ-5 was pressed at 01:23:40 AM; three seconds later, power saturated DREG-3 above 530 megawatts and surged to an estimated 100 times rated output (320 gigawatts or more).",
+      "source": "https://www.tandfonline.com/doi/full/10.1080/00295450.2017.1384269"
+    },
+    {
+      "text": "Engineers had already observed the positive scram effect during late-1983 startup tests at Ignalina Unit 1 and Chernobyl Unit 4, and NIKIET acknowledged it in Letter No. 050-01/1-120 on February 2, 1984, yet no fix was installed at Unit 4.",
+      "source": "https://www-pub.iaea.org/MTcd/publications/PDF/Pub913e_web.pdf"
+    },
+    {
+      "text": "UNSCEAR 2008 Annex D confirmed 2 immediate trauma deaths, 134 Acute Radiation Syndrome cases (28 fatal in 1986, totaling 30 acute deaths), and more than 6,000 observed childhood and adolescent thyroid cancer cases (15 fatal).",
+      "source": "https://www.unscear.org/unscear/uploads/documents/publications/UNSCEAR_2008_Annex-D-CORR.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www-pub.iaea.org/MTcd/publications/PDF/Pub913e_web.pdf",
+      "label": "www-pub.iaea.org: Pub913e web"
+    },
+    {
+      "url": "https://www.tandfonline.com/doi/full/10.1080/00295450.2017.1384269",
+      "label": "tandfonline.com"
+    },
+    {
+      "url": "https://www.unscear.org/unscear/uploads/documents/publications/UNSCEAR_2008_Annex-D-CORR.pdf",
+      "label": "unscear.org: UNSCEAR 2008 Annex D CORR"
+    }
+  ],
+  "credits": [],
+  "hasArticle": true,
+  "hasResearch": true,
+  "transcript": [],
+  "exportedAt": "2026-12-14T11:18:16+00:00"
+}

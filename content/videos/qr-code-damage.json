@@ -1,0 +1,117 @@
+{
+  "slug": "qr-code-damage",
+  "videoId": "z6jk-wWCiBM",
+  "status": "scheduled",
+  "publishAt": "2026-12-21T17:00:00Z",
+  "publishedAt": "2026-12-14T01:14:43Z",
+  "title": "How Can Your Phone Read a Damaged QR Code?",
+  "series": "how-it-actually-works",
+  "summary": "A QR code still scans when part of it is scratched or missing because, before it is printed, it gets extra error-correction bytes that tie the whole block together. The surviving bytes reveal which ones changed and how to restore them, up to a fixed budget.",
+  "hook": "A QR code can be scratched, stained or missing a whole patch, and your phone still reads it. How can it recover information that is no longer there?",
+  "missingStep": "Before it is printed, a QR code gets extra bytes computed from its message. These Reed–Solomon error-correction bytes tie the whole block together with precise mathematical relationships, so when damage breaks some of them, the ones that survive let the decoder work out which bytes changed and restore them, up to a fixed budget.",
+  "takeaway": "Redundancy computed in advance lets the healthy part of a message rebuild the damaged part, within a fixed budget of errors.",
+  "durationS": 354,
+  "tags": [
+    "QR code",
+    "how QR codes work",
+    "error correction",
+    "Reed Solomon",
+    "how it actually works"
+  ],
+  "chapters": [
+    {
+      "t": 20,
+      "title": null,
+      "image": "ch-01.webp"
+    },
+    {
+      "t": 68,
+      "title": null,
+      "image": "ch-02.webp"
+    },
+    {
+      "t": 120,
+      "title": null,
+      "image": "ch-03.webp"
+    },
+    {
+      "t": 172,
+      "title": null,
+      "image": "ch-04.webp"
+    },
+    {
+      "t": 223,
+      "title": null,
+      "image": "ch-05.webp"
+    },
+    {
+      "t": 275,
+      "title": null,
+      "image": "ch-06.webp"
+    }
+  ],
+  "chaptersAreMoments": true,
+  "thumbnail": "thumb.webp",
+  "ogImage": "og.jpg",
+  "keyFacts": [
+    {
+      "text": "The QR code was developed at Denso in Japan, led by Masahiro Hara, and introduced in 1994.",
+      "source": "https://www.aist.go.jp/pdf/aist_e/synthesiology_e/vol12_no1/vol12_01_p19_p28.pdf"
+    },
+    {
+      "text": "Each corner target reads dark-light-dark-light-dark in the ratio 1:1:3:1:1 through its centre.",
+      "source": "https://www.denso-wave.com/en/technology/vol1.html"
+    },
+    {
+      "text": "Standard QR codes run from 21 × 21 to 177 × 177 cells, in 40 versions.",
+      "source": "https://www.qrcode.com/en/about/version.html"
+    },
+    {
+      "text": "Error-correction levels L, M, Q and H restore about 7%, 15%, 25% and 30% of codewords.",
+      "source": "https://www.qrcode.com/en/about/error_correction.html"
+    },
+    {
+      "text": "Reed–Solomon codes, used for the correction, were published in 1960.",
+      "source": "https://doi.org/10.1137/0108018"
+    },
+    {
+      "text": "A Version 1, level Q code has 13 data and 13 correction codewords and can fix up to six wrong codewords.",
+      "source": "https://www.iso.org/standard/18004"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.aist.go.jp/pdf/aist_e/synthesiology_e/vol12_no1/vol12_01_p19_p28.pdf",
+      "label": "Masahiro Hara, Development and popularization of QR code"
+    },
+    {
+      "url": "https://www.qrcode.com/en/about/error_correction.html",
+      "label": "Denso Wave, Error Correction Feature"
+    },
+    {
+      "url": "https://ntrs.nasa.gov/citations/19900019023",
+      "label": "NASA, Tutorial on Reed–Solomon error correction coding"
+    },
+    {
+      "url": "https://www.denso-wave.com/en/technology/vol1.html",
+      "label": "denso-wave.com: vol1"
+    },
+    {
+      "url": "https://www.qrcode.com/en/about/version.html",
+      "label": "qrcode.com: version"
+    },
+    {
+      "url": "https://doi.org/10.1137/0108018",
+      "label": "doi.org"
+    },
+    {
+      "url": "https://www.iso.org/standard/18004",
+      "label": "iso.org"
+    }
+  ],
+  "credits": [],
+  "hasArticle": true,
+  "hasResearch": false,
+  "transcript": [],
+  "exportedAt": "2026-12-14T03:09:27+00:00"
+}

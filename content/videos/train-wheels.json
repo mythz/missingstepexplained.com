@@ -1,0 +1,84 @@
+{
+  "slug": "train-wheels",
+  "videoId": null,
+  "status": "draft",
+  "publishAt": "2026-12-26T17:00:00Z",
+  "publishedAt": null,
+  "title": "How Can Train Wheels Turn If They're Locked Together?",
+  "series": "how-it-actually-works",
+  "summary": "The outside train wheel takes the longer route around a bend, yet both wheels turn together. A sideways shift lets them roll on different-sized circles.",
+  "hook": "How can one train wheel travel farther than the other when both are locked to the same axle?",
+  "missingStep": "A railway wheel has a range of possible rolling circles across its tread. As a conventional wheelset shifts towards the outside of a bend, the outer rail meets a larger circle and the inner rail a smaller one. The larger circle can cover more ground in the same turn.",
+  "takeaway": "The axle sets the turn count, and the circle touching each rail sets the distance that turn can cover.",
+  "durationS": null,
+  "tags": [],
+  "chapters": [],
+  "chaptersAreMoments": true,
+  "thumbnail": null,
+  "ogImage": null,
+  "keyFacts": [
+    {
+      "text": "In the model, two paths 1.50 m apart differ by about 2.36 m through any circular 90° bend.",
+      "source": "https://repository.tudelft.nl/file/File_9d98f82b-3d19-4fa0-8827-5e5678855e7a#page=28"
+    },
+    {
+      "text": "A 1 in 20 tread slope changes the rolling radius by 1 mm over 20 mm across the tread.",
+      "source": "https://www.ariso.org.au/secure-download.php?filename=2019%2F03%2FGL_Wheel-and-Rail-Profile-Development_Final.pdf#page=11"
+    },
+    {
+      "text": "On those ideal treads, a 5 mm sideways shift produces a 0.50 mm difference between the two rolling radii.",
+      "source": "https://repository.tudelft.nl/file/File_9d98f82b-3d19-4fa0-8827-5e5678855e7a#page=28"
+    },
+    {
+      "text": "A 0.50 mm difference in rolling radius gives the outer wheel about 3.14 mm more travel per turn under pure rolling.",
+      "source": "https://www.questacon.edu.au/learn-and-play/activities/train-wheels"
+    },
+    {
+      "text": "The model needs 750 turns at a bend radius of 1,350 m and 150 turns at 270 m.",
+      "source": "https://repository.tudelft.nl/file/File_9d98f82b-3d19-4fa0-8827-5e5678855e7a#page=28"
+    },
+    {
+      "text": "In Rotterdam, the first redesigned wheel profile reached 55,000 km before the sideways oscillation returned.",
+      "source": "https://repository.tudelft.nl/file/File_9d98f82b-3d19-4fa0-8827-5e5678855e7a#page=173"
+    },
+    {
+      "text": "Investigators found the track gauge was 2 mm narrower than the 1,435 mm assumed in the design.",
+      "source": "https://repository.tudelft.nl/file/File_9d98f82b-3d19-4fa0-8827-5e5678855e7a#page=173"
+    },
+    {
+      "text": "After the team reduced the flange width, the revised profile reached 120,000 km in the Rotterdam study.",
+      "source": "https://repository.tudelft.nl/file/File_9d98f82b-3d19-4fa0-8827-5e5678855e7a#page=173"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.ariso.org.au/secure-download.php?filename=2019%2F03%2FGL_Wheel-and-Rail-Profile-Development_Final.pdf",
+      "label": "Wheel and Rail Profile Development"
+    },
+    {
+      "url": "https://repository.tudelft.nl/file/File_9d98f82b-3d19-4fa0-8827-5e5678855e7a",
+      "label": "Wheel/Rail Interface Optimisation"
+    },
+    {
+      "url": "https://www.questacon.edu.au/learn-and-play/activities/train-wheels",
+      "label": "Cardboard Train Wheels"
+    },
+    {
+      "url": "https://repository.tudelft.nl/file/File_9d98f82b-3d19-4fa0-8827-5e5678855e7a#page=28",
+      "label": "repository.tudelft.nl: File 9d98f82b 3d19 4fa0 8827 5e5678855e7a"
+    },
+    {
+      "url": "https://www.ariso.org.au/secure-download.php?filename=2019%2F03%2FGL_Wheel-and-Rail-Profile-Development_Final.pdf#page=11",
+      "label": "ariso.org.au: secure download.php"
+    },
+    {
+      "url": "https://repository.tudelft.nl/file/File_9d98f82b-3d19-4fa0-8827-5e5678855e7a#page=173",
+      "label": "repository.tudelft.nl: File 9d98f82b 3d19 4fa0 8827 5e5678855e7a"
+    }
+  ],
+  "credits": [],
+  "hasArticle": true,
+  "hasResearch": true,
+  "transcript": [],
+  "exportedAt": "2026-12-14T11:31:06+00:00"
+}

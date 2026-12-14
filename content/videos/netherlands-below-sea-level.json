@@ -1,0 +1,80 @@
+{
+  "slug": "netherlands-below-sea-level",
+  "videoId": null,
+  "status": "draft",
+  "publishAt": "2026-12-31T17:00:00Z",
+  "publishedAt": null,
+  "title": "The Dutch Sank Their Own Country",
+  "series": "impossible-places",
+  "summary": "A quarter of the Netherlands lies below sea level, but a thousand years ago the same land stood above the sea. Draining the peat to farm it made the ground shrink and rot away, lowering it by about 2.5 metres.",
+  "hook": "How does a whole country end up below the sea, when a thousand years ago the same land stood above it?",
+  "missingStep": "The land was not below the sea when people moved in: draining it made it sink. Drained peat shrinks, compacts and rots away into carbon dioxide, so the ground drops, and lower ground needs deeper drainage, which makes it drop again. Over a thousand years this loop lowered the Dutch coastal lowlands by about 2.5 metres, while the sea rose only about 0.3 metres relative to the land.",
+  "takeaway": "The dikes and pumps are the response to the low land, not its cause: the Dutch lowered their own country by draining it.",
+  "durationS": null,
+  "tags": [],
+  "chapters": [],
+  "chaptersAreMoments": true,
+  "thumbnail": null,
+  "ogImage": null,
+  "keyFacts": [
+    {
+      "text": "26% of the Dutch land surface lies below sea level and 59% is susceptible to flooding.",
+      "source": "https://www.pbl.nl/en/correction-wording-flood-risks-for-the-netherlands-in-ipcc-report"
+    },
+    {
+      "text": "The lowest point, in the Zuidplaspolder, is 6.76 metres below sea level, on the bed of a lake left by peat digging.",
+      "source": "https://en.wikipedia.org/wiki/Zuidplaspolder"
+    },
+    {
+      "text": "Around AD 1000 the western peat bogs stood about 2 metres above sea level.",
+      "source": "https://doi.org/10.1007/s10040-016-1380-4"
+    },
+    {
+      "text": "A thousand years of drainage and peat digging lowered the Dutch coastal peatlands by about 2.5 metres on average, to about 1.3 metres below sea level.",
+      "source": "https://doi.org/10.1007/s10040-016-1380-4"
+    },
+    {
+      "text": "Over the same thousand years, relative sea level rose by only about 0.3 metres.",
+      "source": "https://doi.org/10.1007/s10040-016-1380-4"
+    },
+    {
+      "text": "Peat meadows are still sinking by 2 to 25 millimetres a year.",
+      "source": "https://doi.org/10.1007/s10040-016-1380-4"
+    },
+    {
+      "text": "The Haarlemmermeer, a lake grown from peat digging, reached over 170 square kilometres before steam engines pumped it dry between 1848 and 1852.",
+      "source": "https://en.wikipedia.org/wiki/Haarlemmermeer"
+    },
+    {
+      "text": "The 1953 North Sea flood killed 1,836 people in the Netherlands.",
+      "source": "https://en.wikipedia.org/wiki/North_Sea_flood_of_1953"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.pbl.nl/en/correction-wording-flood-risks-for-the-netherlands-in-ipcc-report",
+      "label": "pbl.nl: correction wording flood risks for the netherlands in ipcc report"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Zuidplaspolder",
+      "label": "Wikipedia: Zuidplaspolder"
+    },
+    {
+      "url": "https://doi.org/10.1007/s10040-016-1380-4",
+      "label": "doi.org: s10040 016 1380 4"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Haarlemmermeer",
+      "label": "Wikipedia: Haarlemmermeer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/North_Sea_flood_of_1953",
+      "label": "Wikipedia: North Sea flood of 1953"
+    }
+  ],
+  "credits": [],
+  "hasArticle": true,
+  "hasResearch": true,
+  "transcript": [],
+  "exportedAt": "2026-12-14T07:31:48+00:00"
+}

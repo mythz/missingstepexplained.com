@@ -1,0 +1,134 @@
+{
+  "slug": "birthday-paradox",
+  "videoId": "pW6kRwu8QmA",
+  "status": "scheduled",
+  "publishAt": "2026-12-17T17:00:00Z",
+  "publishedAt": "2026-12-14T00:30:40Z",
+  "title": "Why 23 People Break Your Intuition (The Birthday Paradox)",
+  "series": "curiosities",
+  "summary": "With just 23 people in a room, the chance that two share a birthday passes 50%. The trick is counting pairs instead of people, and the same arithmetic breaks short cryptographic hashes and explains surprise DNA matches.",
+  "hook": "Put 23 random strangers in a room. There are 365 days in a year — so 23 people barely fill 6 percent of the calendar. Yet the odds that two of them share a birthday are already over 50 percent. How can 23 people out of 365 cross the halfway mark — and why does this exact same math break internet encryption and shock forensic DNA labs?",
+  "missingStep": "You're counting people when you should count pairs. Instinctively you compare everyone with yourself: 22 comparisons. But any two people can match, so 23 people make 23 × 22 ÷ 2 = 253 pairs, and that's enough for the odds of a shared birthday to pass 50 percent.",
+  "takeaway": "When any two items can match, collisions arrive at about the square root of the possibilities, not halfway.",
+  "durationS": 507,
+  "tags": [
+    "birthday paradox",
+    "probability",
+    "math explained",
+    "cryptography",
+    "hash collisions",
+    "the missing step"
+  ],
+  "chapters": [
+    {
+      "t": 29,
+      "title": null,
+      "image": "ch-01.webp"
+    },
+    {
+      "t": 99,
+      "title": null,
+      "image": "ch-02.webp"
+    },
+    {
+      "t": 173,
+      "title": null,
+      "image": "ch-03.webp"
+    },
+    {
+      "t": 248,
+      "title": null,
+      "image": "ch-04.webp"
+    },
+    {
+      "t": 323,
+      "title": null,
+      "image": "ch-05.webp"
+    },
+    {
+      "t": 397,
+      "title": null,
+      "image": "ch-06.webp"
+    }
+  ],
+  "chaptersAreMoments": true,
+  "thumbnail": "thumb.webp",
+  "ogImage": "og.jpg",
+  "keyFacts": [
+    {
+      "text": "23 people make 253 pairs, and a 50.73% chance that two share a birthday.",
+      "source": "https://en.wikipedia.org/wiki/Birthday_problem"
+    },
+    {
+      "text": "With 23 people, the chance that someone shares your own birthday is only about 6%.",
+      "source": "https://mathworld.wolfram.com/BirthdayProblem.html"
+    },
+    {
+      "text": "At the 2014 World Cup, 16 of the 32 squads of 23 players had a shared birthday.",
+      "source": "https://www.bbc.co.uk/programmes/b046j082"
+    },
+    {
+      "text": "With 70 people, a shared birthday is 99.9% certain.",
+      "source": "https://en.wikipedia.org/wiki/Birthday_problem"
+    },
+    {
+      "text": "Uneven birth rates make a shared birthday more likely, not less.",
+      "source": "https://mathworld.wolfram.com/BirthdayProblem.html"
+    },
+    {
+      "text": "An n-bit hash gives at most n/2 bits of security against collisions: the birthday attack.",
+      "source": "https://doi.org/10.1080/0161-117991854025"
+    },
+    {
+      "text": "An all-pairs search of Arizona's 65,493 DNA profiles found 122 pairs matching at 9 of 13 markers.",
+      "source": "https://scholarship.law.cornell.edu/cjlpp/vol19/iss1/4/"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Birthday_problem#History",
+      "label": "Wikipedia: Birthday problem"
+    },
+    {
+      "url": "https://mathworld.wolfram.com/BirthdayProblem.html",
+      "label": "mathworld.wolfram.com: BirthdayProblem"
+    },
+    {
+      "url": "https://www.bbc.co.uk/programmes/b046j082",
+      "label": "bbc.co.uk: b046j082"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/List_of_presidents_of_the_United_States_by_date_of_birth",
+      "label": "Wikipedia: List of presidents of the United States by date of birth"
+    },
+    {
+      "url": "https://doi.org/10.1080/0161-117991854025",
+      "label": "doi.org"
+    },
+    {
+      "url": "https://csrc.nist.gov/pubs/fips/180-4/upd1/final",
+      "label": "csrc.nist.gov: final"
+    },
+    {
+      "url": "https://shattered.io/",
+      "label": "shattered.io"
+    },
+    {
+      "url": "https://scholarship.law.cornell.edu/cjlpp/vol19/iss1/4/",
+      "label": "scholarship.law.cornell.edu"
+    },
+    {
+      "url": "https://www.schneier.com/blog/archives/2008/07/the_birthday_pa.html",
+      "label": "schneier.com: the birthday pa"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Birthday_problem",
+      "label": "Wikipedia: Birthday problem"
+    }
+  ],
+  "credits": [],
+  "hasArticle": true,
+  "hasResearch": false,
+  "transcript": [],
+  "exportedAt": "2026-12-14T03:09:27+00:00"
+}

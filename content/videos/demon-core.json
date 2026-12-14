@@ -1,0 +1,129 @@
+{
+  "slug": "demon-core",
+  "videoId": "20Sw75U7_uc",
+  "status": "scheduled",
+  "publishAt": "2026-12-19T17:00:00Z",
+  "publishedAt": "2026-12-14T00:09:06Z",
+  "title": "The Demon Core (1945-1946)",
+  "series": "why-it-failed",
+  "summary": "In 1945 and 1946 the same plutonium sphere killed two physicists at Los Alamos. It went prompt critical faster than any reflex, because only 0.21% of its neutrons arrive late, and that margin is the only brake a chain reaction has.",
+  "hook": "How could a single slip of a flathead screwdriver turn a harmless-looking, grapefruit-sized metal ball sitting on a laboratory table into a lethal nuclear burst in less than a thousandth of a second — and why didn't it blow up Los Alamos?",
+  "missingStep": "A chain reaction normally has a brake: in plutonium, about 0.2% of fission neutrons arrive late, released seconds afterwards, and while the reaction depends on them it grows slowly enough to stop. When the screwdriver slipped and the reflector dropped into place, the core went prompt critical. It no longer needed the late neutrons, so the brake vanished and the reaction surged in microseconds, faster than any human reflex.",
+  "takeaway": "A chain reaction is controllable only while it waits for its delayed neutrons; cross that thin margin and the clock drops from milliseconds to nanoseconds.",
+  "durationS": 608,
+  "tags": [
+    "The Demon Core (1945-1946)",
+    "`Why It Failed`",
+    "science explained",
+    "explainer",
+    "The Missing Step"
+  ],
+  "chapters": [
+    {
+      "t": 35,
+      "title": null,
+      "image": "ch-01.webp"
+    },
+    {
+      "t": 119,
+      "title": null,
+      "image": "ch-02.webp"
+    },
+    {
+      "t": 209,
+      "title": null,
+      "image": "ch-03.webp"
+    },
+    {
+      "t": 299,
+      "title": null,
+      "image": "ch-04.webp"
+    },
+    {
+      "t": 388,
+      "title": null,
+      "image": "ch-05.webp"
+    },
+    {
+      "t": 478,
+      "title": null,
+      "image": "ch-06.webp"
+    }
+  ],
+  "chaptersAreMoments": true,
+  "thumbnail": "thumb.webp",
+  "ogImage": "og.jpg",
+  "keyFacts": [
+    {
+      "text": "The core was a 6.2 kg sphere of plutonium about 89 mm across, the third bomb core of 1945.",
+      "source": "https://ncsp.llnl.gov/sites/ncsp/files/2021-05/la-13638.pdf"
+    },
+    {
+      "text": "Only about 0.21% of plutonium-239's fission neutrons are delayed, against 0.65% for uranium-235.",
+      "source": "https://ncsp.llnl.gov/sites/ncsp/files/2021-05/la-13638.pdf"
+    },
+    {
+      "text": "Prompt neutrons drive the next fission in about 10 nanoseconds; delayed ones take seconds.",
+      "source": "https://ncsp.llnl.gov/sites/ncsp/files/2021-05/la-13638.pdf"
+    },
+    {
+      "text": "Slotin's burst was about 3 × 10^15 fissions, energy equal to roughly 23 grams of TNT.",
+      "source": "https://ncsp.llnl.gov/sites/ncsp/files/2021-05/la-13638.pdf"
+    },
+    {
+      "text": "The blue flash was ionized air: Cherenkov light in air needs electrons above about 20 MeV.",
+      "source": "https://www.osti.gov/biblio/5625645"
+    },
+    {
+      "text": "Doses were reconstructed from radioactive sodium-24 created in the men's own blood.",
+      "source": "https://www.osti.gov/biblio/5625645"
+    },
+    {
+      "text": "The core was melted down in the summer of 1946, not used in the Bikini tests.",
+      "source": "https://blog.nuclearsecrecy.com/"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.osti.gov/biblio/5625645",
+      "label": "osti.gov"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14895043/",
+      "label": "pubmed.ncbi.nlm.nih.gov"
+    },
+    {
+      "url": "https://ncsp.llnl.gov/sites/ncsp/files/2021-05/la-13638.pdf",
+      "label": "ncsp.llnl.gov: la 13638"
+    },
+    {
+      "url": "https://www.osti.gov/",
+      "label": "osti.gov"
+    },
+    {
+      "url": "https://ahf.nuclearmuseum.org/",
+      "label": "ahf.nuclearmuseum.org"
+    },
+    {
+      "url": "https://www.losalamoshistory.org/",
+      "label": "losalamoshistory.org"
+    },
+    {
+      "url": "https://www.nps.gov/mapr/",
+      "label": "nps.gov: mapr"
+    },
+    {
+      "url": "https://blog.nuclearsecrecy.com/",
+      "label": "blog.nuclearsecrecy.com"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5610027/",
+      "label": "pmc.ncbi.nlm.nih.gov: PMC5610027"
+    }
+  ],
+  "credits": [],
+  "hasArticle": true,
+  "hasResearch": true,
+  "transcript": [],
+  "exportedAt": "2026-12-14T03:49:57+00:00"
+}

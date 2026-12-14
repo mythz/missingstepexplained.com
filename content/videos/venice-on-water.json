@@ -1,0 +1,128 @@
+{
+  "slug": "venice-on-water",
+  "videoId": "VS0JJTKUT2U",
+  "status": "scheduled",
+  "publishAt": "2026-12-16T17:00:00Z",
+  "publishedAt": "2026-12-13T05:17:54Z",
+  "title": "How Venice Stands on Mud (Not Water)",
+  "series": "impossible-places",
+  "summary": "Venice stands on short wooden piles in soft lagoon mud. They don't reach solid ground: crowded together, they turn the mud into a firm block, and the wood survives because it is sealed away from oxygen.",
+  "hook": "Venice's palaces stand on wooden poles pushed into mud at the bottom of a lagoon. Wood rots and mud squeezes. So how has the city stood for a thousand years?",
+  "missingStep": "The piles don't carry Venice down to solid ground. Most are only one to three metres long and never reach a hard layer. Driven in almost touching, they stiffen the soft mud into a single firm block. The city stands on improved mud, and the wood survives because, sealed from oxygen, almost nothing can eat it.",
+  "takeaway": "Venice doesn't stand on its piles. It stands on the mud the piles turned into ground, kept wet so the wood survives.",
+  "durationS": 434,
+  "tags": [
+    "How Venice Stands on Mud (Not Water)",
+    "science explained",
+    "explainer",
+    "The Missing Step"
+  ],
+  "chapters": [
+    {
+      "t": 25,
+      "title": null,
+      "image": "ch-01.webp"
+    },
+    {
+      "t": 84,
+      "title": null,
+      "image": "ch-02.webp"
+    },
+    {
+      "t": 148,
+      "title": null,
+      "image": "ch-03.webp"
+    },
+    {
+      "t": 212,
+      "title": null,
+      "image": "ch-04.webp"
+    },
+    {
+      "t": 275,
+      "title": null,
+      "image": "ch-05.webp"
+    },
+    {
+      "t": 339,
+      "title": null,
+      "image": "ch-06.webp"
+    }
+  ],
+  "chaptersAreMoments": true,
+  "thumbnail": "thumb.webp",
+  "ogImage": "og.jpg",
+  "keyFacts": [
+    {
+      "text": "Typical Venetian foundation piles are only 1 to 3 metres long and 15 to 20 cm across.",
+      "source": "https://associazionegeotecnica.it/wp-content/uploads/2017/05/rig_2_2014_ceccato_analysis_of_degradation_effect_on_the_wooden_foundations_in_venice_.pdf"
+    },
+    {
+      "text": "The hard caranto clay lies about 5 to 12 metres down, and may be missing under half the historic city.",
+      "source": "https://www.earth-prints.org/handle/2122/9175"
+    },
+    {
+      "text": "Under some walls, wood fills about half the foundation area; under Santa Maria Maggiore, close to 80%.",
+      "source": "https://associazionegeotecnica.it/wp-content/uploads/2017/05/rig_2_2014_ceccato_analysis_of_degradation_effect_on_the_wooden_foundations_in_venice_.pdf"
+    },
+    {
+      "text": "The alder piles under St Mark's bell tower were in good condition in 1903, after about a thousand years.",
+      "source": "https://en.wikipedia.org/wiki/St_Mark%27s_Campanile"
+    },
+    {
+      "text": "Bacteria that degrade wood without oxygen were found active at all 27 sites the BACPOLES project sampled.",
+      "source": "https://www.shr.nl/app/uploads/2024/03/2005-0101-final-report-european-project-bacpoles.pdf"
+    },
+    {
+      "text": "Relative sea level at Venice has risen about 2.5 mm a year since 1872, about half from subsidence.",
+      "source": "https://doi.org/10.5194/nhess-21-2643-2021"
+    },
+    {
+      "text": "The record acqua alta, on 4 November 1966, reached 194 cm.",
+      "source": "https://doi.org/10.5194/nhess-21-2643-2021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://associazionegeotecnica.it/wp-content/uploads/2017/05/rig_2_2014_ceccato_analysis_of_degradation_effect_on_the_wooden_foundations_in_venice_.pdf",
+      "label": "associazionegeotecnica.it"
+    },
+    {
+      "url": "https://www.shr.nl/app/uploads/2024/03/2005-0101-final-report-european-project-bacpoles.pdf",
+      "label": "shr.nl: 2005 0101 final report european project bacpoles"
+    },
+    {
+      "url": "https://doi.org/10.5194/nhess-21-2643-2021",
+      "label": "doi.org: nhess 21 2643 2021"
+    },
+    {
+      "url": "https://distantreader.org/stacks/journals/amq/amq-586.pdf",
+      "label": "distantreader.org: amq 586"
+    },
+    {
+      "url": "https://www.gutenberg.org/ebooks/18590",
+      "label": "gutenberg.org"
+    },
+    {
+      "url": "https://www.earth-prints.org/handle/2122/9175",
+      "label": "earth-prints.org"
+    },
+    {
+      "url": "https://doi.org/10.1080/17480272.2025.2466104",
+      "label": "doi.org"
+    },
+    {
+      "url": "https://earthobservatory.nasa.gov/images/149151/venice-holds-back-the-adriatic-sea",
+      "label": "earthobservatory.nasa.gov: venice holds back the adriatic sea"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/St_Mark%27s_Campanile",
+      "label": "Wikipedia: St Mark's Campanile"
+    }
+  ],
+  "credits": [],
+  "hasArticle": true,
+  "hasResearch": false,
+  "transcript": [],
+  "exportedAt": "2026-12-14T03:09:27+00:00"
+}

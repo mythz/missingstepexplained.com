@@ -1,0 +1,190 @@
+{
+  "slug": "lake-peigneur",
+  "videoId": "ayEhojlbgQc",
+  "status": "scheduled",
+  "publishAt": "2026-12-14T17:00:00Z",
+  "publishedAt": "2026-12-13T05:09:20Z",
+  "title": "How a 14-Inch Drill Bit Swallowed an Entire Lake",
+  "series": "why-it-failed",
+  "summary": "In 1980 a 14-inch oil drill punched into a salt mine beneath Lake Peigneur, Louisiana, and the whole lake drained in a morning. The hole didn't stay 14 inches wide: fresh water dissolved the salt around it.",
+  "hook": "How can a 14-inch hole — about the size of a medium pizza — drain an entire 3.5-billion-gallon lake in a single morning, swallow 11 barges and a botanical garden, and force a 12-mile river to flow backward?",
+  "missingStep": "The lake was fresh water and the mine below was cut into a salt dome. Water pouring through the 14-inch hole didn't just flow through it: it dissolved the salt walls around it, widening the hole, letting in more fresh water that dissolved even more salt. That runaway feedback turned a hole that should have taken months to drain the lake into a collapse that took hours.",
+  "takeaway": "When the flow through a breach dissolves the barrier around it, the leak builds a bigger leak, and months become minutes.",
+  "durationS": 544,
+  "tags": [
+    "Lake Peigneur",
+    "Lake Peigneur disaster",
+    "engineering disaster",
+    "why it failed",
+    "salt dome",
+    "Jefferson Island",
+    "sinkhole",
+    "fluid mechanics",
+    "geology explained",
+    "The Missing Step"
+  ],
+  "chapters": [
+    {
+      "t": 0,
+      "title": "How a 14-Inch Hole Swallowed a Lake",
+      "image": "ch-01.webp"
+    },
+    {
+      "t": 25,
+      "title": "The Hidden Salt Dome Under Lake Peigneur",
+      "image": "ch-02.webp"
+    },
+    {
+      "t": 72,
+      "title": "Inside the Diamond Crystal Salt Mine",
+      "image": "ch-03.webp"
+    },
+    {
+      "t": 107,
+      "title": "5:25 AM: The Drill Bit Pierces the Mine",
+      "image": "ch-04.webp"
+    },
+    {
+      "t": 153,
+      "title": "Why a Fixed 14-Inch Hole Would Take Over 3 Months",
+      "image": "ch-05.webp"
+    },
+    {
+      "t": 222,
+      "title": "The Missing Step: Runaway Salt Dissolution",
+      "image": "ch-06.webp"
+    },
+    {
+      "t": 291,
+      "title": "Collapsing the 70-Foot Salt Pillars",
+      "image": "ch-07.webp"
+    },
+    {
+      "t": 331,
+      "title": "The Race to Rescue 55 Miners on One Elevator",
+      "image": "ch-08.webp"
+    },
+    {
+      "t": 371,
+      "title": "The Whirlpool, 400-Foot Geysers & 164-Foot Waterfall",
+      "image": "ch-09.webp"
+    },
+    {
+      "t": 445,
+      "title": "Resurfaced Barges, MSHA's Verdict & What Changed",
+      "image": "ch-10.webp"
+    }
+  ],
+  "chaptersAreMoments": false,
+  "thumbnail": "thumb.webp",
+  "ogImage": "og.jpg",
+  "keyFacts": [
+    {
+      "text": "About 3.5 billion gallons of water drained from Lake Peigneur on 20 November 1980.",
+      "source": "https://web.archive.org/web/20150924143856/https://www.epa.gov/waters/tmdldocs/FTNLakePeigneur.pdf"
+    },
+    {
+      "text": "The drill bit was 14 inches wide and hit the mine's 1,300-foot level at a depth of 1,228 feet.",
+      "source": "https://64parishes.org/entry/lake-peigneur-disaster"
+    },
+    {
+      "text": "Through a fixed 14-inch hole, draining the lake would have taken more than 100 days."
+    },
+    {
+      "text": "A gallon of fresh water can dissolve about three pounds of rock salt."
+    },
+    {
+      "text": "All 55 miners escaped, eight at a time in a single lift; no one was killed.",
+      "source": "https://64parishes.org/entry/lake-peigneur-disaster"
+    },
+    {
+      "text": "The reversed Delcambre Canal made a waterfall about 164 feet high, the tallest in Louisiana's history.",
+      "source": "https://64parishes.org/entry/lake-peigneur-disaster"
+    },
+    {
+      "text": "The lake went from about 10 feet deep and fresh to about 200 feet deep and brackish.",
+      "source": "https://doi.org/10.1016/S0169-555X(02)00086-7"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/20150924143856/https://www.epa.gov/waters/tmdldocs/FTNLakePeigneur.pdf",
+      "label": "web.archive.org: FTNLakePeigneur"
+    },
+    {
+      "url": "https://64parishes.org/entry/lake-peigneur-disaster",
+      "label": "64parishes.org: lake peigneur disaster"
+    },
+    {
+      "url": "https://doi.org/10.1016/S0169-555X(02)00086-7",
+      "label": "doi.org: S0169 555X(02)00086 7"
+    }
+  ],
+  "credits": [
+    "U.S. Mine Safety and Health Administration (MSHA), The Jefferson Island Mine Inundation (August 13, 1981)",
+    "W. J. Autin (2002), Landscape evolution of the Five Islands of south Louisiana, Geomorphology 47(2-4), 227-244",
+    "U.S. EPA (2002), Lake Peigneur TMDLs for Dissolved Oxygen and Nutrients",
+    "64 Parishes (Louisiana Endowment for the Humanities), Lake Peigneur Disaster"
+  ],
+  "hasArticle": true,
+  "hasResearch": false,
+  "transcript": [
+    {
+      "t": 0,
+      "text": "How could a hole 14 inches wide, roughly the size of a medium pizza, drain an entire 3.5 billion gallon lake in a single morning? And how did that same tiny hole manage to swallow 11 barges, a tugboat, and force a 12-mile coastal canal to flow backward? To understand the mechanics of this disaster, we have to look at what Lake Peigneur used to be. Before November 20, 1980, this was a calm, unremarkable fishing spot in southern Louisiana. The freshwater basin covered over 1,000 acres, but it was shallow, averaging only 10 feet deep. But geology is three-dimensional."
+    },
+    {
+      "t": 40,
+      "text": "As this cross-section shows, that shallow blue lake was resting directly on top of the Jefferson Island salt dome. This is a mile-wide pillar of ancient rock salt, pushed up from deep within the earth over millions of years, stopping just short of the surface. That flat, quiet fishing spot was actually a fragile geological boundary. It was a thin ceiling of mud and clay separating a massive body of wet earth above from a towering column of completely dry, highly soluble rock below. Deep inside that dry rock salt, the Diamond Crystal Salt Company had carved an enormous subterranean city."
+    },
+    {
+      "t": 79,
+      "text": "Using a technique called room and pillar mining, they excavated cathedral-sized rooms, 80 to 100 feet tall, leaving behind massive 70-foot-wide pillars of untouched salt to hold up the ceiling. At the exact same time, oil companies were hunting for petroleum trapped along the outer edges of that very same salt dome. They positioned floating drilling rigs right on the surface of the lake, aiming their drill bits down the exterior flanks of the salt wall. At 5:25 a.m. on the morning of November 20, a 14-inch-tall, 10-inch-tall, 10 -inch-tall, 10-inch-tall, 10-inch-tall, 10-inch-tall, 10-inch-tall, drill assembly operated for Texaco suddenly jammed at 1,228 feet beneath the lake bed."
+    },
+    {
+      "t": 118,
+      "text": "They hadn't hit a pocket of hard rock. The drill had pierced the ceiling of an inactive, excavated gallery inside the salt mine. The crew spent the next two and a half hours trying to wrestle the stuck pipe free. Then the entire 130-foot steel rig began to tilt. The workers scrambled to shore just before the massive derrick slipped under the water and disappeared. A 130-foot tower cannot hide inside a 10-foot-deep lake. For the drilling rig to sink completely out of sight, the physical floor of Lake Peigneur had to have given way."
+    },
+    {
+      "t": 153,
+      "text": "When people tell the story of Lake Peigneur, they usually describe it as pulling the plug out of a bathtub. That image works for the whirlpool on the surface, but it completely ignores the actual physics of the hole itself. Look at this diagram, comparing the dimensions. We have 3.5 billion gallons of water sitting above the surface of the lake. This is above a 14-inch puncture. That drill hole has a cross-sectional area of just 1.07 square feet. It is an extreme physical bottleneck. As the math on screen shows, even if you assume the water is screaming down that shaft at the speed of an Olympic sprinter, a fixed pipe of that size can only pass a few hundred gallons per second."
+    },
+    {
+      "t": 194,
+      "text": "At that maximum flow rate, draining the entirety of Lake Peigneur would take well over three months. But Lake Peigneur did not. Lake Peigneur did not drain in three months. By mid-afternoon on the exact same day, all 3.5 billion gallons were gone. The math of a fixed pipe proves that standard fluid friction was bypassed. A 14-inch hole cannot swallow a lake in a single morning, unless the hole itself refuses to stay 14 inches wide. What triggered that expansion is a process known as runaway freshwater-on-salt dissolution."
+    },
+    {
+      "t": 228,
+      "text": "This diagram shows the first force at play. Intense hydrostatic pressure. A 1,228-foot column of water presses down with 532 pounds per square inch. Because the empty mine below was at normal atmospheric pressure, the lake water blasted down the borehole like an industrial pressure washer. As you can see happening here, the second force is extreme chemical solubility. Rock salt melts in fresh water. Every single gallon of unsaturated lake water rushing down that shaft was capable of dissolving water. Dissolving three solid pounds of salt from the walls of the hole."
+    },
+    {
+      "t": 264,
+      "text": "The final ingredient is geometry. The area of a circle grows with the square of its diameter. When the rushing water dissolved enough salt to widen the hole 10 times over, it allowed 100 times more water through. That extra water melted the walls even faster. The throat of the puncture rapidly ate itself outward into a colossal, roaring subterranean funnel. Down in the mine, those billions of gallons of rushing fresh water slammed into the cavern's load-bearing skeleton."
+    },
+    {
+      "t": 299,
+      "text": "The water began violently scouring the bases of the massive 70-foot salt pillars holding up the roof. When those support pillars lost their thickness, they could no longer hold up the millions of tons of rock above them. The pillars dissolved, the cavern ceilings crushed inward, and the muddy lakebed of Lake Peigneur simply fell out from under the water. The leaking fluid chemically destroyed the exact barrier trying to hold it back. The failure became its own accelerator. A quarter-mile underground, mine electrician Junius Gaddison heard the roar of the muddy water and immediately flashed the mine's electrical lights three times, the universal signal to evacuate."
+    },
+    {
+      "t": 344,
+      "text": "maintenance foreman Randy LaSalle drove a truck deep into the remote corridors, to hunt down the stragglers. The crew converged on a terrifying bottleneck. The mine's only operational elevator could carry just eight people at a time. While the muddy lake water rapidly filled the dark drifts, the hoist cycled relentlessly up and down the 1,300-foot vertical shaft until all 55 miners reached the surface alive. Up on the surface, local fisherman Leonce Viator Jr. gunned his small aluminum boat toward the shore to escape a massive swirling crater. He tied his skiff to a cypress tree and scrambled up the bank, only to watch the mud give way as both his boat and the tree were dragged down into the earth. The widening vortex acted as a massive vacuum."
+    },
+    {
+      "t": 393,
+      "text": "It swallowed the drilling rig, 11 supply barges, and a tugboat, and sheared off 65 acres of the adjacent Live Oak Gardens botanical estate. The displacement triggered bizarre physical side effects. The Diamond Crystal Mine had been full of air. As billions of gallons of water thundered into the caverns, trapped air blasted violently back up the mine shafts, creating geysers 400 feet tall. Emptying the lake dropped the basin far below sea level, creating a hydraulic vacuum that pulled saltwater backward from the Gulf of Mexico."
+    },
+    {
+      "t": 427,
+      "text": "The 12-mile Delcambre Canal reversed its flow entirely, pouring over the rim of the empty crater to form a temporary 164-foot waterfall. The sudden obliteration of the subterranean world caused the surface landscape to be entirely consumed by its own geography. A few days later, the flooded caverns finally filled. Once the water pressure equalized, nine of the 11 sunken barges bobbed right back up to the surface of the lake like corks. The Federal Mine Safety and Health Administration investigated the incident in 1981."
+    },
+    {
+      "t": 462,
+      "text": "But because the subterranean vortex had permanently washed away, all physical evidence, and flooded the mine beneath hundreds of feet of water, investigators could never definitively prove whether Texaco drilled in the wrong spot, or if the salt mine's underground maps were simply inaccurate. The companies eventually settled out of court. Lake Peigneur was transformed overnight. The shallow 10-foot freshwater fishing hole permanently became a 200-foot deep brackish saltwater lake."
+    },
+    {
+      "t": 495,
+      "text": "a small flaw in a stable material usually stays small, giving you time to react. But a leak inside a soluble material creates a positive feedback failure. The water dissolves the wall, which lets in more water, which dissolves the wall faster. The time window to stop the disaster collapses instantly. True safety relies on knowing exactly what happens when a material meets the wrong neighbor. Because a geological pillar capable of holding up millions of tons of earth for tens of millions of years can vanish in hours, the moment it is introduced to a single column of freshwater."
+    }
+  ],
+  "exportedAt": "2026-12-14T03:09:27+00:00"
+}
