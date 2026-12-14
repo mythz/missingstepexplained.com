@@ -1,0 +1,328 @@
+{
+  "slug": "nile",
+  "videoId": "DVl9v0CqQj0",
+  "status": "public",
+  "publishAt": "2026-12-12T17:00:08Z",
+  "publishedAt": "2026-12-12T17:00:08Z",
+  "title": "How the Nile Crosses the Sahara Without Drying Up",
+  "series": "impossible-places",
+  "summary": "For almost 2,700 km the Nile crosses the Sahara without a single tributary, through country that gets almost no rain at all. It should shrink to nothing. It doesn't. We fly the whole river, in 3D and in real satellite imagery, from Lake Victoria to the Mediterranean, to find out why: the swamp that drinks half its water, the highlands that really feed it, the bend that turns it backwards, and the dam that stores its flood.",
+  "hook": "For almost 2,700 km the Nile crosses the Sahara without a single tributary, through country that gets almost no rain at all. It should shrink to nothing. Why doesn't it?",
+  "missingStep": "The water doesn't come from where most people think. Lake Victoria's White Nile loses about half its flow in the Sudd swamp. The river survives the desert because the Ethiopian monsoon floods the Blue Nile and Atbara every summer, supplying about 85% of the water that reaches Egypt, and Lake Nasser now stores that flood and releases it through the year.",
+  "takeaway": "",
+  "durationS": 537,
+  "tags": [
+    "Nile",
+    "Nile River",
+    "Sahara",
+    "geography",
+    "3D map",
+    "Egypt",
+    "Sudan",
+    "Ethiopia",
+    "Uganda",
+    "Blue Nile",
+    "White Nile",
+    "Lake Victoria"
+  ],
+  "chapters": [
+    {
+      "t": 0,
+      "title": "The paradox",
+      "image": "ch-01.webp"
+    },
+    {
+      "t": 41,
+      "title": "The route",
+      "image": "ch-02.webp"
+    },
+    {
+      "t": 52,
+      "title": "The obvious answer",
+      "image": "ch-03.webp"
+    },
+    {
+      "t": 91,
+      "title": "Into the Rift",
+      "image": "ch-04.webp"
+    },
+    {
+      "t": 122,
+      "title": "The swamp",
+      "image": "ch-05.webp"
+    },
+    {
+      "t": 166,
+      "title": "The real source",
+      "image": "ch-06.webp"
+    },
+    {
+      "t": 250,
+      "title": "The last river",
+      "image": "ch-07.webp"
+    },
+    {
+      "t": 276,
+      "title": "The bend",
+      "image": "ch-08.webp"
+    },
+    {
+      "t": 317,
+      "title": "The lake in the desert",
+      "image": "ch-09.webp"
+    },
+    {
+      "t": 400,
+      "title": "The green line",
+      "image": "ch-10.webp"
+    },
+    {
+      "t": 428,
+      "title": "The delta",
+      "image": "ch-11.webp"
+    },
+    {
+      "t": 461,
+      "title": "The answer",
+      "image": "ch-12.webp"
+    }
+  ],
+  "chaptersAreMoments": false,
+  "thumbnail": "thumb.webp",
+  "ogImage": "og.jpg",
+  "keyFacts": [],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Murchison_Falls",
+      "label": "Wikipedia: Murchison Falls"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nile_Delta",
+      "label": "Wikipedia: Nile Delta"
+    },
+    {
+      "url": "https://www.britannica.com/place/Nile-River",
+      "label": "britannica.com: Nile River"
+    },
+    {
+      "url": "https://www.britannica.com/place/Nile-River/Climate-and-hydrology",
+      "label": "britannica.com: Climate and hydrology"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nile",
+      "label": "Wikipedia: Nile"
+    },
+    {
+      "url": "https://www.cia.gov/the-world-factbook/about/archives/2022/countries/egypt",
+      "label": "cia.gov: egypt"
+    },
+    {
+      "url": "https://www.fao.org/fileadmin/user_upload/aquastat/pdf_files/EGY_egypt_cp.pdf",
+      "label": "fao.org: EGY egypt cp"
+    },
+    {
+      "url": "https://www.cairo.gov.eg/en/news/news-eng/2025/1aa7f2e31cf84a1f931d520fa095dd36",
+      "label": "cairo.gov.eg"
+    },
+    {
+      "url": "https://www.britannica.com/place/Ripon-Falls",
+      "label": "britannica.com: Ripon Falls"
+    },
+    {
+      "url": "https://wldb.ilec.or.jp/Display/html/3600",
+      "label": "wldb.ilec.or.jp"
+    },
+    {
+      "url": "https://www.frontiersin.org/articles/10.3389/fmars.2023.1226379",
+      "label": "frontiersin.org: fmars.2023.1226379"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Lake_Victoria",
+      "label": "Wikipedia: Lake Victoria"
+    },
+    {
+      "url": "https://ui.adsabs.harvard.edu/abs/2014WetEM..22..191M/abstract",
+      "label": "ui.adsabs.harvard.edu: abstract"
+    },
+    {
+      "url": "https://hess.copernicus.org/articles/10/507/2006/hess-10-507-2006.pdf",
+      "label": "hess.copernicus.org: hess 10 507 2006"
+    },
+    {
+      "url": "https://e360.yale.edu/features/will-a-nile-canal-project-dry-up-africas-largest-wetland",
+      "label": "e360.yale.edu: will a nile canal project dry up africas largest wetland"
+    },
+    {
+      "url": "https://nilebasin.org/sites/default/files/2023-09/Water_Atlas_Main_Nile.pdf",
+      "label": "nilebasin.org: Water Atlas Main Nile"
+    },
+    {
+      "url": "https://scholarsmine.mst.edu/geosci_geo_peteng_facwork/1103",
+      "label": "scholarsmine.mst.edu"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nubian_Swell",
+      "label": "Wikipedia: Nubian Swell"
+    },
+    {
+      "url": "https://science.nasa.gov/earth/earth-observatory/the-great-bend-of-the-nile-day-and-night",
+      "label": "science.nasa.gov: the great bend of the nile day and night"
+    },
+    {
+      "url": "https://www.britannica.com/print/article/40203",
+      "label": "britannica.com"
+    },
+    {
+      "url": "https://www.enr.com/articles/61317-ethiopia-inaugurates-5b-renaissance-dam-africas-largest-hydropower-project",
+      "label": "enr.com"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Sahara",
+      "label": "Wikipedia: Sahara"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Aswan",
+      "label": "Wikipedia: Aswan"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Atbarah_River",
+      "label": "Wikipedia: Atbarah River"
+    },
+    {
+      "url": "https://wldb.ilec.or.jp/Lake/AFR-19",
+      "label": "wldb.ilec.or.jp: AFR 19"
+    },
+    {
+      "url": "https://www.fao.org/4/ad795b/AD795B15.htm",
+      "label": "fao.org: AD795B15"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nile_Waters_Agreement",
+      "label": "Wikipedia: Nile Waters Agreement"
+    },
+    {
+      "url": "https://www.britannica.com/place/Ethiopian-Plateau",
+      "label": "britannica.com: Ethiopian Plateau"
+    },
+    {
+      "url": "https://whc.unesco.org/en/story-abu-simbel",
+      "label": "whc.unesco.org: story abu simbel"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Lake_Nasser",
+      "label": "Wikipedia: Lake Nasser"
+    },
+    {
+      "url": "https://journals.ekb.eg/article_305524.html",
+      "label": "journals.ekb.eg: article 305524"
+    },
+    {
+      "url": "https://mdpi.com/2073-4441/13/6/769",
+      "label": "mdpi.com"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Wadi_Halfa",
+      "label": "Wikipedia: Wadi Halfa"
+    },
+    {
+      "url": "https://www.britannica.com/place/Atacama-Desert",
+      "label": "britannica.com: Atacama Desert"
+    },
+    {
+      "url": "https://www.britannica.com/place/Amazon-Rainforest",
+      "label": "britannica.com: Amazon Rainforest"
+    }
+  ],
+  "credits": [
+    "NASA Blue Marble Next Generation (NASA Earth Observatory / GIBS), public domain",
+    "Borders, rivers and places: Natural Earth (public domain), naturalearthdata.com",
+    "Night lights: NASA Black Marble 2016 (NASA Earth Observatory / GIBS), public domain",
+    "Sentinel-2 cloudless – https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016), CC BY 4.0",
+    "Elevation: AWS Terrain Tiles (Mapzen/Tilezen) from SRTM, GMTED2010, ETOPO1 (public domain) and regional sources listed at github.com/tilezen/joerd/blob/master/docs/attribution.md",
+    "Relief basemap rendered by the channel from NASA Blue Marble imagery (public domain) and SRTM/GMTED/ETOPO1 elevation via AWS Terrain Tiles",
+    "Dror Feitelson, CC BY-SA 3.0",
+    "Sjoerdug, CC BY-SA 4.0",
+    "Royal Museums Greenwich, public domain",
+    "public domain",
+    "Joanne Mumbey, CC BY-SA 2.0",
+    "public domain",
+    "Albert Backer, CC BY-SA 3.0",
+    "CGOBT/INPE, CC BY-SA 2.0",
+    "CPWF Basin Focal Project, CC BY 2.0",
+    "Walter Mittelholzer, public domain (ETH Library)",
+    "Walter Mittelholzer, public domain (ETH Library)",
+    "Radosław Botev, CC BY 3.0 PL",
+    "Radosław Botev, CC BY 3.0 PL",
+    "Museo Egizio, Turin, CC0",
+    "UNESCO/A. Vorontzoff, CC BY-SA 3.0 IGO",
+    "contains modified Copernicus Sentinel data (2022), processed by ESA, CC BY-SA 3.0 IGO",
+    "NASA, public domain",
+    "NASA, public domain",
+    "CSU/CIRA & NOAA/NESDIS, public domain"
+  ],
+  "hasArticle": false,
+  "hasResearch": false,
+  "transcript": [
+    {
+      "t": 0,
+      "text": "This is the Sahara. A desert roughly the size of the United States, where some places go years without rain. And right across it runs a river. For almost 2,700 kilometres, nothing flows into it. No tributaries. Almost no rain. The sun pulls water out of it every day, and more than a hundred million people take what they need to live. By the usual rules, this river should shrink to nothing long before it reaches the sea. It doesn't. So today, we fly the Nile, from the great lake where it starts to the sea, and let the land explain how."
+    },
+    {
+      "t": 41,
+      "text": "Keep one question in mind as we go. Where does the water that reaches Egypt actually come from? Because the obvious answer is mostly wrong. We start at Jinja, in Uganda, where Africa's largest lake spills out into a river. Lake Victoria is the largest tropical lake on Earth, and most of its water arrives in the simplest way possible: as rain, falling straight onto the lake. In 1862, the explorer John Hanning Speke stood at a waterfall here and declared that he'd found the source of the Nile."
+    },
+    {
+      "t": 74,
+      "text": "That waterfall is gone. It drowned in 1954, behind a dam. So here's the obvious answer. The Nile begins deep in the wet tropics: a huge lake, topped up by equatorial rain, pouring north. Surely that's what carries it through the desert. Hold that thought. Heading north, the young Nile winds through Lake Kyoga, more papyrus than water. Then the ground falls away. This is the western branch of the East African Rift, where the continent is slowly being pulled apart. At Murchison Falls, the entire river is forced through a gap about 7 metres wide, and drops about 43 metres towards the floor of the rift."
+    },
+    {
+      "t": 113,
+      "text": "It pours into Lake Albert, and leaves heading north again. From here, it has only about 600 metres left to fall, spread over thousands of kilometres. Then, in South Sudan, the land goes almost perfectly flat, and something goes wrong. The river loses its banks. It spreads out into the Sudd, one of the largest wetlands on Earth: a maze of channels, papyrus and floating islands. Spread thin under the tropical sun, the water evaporates, or is drawn up by the plants. About half of everything that flows into the Sudd never comes out the other side."
+    },
+    {
+      "t": 149,
+      "text": "So much for the obvious answer. Half of what the great lakes send north never makes it out of South Sudan. Engineers once tried to dig a shortcut around the swamp: the Jonglei Canal. Civil war stopped the digging in 1984, long before it was finished. The swamp is still there. So where does the Nile's water really come from? Look east. Much of the Ethiopian Highlands lies more than two thousand metres above sea level, far above the plains around them. Every summer, monsoon winds drive moist air up against them, and it rains, hard, for months."
+    },
+    {
+      "t": 184,
+      "text": "That water pours off the plateau into the Blue Nile, the Atbara and the Sobat, and races down deep gorges towards Sudan. Here's the surprise. On average, the Blue Nile alone carries about 60 percent of the water that reaches Egypt. Add Ethiopia's other rivers, and the highlands supply around 85 percent. At the height of the summer flood, it's up to 95 percent. The long White Nile from Lake Victoria still matters. In April and May, when Ethiopia is dry, it supplies more than 80 percent of the flow: it's the steady baseline."
+    },
+    {
+      "t": 218,
+      "text": "But the flood that carries the Nile through the desert comes from mountains most people never connect with Egypt at all. That summer pulse is what Egyptians waited for every year, for thousands of years, without ever seeing where it came from. But that leaves a second puzzle. If most of Egypt's water arrives in one short summer flood, how does Egypt have water all year round? The answer is waiting in the middle of the desert. The two rivers meet at Khartoum. From the air you can see them run side by side for a while, each its own colour, before they blend into one."
+    },
+    {
+      "t": 251,
+      "text": "A little further north, the Atbara arrives, also from Ethiopia, and so seasonal that in the dry months it can shrink to a chain of pools. It is the last river the Nile will ever receive. From here to the Mediterranean, almost 2,700 kilometres, nothing else flows in. Geographers call this an exotic river: its water comes from somewhere else entirely, and the desert only takes. And then, in the middle of the desert, the Nile turns around. Instead of heading for the sea, it swings south-west for hundreds of kilometres, then north again, tracing a giant S across Sudan."
+    },
+    {
+      "t": 290,
+      "text": "The cause is under the sand. The river is crossing a broad bulge in the Earth's crust called the Nubian Swell. As the land rose, the Nile was pushed aside, along old faults in the rock. Where it cuts across the hard rock of the swell, it can't carve a smooth bed. Those rough stretches are the cataracts, the rapids that blocked boats for thousands of years. Four of the six classic cataracts sit on this one bulge. Past the bend, the river stops flowing at all, and becomes a lake. Lake Nasser stretches about 500 kilometres, from Sudan deep into Egypt."
+    },
+    {
+      "t": 326,
+      "text": "At its northern end stands the Aswan High Dam, finished in 1970: 111 metres high, and nearly 4 kilometres long. Aswan itself gets, on average, less than a millimetre of rain a year. And this is how a summer flood became a year-round river. The reservoir can hold roughly 160 billion cubic metres of water: close to two years of the entire river, and about 90 billion of that can actually be drawn on. The summer flood from Ethiopia is caught here, and let out through the rest of the year."
+    },
+    {
+      "t": 359,
+      "text": "The lake had a price. It drowned Nubia, and roughly a hundred thousand Nubians were moved from their villages. Even the temples of Abu Simbel had to be cut into more than a thousand blocks, and rebuilt sixty-five metres higher. The dam ended the annual flood in Egypt. Farmers all along the valley could now grow two, sometimes three crops a year. But the dam also traps the silt: the dark mud that once renewed Egypt's fields every summer. Even here, the desert takes its share of the river. Under this sun, Lake Nasser loses somewhere between 10 and 16 billion cubic metres of water a year to evaporation: about a sixth of everything the river brings."
+    },
+    {
+      "t": 401,
+      "text": "Below Aswan, look at the edge of the fields. There's no gradual change. Green on one side, bare desert on the other, sometimes in the space of a single step. That edge is the reach of the water. The valley is only a few kilometres wide for most of its length, and about 95 percent of Egyptians live along it and in its delta, on roughly 5 percent of the land. From space, at night, you can see it. Egypt is a line of light. At Cairo, one of Africa's largest cities, the valley finally opens into the delta: a triangle of farmland built from Ethiopian mud, carried here over thousands of years."
+    },
+    {
+      "t": 439,
+      "text": "Without new silt, that triangle is slowly losing ground to the sea. Near Rosetta, the coast has been eaten back since the dam cut off the supply. And then, at the end of a river some 6,650 kilometres long, the Nile reaches the Mediterranean. Or what's left of it does. Since the dam, the great summer flood no longer reaches the sea at all. So how does a river cross the Sahara without drying up? Not mainly because of the lake at its start: the swamp takes half of that, and it only keeps a steady trickle going."
+    },
+    {
+      "t": 472,
+      "text": "It survives because once a year, monsoon rain on the Ethiopian Highlands sends down a flood so big that it can lose water for 2,700 kilometres and still reach Egypt. And today, a dam in the desert catches that flood, and hands it out through the year. That's how more than a hundred million people can live along one thin green line. And it's why Ethiopia's new dam on the Blue Nile, inaugurated in 2025, is watched so closely downstream. Its reservoir can hold about 74 billion cubic metres: most of a year of the river Egypt depends on."
+    },
+    {
+      "t": 505,
+      "text": "The Nile isn't really a river of the desert. It's a delivery system, carrying the rain of the mountains into one of the driest places on Earth. Next, we fly the wall that splits a continent: the Andes, with the driest desert on Earth on one side, and the greatest rainforest on the other."
+    }
+  ],
+  "exportedAt": "2026-12-14T02:27:04+00:00"
+}

@@ -1,0 +1,136 @@
+{
+  "slug": "hyatt-regency-skywalks",
+  "videoId": "sHBXp_96g1w",
+  "status": "public",
+  "publishAt": "2026-12-12T13:30:03Z",
+  "publishedAt": "2026-12-12T13:30:03Z",
+  "title": "Why Moving One Rod 4 Inches Collapsed Two Skywalks",
+  "series": "why-it-failed",
+  "summary": "At 7:05 PM on July 17, 1981, sixty-four tons of concrete and steel tore loose inside the Kansas City Hyatt Regency atrium in under two seconds. The steel wasn't defective. The entire collapse came down to moving one steel rod four inches to the side.",
+  "hook": "On the evening of July 17, 1981, two suspended walkways tore loose inside the Kansas City Hyatt Regency atrium in under two seconds. The steel wasn't defective. So what brought down sixty-four tons of concrete and steel?",
+  "missingStep": "One change made on the way from drawing to fabrication: the single continuous hanger rod was split into two offset rods, moved four inches apart. That one change made the fourth-floor walkway's box-beam connection carry its own load plus the second-floor walkway hanging beneath it, roughly double what it was designed for, and the nut pulled through the beam.",
+  "takeaway": "",
+  "durationS": 479,
+  "tags": [
+    "hyatt regency walkway collapse",
+    "engineering disaster",
+    "forensic engineering",
+    "structural failure",
+    "civil engineering",
+    "engineering mistakes",
+    "nist investigation",
+    "margin of error",
+    "structural engineering",
+    "kansas city 1981"
+  ],
+  "chapters": [
+    {
+      "t": 0,
+      "title": "Cold Open — July 17, 1981",
+      "image": "ch-01.webp"
+    },
+    {
+      "t": 49,
+      "title": "The 1980 Architectural Showcase",
+      "image": "ch-02.webp"
+    },
+    {
+      "t": 102,
+      "title": "The Original Single-Rod Design",
+      "image": "ch-03.webp"
+    },
+    {
+      "t": 146,
+      "title": "The Shop-Floor Shortcut & Phone Call",
+      "image": "ch-04.webp"
+    },
+    {
+      "t": 223,
+      "title": "The Warning Nobody Heeded",
+      "image": "ch-05.webp"
+    },
+    {
+      "t": 260,
+      "title": "Why 4 Inches Doubled the Load",
+      "image": "ch-06.webp"
+    },
+    {
+      "t": 344,
+      "title": "7:05 PM — Two Seconds of Collapse",
+      "image": "ch-07.webp"
+    },
+    {
+      "t": 404,
+      "title": "Forensic Proof & Permanent Legacy",
+      "image": "ch-08.webp"
+    }
+  ],
+  "chaptersAreMoments": false,
+  "thumbnail": "thumb.webp",
+  "ogImage": "og.jpg",
+  "keyFacts": [],
+  "sources": [],
+  "credits": [
+    "National Bureau of Standards (NIST), NBSIR 82-2465: Investigation of the Kansas City Hyatt Regency Walkways Collapse (1982, U.S. Gov Public Domain)",
+    "Missouri Board for Architects, Professional Engineers and Land Surveyors (1985)",
+    "American Society of Civil Engineers (ASCE) Shop Drawing & Peer Review Guidelines",
+    "Archival Figures 5.4, 5.6, 5.7, and 5.30a via U.S. National Archives (NARA / NBS, Public Domain)"
+  ],
+  "hasArticle": false,
+  "hasResearch": false,
+  "transcript": [
+    {
+      "t": 0,
+      "text": "At 7.05 p.m. on July 17, 1981, more than 1,500 people packed the five-story atrium of the Hyatt Regency Hotel in Kansas City. Overhead two concrete and steel skywalks hung suspended from the roof trusses by slender vertical steel rods. Then a sharp cracking sound cut through the lobby music. In less than two seconds, 64 tons of steel and concrete tore loose and crashed four stories to the atrium floor. When federal investigators from the National Bureau of Standards arrived the next morning, they expected to find effective steel, bad concrete, or a botched weld."
+    },
+    {
+      "t": 38,
+      "text": "They found none of those. The entire catastrophe came down to one tiny sketch change approved over the telephone, moving a single steel rod just four inches to the side. The Kansas City Hyatt Regency had opened only one year earlier, in July 1980, as a showpiece of modern architecture. Its centerpiece was a soaring glass-roofed atrium connecting a 40-story guest tower to a multi-story function block. Three elevated pedestrian walkways crossed the open air between them. The third floor walkway sat offset to one side. The fourth floor and second floor walkways, however, were stacked directly on top of one another, each spanning 120 feet in four 30-foot bays."
+    },
+    {
+      "t": 79,
+      "text": "To keep the atrium area open, the architects wanted zero columns cluttering the lobby floor. Instead, the stacked walkways hung from the steel roof trusses by six pairs of one-and-a-quarter-inch threaded steel rods. Beneath each walkway deck ran transverse steel box beams, hollow rectangular tubes fabricated by welding two eight-inch structural C-channels, toe-to-toe along their flanged tips. Look at how the original structural drawings intended those hanger rods to work. A single continuous 46-foot steel rod dropped straight from the ceiling truss, passed cleanly through a hole in the fourth floor box beam, and continued 22 feet further down through the second floor box beam."
+    },
+    {
+      "t": 117,
+      "text": "Beneath each beam sat a flat washer and a heavy hexagonal nut. Here is the crucial detail. In this original design, the fourth floor nuts supported only the weight of the fourth floor walkway, call that load 1P. The second floor nuts supported only the weight of the second floor walkway, also 1P. Yes, the upper section of the steel rod itself carried 2P at the ceiling truss, which a solid one-and-a-quarter-inch steel bar could handle effortlessly. Neither box beam connection ever had to carry more than a single floor. On paper, the continuous rod looked clean and elegant. Inside the shop of Haven's Steel Company, the steel fabricator hired to build the walkways, it looked like a nightmare."
+    },
+    {
+      "t": 154,
+      "text": "Ordering and shipping 46-foot rods threaded over half their length was expensive and awkward. Worse, ironworkers assembling the fourth floor deck would have to spin a heavy steel nut more than 20 feet up the threads by hand, risking stripped threads all the way up. So in early 1979, a detailer at Haven's Steel sketched a practical work-around. Instead of one continuous 46-foot rod, use two shorter rods offset by just 4 inches. The upper rod would run from the ceiling truss down to the fourth floor box beam and stop there with a nut and washer. Then 4 inches further inward along the same hollow box beam, a second rod would hang down to carry the second floor walkway."
+    },
+    {
+      "t": 191,
+      "text": "To a casual eye glancing at a side elevation, both drawings look almost identical. According to later sworn testimony, Haven's Steel telephoned the structural engineering firm, Jack D. Gillum & Associates, to ask if the two-rod change was acceptable. As the Missouri licensing board later found, no calculations were ever performed on the revised hanger rod connection. No one checked the bearing stress on the fourth floor box beam. When the revised shop drawings arrived at the office, they were stamped, reviewed, and returned for fabrication. Even before the hotel opened, the building delivered a stark warning."
+    },
+    {
+      "t": 227,
+      "text": "In October 1979, during fast-track construction, 2,700 square feet of the atrium roof collapsed after an unrelated steel connection failed. Alarmed, the hotel owners asked the engineering firm to inspect every steel connection in the atrium. The firm assured them the entire atrium had been checked, yet the revised two-rod walkway hangers were never recalculated. Ten months later, in July 1980, the Hyatt Regency opened to the public, with 64 tons of concrete and steel hanging on a connection already stretched to its breaking point. Why did moving one rod four inches doom the entire structure?"
+    },
+    {
+      "t": 263,
+      "text": "Imagine two climbers hanging on a single vertical rope anchored to a ceiling. One grips the middle of the rope, the second grips the bottom. Each climber's hands only support their own body weight. Now change the setup. The first rope ends at the top climber, and a second rope hangs from the top climber's waist down to the second climber below. Instantly, the top climber's hands are holding both people, double the weight. That is exactly what the four-inch offset did to the fourth floor box beam. Every ounce of both walkways, 2P, now had to escape through a single point, the washer and nut at the bottom of the upper rod."
+    },
+    {
+      "t": 298,
+      "text": "Overnight, the load on that thin welded box beam connection doubled. And when federal engineers from the National Bureau of Standards tested full-scale replicas of that box beam in a hydraulic press, they uncovered a second shock. Each box beam consisted of two thin flanged C-channels welded toe-to-toe, with no internal stiffener plates and no heavy bearing plate beneath the washer. The washer sat directly over the thin longitudinal weld, seam joining the two-channel tips. In laboratory testing, even the original single-rod connection failed at just 53 to 60% of the Kansas City Building Code's minimum requirement."
+    },
+    {
+      "t": 337,
+      "text": "The original design barely had a margin of its own. The two-rod revision erased what little margin remained. By 7.05 p.m. on July 17, 1981, guests gathered along the fourth and second floor decks watching the weekly T-dance below. At fourth floor hangar connection U-4, the combined dead and live load reached roughly 20,700 pounds. Lab tests later measured the ultimate pull-through capacity of that exact connection at only 18,600 pounds. Under 20,000 pounds of downward force, the thin bottom flanges of the box beam bowed outward and split cleanly along the weld seam."
+    },
+    {
+      "t": 375,
+      "text": "The washer and nut tore straight through the bottom of the steel tube like a button ripping through thin fabric. Instantly, hangar U-4's load slammed onto the neighboring hangars along the 120-foot span. One after another, every fourth floor connection unzipped. The fourth floor skywalk plunged straight onto the second floor walkway beneath it, driving both decks onto the atrium floor in under two seconds. 114 people lost their lives and more than 200 were injured. Look at this archival photograph from the National Bureau of Standards investigation, report NBSIR 82-24-65."
+    },
+    {
+      "t": 411,
+      "text": "You can see the actual fourth floor box beam splayed wide open right beside the intact threaded rod and nut. Investigators proved beyond doubt that neither bad steel nor sloppy welding caused the collapse. Even a flawless weld could not survive twice its rated load. In 1985, the Missouri Licensing Board revoked the licenses of the project's structural engineers of record, establishing a rule that reshaped modern engineering. An engineer of record cannot delegate responsibility for critical structural connections to a fabricator. Stamping a shop drawing reviewed is not a clerical formality."
+    },
+    {
+      "t": 444,
+      "text": "It is a legal certification that the load path still works. Today, every structural engineering student studies this four-inch diagram in their very first mechanics class. As the National Bureau of Standards concluded, the collapse was entirely preventable. A single unverified shop drawing change erased the structure's margin of safety. In our next investigation, we travel to the North Sea, where a single missing safety interlock turned nine atmospheres of deep sea pressure into one in a fraction of a second."
+    }
+  ],
+  "exportedAt": "2026-12-14T02:27:04+00:00"
+}

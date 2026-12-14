@@ -1,4 +1,10 @@
-# Agent guide: Next.js customer website
+# Agent guide: missingstepexplained.com
+
+The website of The Missing Step YouTube channel. See README.md first: video pages are generated
+from `content/videos/*.json`, `*.md` and `content/media/`, written by the cueforge repo's
+`channels-info/build-website.sh`. Don't hand-edit them; change the source video folder and
+re-export. Only videos public on YouTube may appear anywhere in the build (`lib/visibility.ts`).
+The sections below are the starter template's general rules.
 
 ## Working preferences
 
