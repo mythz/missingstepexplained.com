@@ -1,0 +1,76 @@
+{
+  "slug": "induction-cooktop",
+  "videoId": null,
+  "status": "draft",
+  "publishAt": "2027-01-04T17:00:00Z",
+  "publishedAt": null,
+  "title": "Why Won’t Every Pan Work on Induction?",
+  "series": "how-it-actually-works",
+  "summary": "Two pans can behave differently on the same glass circle. The coil’s changing field makes a suitable pan base generate its own heat.",
+  "hook": "Why will an induction cooktop heat one skillet and refuse another on the same glass circle?",
+  "missingStep": "The pan base becomes part of the cooktop’s electrical load. A changing magnetic field drives currents in the base, where electrical resistance converts their energy into heat.",
+  "takeaway": "The circle on the glass marks where to put the part of the heater you can pick up.",
+  "durationS": null,
+  "tags": [],
+  "chapters": [],
+  "chaptersAreMoments": true,
+  "thumbnail": null,
+  "ogImage": null,
+  "keyFacts": [
+    {
+      "text": "A 1974 Westinghouse patent shows the coil below a glass-ceramic cooking top with an example thickness of about 5 mm.",
+      "source": "https://patents.google.com/patent/US3806688A/en"
+    },
+    {
+      "text": "EPRI’s 2014 assessment describes 25–50 kHz as a typical switching range for the conventional designs it discusses.",
+      "source": "https://media3.bsh-group.com/Documents/29006976_induction_cooking_tech_design_assessment.pdf#page=1"
+    },
+    {
+      "text": "A steady magnetic flux produces zero sustained induced voltage around a fixed loop.",
+      "source": "https://openstax.org/books/university-physics-volume-2/pages/13-1-faradays-law"
+    },
+    {
+      "text": "The Infineon reference design shuts down the zone if no suitable pan is detected within 10 seconds.",
+      "source": "https://www.infineon.com/assets/row/public/documents/24/44/infineon-ug-2024-05-smart-induction-cooktop-usermanual-en.pdf#page=53"
+    },
+    {
+      "text": "Panasonic lists up to 2.6 kW for compatible aluminum and copper cookware on applicable all-metal zones.",
+      "source": "https://sumai.panasonic.jp/ihcook/guide/usable-pot-pan.html"
+    },
+    {
+      "text": "Heating 0.50 kg of water from 20 °C to 80 °C takes about 125 kJ in the water alone.",
+      "source": "https://openstax.org/books/university-physics-volume-2/pages/1-4-heat-transfer-specific-heat-and-calorimetry"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://patents.google.com/patent/US3806688A/en",
+      "label": "patents.google.com: en"
+    },
+    {
+      "url": "https://media3.bsh-group.com/Documents/29006976_induction_cooking_tech_design_assessment.pdf#page=1",
+      "label": "media3.bsh-group.com: 29006976 induction cooking tech design assessment"
+    },
+    {
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/13-1-faradays-law",
+      "label": "openstax.org: 13 1 faradays law"
+    },
+    {
+      "url": "https://www.infineon.com/assets/row/public/documents/24/44/infineon-ug-2024-05-smart-induction-cooktop-usermanual-en.pdf#page=53",
+      "label": "infineon.com: infineon ug 2024 05 smart induction cooktop usermanual en"
+    },
+    {
+      "url": "https://sumai.panasonic.jp/ihcook/guide/usable-pot-pan.html",
+      "label": "sumai.panasonic.jp: usable pot pan"
+    },
+    {
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/1-4-heat-transfer-specific-heat-and-calorimetry",
+      "label": "openstax.org: 1 4 heat transfer specific heat and calorimetry"
+    }
+  ],
+  "credits": [],
+  "hasArticle": true,
+  "hasResearch": true,
+  "transcript": [],
+  "exportedAt": "2026-12-16T17:40:46+00:00"
+}

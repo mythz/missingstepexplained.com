@@ -1,0 +1,36 @@
+Why will an induction cooktop heat one skillet and leave another sitting on the same glass circle? The two pans can have flat bottoms of the same size. Both can hold the same half-kilogram of water. On a conventional induction zone, the cast-iron pan can heat that water while the bare aluminum pan can leave the setting flashing. The difference starts in the metal closest to the glass. [GE Appliances’ guide to flashing power levels](https://products.geappliances.com/appliance/gea-support-search-content?contentId=34462)
+
+## Two stoves can look the same from above
+
+A radiant cooktop has an electrically heated element under a smooth surface. It warms the glass and transfers heat to the pan. Change the pan and you can change the cooking time or the distribution of heat, but an ordinary radiant zone can heat both cast iron and bare aluminum. The pan only has to receive heat from a region that is already hot. [GE Appliances’ comparison of smooth cooktops](https://products.geappliances.com/appliance/gea-support-search-content?contentId=000062465)
+
+An induction cooktop has a flat spiral coil beneath the surface. A drawing from 1974 shows how closely the arrangement resembles a modern cooktop. In Figure 2 of a Westinghouse patent, the coil sits below a slab that can be made of glass-ceramic. The utensil rests on top. The inventors give about 0.2 inches, or 5 millimeters, as an example of the slab’s thickness. A change in the coil’s electrical current can affect the pan across that separation. [Westinghouse patent US 3,806,688](https://patents.google.com/patent/US3806688A/en)
+
+## Change the field and watch the loop
+
+Imagine a wire loop attached to a sensitive meter. Bring a magnet toward it and the needle moves. Pull the magnet back and the needle moves in the other direction. Hold the magnet still and the reading returns to zero. The quantity that matters is how much magnetic field passes through the area inside the loop and how fast that quantity changes. Physicists call it magnetic flux. A nearby coil driven by an alternating current can change the flux while both pieces sit still. [OpenStax, Faraday’s law](https://openstax.org/books/university-physics-volume-2/pages/13-1-faradays-law)
+
+Draw a circle in your mind on the metal base of the pan. The changing field creates an electrical push around that path. The pan is a solid sheet of conducting material, so it offers many paths for current to circulate. Those are eddy currents. The pan’s electrical resistance turns the work of driving them into heat. The current can reverse every half cycle and still add heat each time. In one full cycle at 25 kilohertz, just 40 microseconds pass. An EPRI engineering assessment gives 25 to 50 kilohertz as a typical switching range for the conventional designs it discusses. [OpenStax, eddy currents](https://openstax.org/books/college-physics-2e/pages/23-4-eddy-currents-and-magnetic-damping) · [EPRI’s 2014 assessment](https://media3.bsh-group.com/Documents/29006976_induction_cooking_tech_design_assessment.pdf#page=1)
+
+## Give the same pan a different bottom
+
+Imagine bonding a layer of magnetic steel to the underside of an aluminum pan. The stove now encounters a base that interacts differently with the field. The steel can take up energy from the coil’s field, and the aluminum can distribute the resulting heat across the pan. A cookware patent issued in 1976 describes using layers to do those two jobs. This is why the same material you see from inside the pan can be present in two products with different compatibility. [Cookware patent US 3,966,426](https://patents.google.com/patent/US3966426A/en)
+
+Changing the base can also change the timing of electrical signals in the coil. Infineon’s reference cooktop uses the relationship between coil voltage and current to detect suitable cookware. An off-center or undersized pan can register as absent, as can an unsuitable material. In that design, the zone shuts down if it fails to detect a pan within 10 seconds. The cooktop can respond to the electrical change before the pan has had time to warm significantly. [Infineon reference design, section 3.3.3](https://www.infineon.com/assets/row/public/documents/24/44/infineon-ug-2024-05-smart-induction-cooktop-usermanual-en.pdf#page=53)
+
+## Common misconceptions
+
+- **A magnet heats the pan by attracting it.** A steady field remains present when a magnet is held still near a loop. Sustained induction requires a continuing change in the flux through the loop. [OpenStax, Faraday’s law](https://openstax.org/books/university-physics-volume-2/pages/13-1-faradays-law)
+- **Every stainless pan behaves the same way.** Stainless steels and the layers beneath them vary. A magnet on the bottom gives a clue about the material facing the cooktop. The geometry and placement of the base also affect compatibility. [Panasonic cookware guide](https://sumai.panasonic.jp/ihcook/guide/usable-pot-pan.html) · [GE Appliances’ detection guidance](https://products.geappliances.com/appliance/gea-support-search-content?contentId=34462)
+- **An induction cooktop can never heat bare aluminum.** Some cooktops have zones designed for it. Panasonic’s guide lists up to 2.6 kW for compatible aluminum and copper cookware on applicable all-metal zones, with two models limited to 2.5 kW. [Panasonic cookware guide](https://sumai.panasonic.jp/ihcook/guide/usable-pot-pan.html)
+- **The glass stays cool.** The pan can transfer enough heat back into the cooking surface for the glass to remain hot after the zone is turned off. [GE Appliances’ guidance on induction surfaces](https://products.geappliances.com/appliance/gea-support-search-content?contentId=000062467)
+
+## The missing step: the pan becomes the electrical load
+
+Picture a transformer with its powered coil under the glass. In the pan above it, paths through the metal take the place of a secondary winding. The changing field transfers energy across the gap. Resistance converts it into heat in the pan base. Put a different pan on top and the electrical system sees a different load. This one change explains why the stove can tell two similar pans apart and why the same pan can work on one induction design while a different design refuses it. [EPRI’s transformer model of induction cooking](https://media3.bsh-group.com/Documents/29006976_induction_cooking_tech_design_assessment.pdf#page=1)
+
+## What the circle on the glass marks
+
+The moment the base gets hot, ordinary heat transfer takes over. Energy spreads through the pan, moves into the water or food above, and warms the glass underneath. Raising half a kilogram of water from 20 to 80 °C takes about 125 kilojoules in the water alone. At an assumed 1 kilowatt reaching the water, that would take about 125 seconds. A real pan also has to warm, and some energy goes to the room and the cooktop. [OpenStax on specific heat](https://openstax.org/books/university-physics-volume-2/pages/1-4-heat-transfer-specific-heat-and-calorimetry) · [GE Appliances on heat returning to the surface](https://products.geappliances.com/appliance/gea-support-search-content?contentId=000062467)
+
+The outline on the glass shows where to place the part that turns electrical energy into cooking heat. On an induction stove, you can pick that part up by its handle.

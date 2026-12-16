@@ -1,0 +1,72 @@
+{
+  "slug": "airplane-window-hole",
+  "videoId": null,
+  "status": "draft",
+  "publishAt": "2027-01-07T17:00:00Z",
+  "publishedAt": null,
+  "title": "Why Is There a Hole in Your Airplane Window?",
+  "series": "how-it-actually-works",
+  "summary": "A tiny vent in an airplane window lets cabin pressure reach the gap between the two structural panes. That leaves the outer pane carrying the ordinary pressure load.",
+  "hook": "Why is there a hole in the window of a pressurized airplane?",
+  "missingStep": "The vent lets the pocket between the structural panes follow cabin pressure. As a result, both faces of the middle pane see nearly equal pressure during normal flight, and the sealed outer pane carries the pressure difference.",
+  "takeaway": "The pinhole marks the backup pane and shows how the window sends its ordinary pressure load to the outer pane.",
+  "durationS": null,
+  "tags": [],
+  "chapters": [],
+  "chaptersAreMoments": true,
+  "thumbnail": null,
+  "ogImage": null,
+  "keyFacts": [
+    {
+      "text": "The documented Boeing 737-700 passenger window has two structural acrylic panes and a third, nonstructural inner cover.",
+      "source": "https://www.ntsb.gov/investigations/AccidentReports/Reports/AAR1903.pdf#page=57"
+    },
+    {
+      "text": "At 8,000 feet, NASA Glenn’s reference atmosphere gives an absolute pressure of about 10.93 pounds per square inch.",
+      "source": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-english/"
+    },
+    {
+      "text": "At 35,000 feet, NASA Glenn’s reference atmosphere gives an absolute pressure of about 3.47 pounds per square inch.",
+      "source": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-english/"
+    },
+    {
+      "text": "The pressure difference in that example is about 7.46 pounds per square inch, or 51.4 kilopascals.",
+      "source": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-english/"
+    },
+    {
+      "text": "The backup pane carried the pressure load in all 49 outer-pane fracture events Boeing reported across its 737 and 757 fleets through August 29, 2019.",
+      "source": "https://www.ntsb.gov/investigations/AccidentReports/Reports/AAR1903.pdf#page=57"
+    },
+    {
+      "text": "On April 17, 2018, Southwest Flight 1380 lost the whole window after a fan cowl fragment struck the fuselage nearby.",
+      "source": "https://www.ntsb.gov/investigations/AccidentReports/Reports/AAR1903.pdf#page=11"
+    },
+    {
+      "text": "The normal U.S. transport-category cabin pressure altitude limit is 8,000 feet, with provisions for high-altitude airports.",
+      "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-C/part-25/subpart-D/section-25.841"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/AAR1903.pdf#page=57",
+      "label": "ntsb.gov: AAR1903"
+    },
+    {
+      "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-english/",
+      "label": "www1.grc.nasa.gov: earth atmosphere equation english"
+    },
+    {
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/AAR1903.pdf#page=11",
+      "label": "ntsb.gov: AAR1903"
+    },
+    {
+      "url": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-C/part-25/subpart-D/section-25.841",
+      "label": "ecfr.gov: section 25.841"
+    }
+  ],
+  "credits": [],
+  "hasArticle": true,
+  "hasResearch": true,
+  "transcript": [],
+  "exportedAt": "2026-12-16T18:00:53+00:00"
+}

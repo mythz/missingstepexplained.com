@@ -1,0 +1,92 @@
+{
+  "slug": "is-africa-splitting-in-two",
+  "videoId": null,
+  "status": "draft",
+  "publishAt": "2027-01-12T17:00:00Z",
+  "publishedAt": null,
+  "title": "Is Africa Really Splitting in Two?",
+  "series": "impossible-places",
+  "summary": "Africa is splitting along the East African Rift, but at a few millimetres a year, and the viral 2018 Kenya crack had little to do with it. The real sign is in Afar, where the stretched continent has sunk below sea level, the Red Sea has flooded in at least four times, and seawater already seeps into Lake Assal.",
+  "hook": "In 2018 a crack in a Kenyan road convinced the internet that Africa was splitting in two. Is it, and where would you go to see a continent turning into an ocean?",
+  "missingStep": "A continent splits by sinking, not by cracking. Stretched thin and filled with magma, its floor drops below sea level and the sea moves in. In Afar that has already happened: the Danakil Depression is about 125 metres below sea level and only a barrier about 15 metres high keeps the Red Sea out, while seawater already seeps into Lake Assal.",
+  "takeaway": "Africa is already splitting at its northern end, and the place to see it is not a crack but the land that has sunk below the sea.",
+  "durationS": null,
+  "tags": [],
+  "chapters": [],
+  "chaptersAreMoments": true,
+  "thumbnail": null,
+  "ogImage": null,
+  "keyFacts": [
+    {
+      "text": "The Nubian and Somali plates separate at about 5 to 6 millimetres a year in Ethiopia, roughly seven times slower than fingernails grow.",
+      "source": "https://en.wikipedia.org/wiki/Somali_plate"
+    },
+    {
+      "text": "In September 2005 a 60-kilometre segment of the Afar rift opened by up to 8 metres, with about 2.5 cubic kilometres of magma, most of it in under a week.",
+      "source": "https://doi.org/10.1038/nature04978"
+    },
+    {
+      "text": "From December 2024 to February 2025 a dyke about 50 kilometres long intruded near Fentale in Ethiopia, and about 75,000 people were evacuated.",
+      "source": "https://doi.org/10.1007/s00445-025-01884-3"
+    },
+    {
+      "text": "Lake Assal in Djibouti lies 155 metres below sea level, the lowest point in Africa.",
+      "source": "https://en.wikipedia.org/wiki/Lake_Assal_(Djibouti)"
+    },
+    {
+      "text": "The Red Sea has flooded the Danakil Depression at least four times, leaving fossil reefs and kilometre-thick salt; the last flood came about 128,000 years ago.",
+      "source": "https://doi.org/10.5194/sd-33-207-2024"
+    },
+    {
+      "text": "Seawater from a bay about 10 kilometres away seeps through the rift's cracked basalt into Lake Assal, which scientists call an ocean embryo.",
+      "source": "https://doi.org/10.1016/j.chemgeo.2021.120126"
+    },
+    {
+      "text": "In Ethiopia's rift, the land sinks below sea level only in a late stage of plate thinning, just before seafloor spreading begins.",
+      "source": "https://doi.org/10.1038/ngeo1095"
+    },
+    {
+      "text": "North America's Midcontinent Rift, about 1.1 billion years old and 3,000 kilometres long, stopped and never became an ocean.",
+      "source": "https://www.nps.gov/articles/parkscience32_1_19-29_stein_et_al_3817.htm"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Somali_plate",
+      "label": "Wikipedia: Somali plate"
+    },
+    {
+      "url": "https://doi.org/10.1038/nature04978",
+      "label": "doi.org: nature04978"
+    },
+    {
+      "url": "https://doi.org/10.1007/s00445-025-01884-3",
+      "label": "doi.org: s00445 025 01884 3"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Lake_Assal_(Djibouti)",
+      "label": "Wikipedia: Lake Assal (Djibouti)"
+    },
+    {
+      "url": "https://doi.org/10.5194/sd-33-207-2024",
+      "label": "doi.org: sd 33 207 2024"
+    },
+    {
+      "url": "https://doi.org/10.1016/j.chemgeo.2021.120126",
+      "label": "doi.org: j.chemgeo.2021.120126"
+    },
+    {
+      "url": "https://doi.org/10.1038/ngeo1095",
+      "label": "doi.org: ngeo1095"
+    },
+    {
+      "url": "https://www.nps.gov/articles/parkscience32_1_19-29_stein_et_al_3817.htm",
+      "label": "nps.gov: parkscience32 1 19 29 stein et al 3817"
+    }
+  ],
+  "credits": [],
+  "hasArticle": true,
+  "hasResearch": true,
+  "transcript": [],
+  "exportedAt": "2026-12-16T18:12:45+00:00"
+}
