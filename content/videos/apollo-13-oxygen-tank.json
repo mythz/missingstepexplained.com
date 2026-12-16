@@ -1,0 +1,81 @@
+{
+  "slug": "apollo-13-oxygen-tank",
+  "videoId": null,
+  "status": "draft",
+  "publishAt": "2027-01-08T17:00:00Z",
+  "publishedAt": null,
+  "title": "Why Flipping One Routine Switch Blew Up Apollo 13",
+  "series": "why-it-failed",
+  "summary": "Apollo 13's crew had flipped the oxygen-tank stir switch dozens of times—until one routine stir blew off Service Module Bay 4. A 1965 ground-power upgrade to 65 volts left two 30-volt safety switches inside Tank No. 2, welding them shut during an 8-hour pre-launch boil-off and baking the Teflon insulation off the fan wires at 1,000 degrees F.",
+  "hook": "Apollo 13's astronauts had flipped the exact same oxygen-tank stir switch dozens of times before—so why did flipping it 200,000 miles from Earth blow the entire side off their spacecraft?",
+  "missingStep": "In 1965, NASA and North American Rockwell raised launch-pad heater power from 28 volts DC to 65 volts DC, and Beech Aircraft upgraded the heaters but never upgraded two internal 80-degree thermostatic safety switches that stayed rated for 30 volts DC. During an improvised 8-hour boil-off on March 27-28, 1970, those switches tried to open under 65 volts and nearly 7 amps and welded permanently shut, driving the heater tube near 1,000 degrees F behind a temperature gauge that maxed out at 80 degrees F and stripping the Teflon insulation off the fan wires inside 900-psi supercritical oxygen.",
+  "takeaway": "Catastrophic failures rarely start with one broken part—they start when a system is upgraded around a legacy safety component that nobody remembers to re-test under the new rules.",
+  "durationS": null,
+  "tags": [
+    "Apollo 13",
+    "Apollo 13 explosion",
+    "oxygen tank 2",
+    "NASA",
+    "engineering disaster",
+    "Why It Failed",
+    "Cortright Report",
+    "The Missing Step"
+  ],
+  "chapters": [],
+  "chaptersAreMoments": true,
+  "thumbnail": null,
+  "ogImage": null,
+  "keyFacts": [
+    {
+      "text": "Apollo 13's Oxygen Tank No. 2 (Beech serial number 10024XTA0008) was a 25.06-inch Inconel 718 sphere holding 320 pounds of supercritical oxygen at 865 to 935 psia with a 2,200-psi burst rating at minus 150 degrees F.",
+      "source": "https://nssdc.gsfc.nasa.gov/planetary/lunar/apollo_13_review_board.txt"
+    },
+    {
+      "text": "When ground-support heater voltage was raised from 28 volts DC to 65 volts DC in 1965, the two 80-degree thermostatic safety switches inside the tank remained rated for 7 amps at 30 volts DC and were tested for opening only in an unpowered oven.",
+      "source": "https://nssdc.gsfc.nasa.gov/planetary/lunar/apollo_13_review_board.txt"
+    },
+    {
+      "text": "Originally installed in Apollo 10 (SM-106), Tank No. 2's oxygen shelf dropped about 2 inches on October 21, 1968 when one mounting bolt was left in place, jarring a loose internal fill-tube coupling that external leak tests could not detect.",
+      "source": "https://nssdc.gsfc.nasa.gov/planetary/lunar/apollo_13_review_board.txt"
+    },
+    {
+      "text": "During an improvised 8-hour heater boil-off on March 27 and 28, 1970, 65-volt DC power drawing 6.5 to 7.0 amps (over four times the 1.5-amp welding threshold) welded both switches permanently shut, driving heater-tube temperatures to 700 to 1,000 degrees F while the tank's bulk thermometer stopped reading at plus 80 degrees F.",
+      "source": "https://ntrs.nasa.gov/api/citations/19700078913/downloads/19700078913.pdf"
+    },
+    {
+      "text": "At 55:53:20 Ground Elapsed Time on April 13, 1970, Jack Swigert energized the Tank No. 2 fans; bare wires arced 2.7 seconds later, igniting Teflon insulation that burned upward at roughly 0.12 inches per second in zero gravity for 93.5 seconds before breaching the top half-inch Inconel conduit.",
+      "source": "https://www.nasa.gov/history/detailed-chronology-of-events-surrounding-the-apollo-13-accident/"
+    },
+    {
+      "text": "Escaping oxygen blew the 75-psi upper dome rupture disc and ejected the Bay 4 aluminum honeycomb panel into the High-Gain Antenna, causing a 1.8-second telemetry blackout and damaging Oxygen Tank No. 1 so it bled dry over 130 minutes.",
+      "source": "https://nssdc.gsfc.nasa.gov/planetary/lunar/apollo_13_review_board.txt"
+    },
+    {
+      "text": "For Apollo 14, NASA removed all internal stirring fans—later proving from flight data that fans were unnecessary—sheathed wiring in stainless steel, added a 600-degree heater hot-spot sensor, and installed a third oxygen tank and 400-amp-hour auxiliary battery.",
+      "source": "https://ntrs.nasa.gov/api/citations/19720016135/downloads/19720016135.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/lunar/apollo_13_review_board.txt",
+      "label": "nssdc.gsfc.nasa.gov: apollo 13 review board.txt"
+    },
+    {
+      "url": "https://ntrs.nasa.gov/api/citations/19700078913/downloads/19700078913.pdf",
+      "label": "ntrs.nasa.gov"
+    },
+    {
+      "url": "https://www.nasa.gov/history/detailed-chronology-of-events-surrounding-the-apollo-13-accident/",
+      "label": "nasa.gov: detailed chronology of events surrounding the apollo 13 accident"
+    },
+    {
+      "url": "https://ntrs.nasa.gov/api/citations/19720016135/downloads/19720016135.pdf",
+      "label": "ntrs.nasa.gov"
+    }
+  ],
+  "credits": [],
+  "hasArticle": true,
+  "hasResearch": true,
+  "transcript": [],
+  "exportedAt": "2026-12-15T17:04:06+00:00"
+}

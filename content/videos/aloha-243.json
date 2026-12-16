@@ -1,0 +1,81 @@
+{
+  "slug": "aloha-243",
+  "videoId": null,
+  "status": "draft",
+  "publishAt": "2027-01-02T17:00:00Z",
+  "publishedAt": null,
+  "title": "Why a Boeing 737's Roof Peeled Off at 24,000 Feet",
+  "series": "why-it-failed",
+  "summary": "On April 28, 1988, an 18-foot section of a fail-safe Boeing 737's roof peeled off at 24,000 feet over Hawaii. The culprit wasn't one giant crack—it was dozens of microscopic rivet cracks linking up simultaneously to overwhelm the aircraft's 10-inch tear straps.",
+  "hook": "Modern airliners have thick tear straps spaced every ten inches specifically to stop a fuselage crack from unzipping the cabin—so how did an 18-foot section of Aloha Airlines Flight 243's roof peel off in an instant at 24,000 feet?",
+  "missingStep": "Widespread Fatigue Damage, specifically Multi-Site Damage, broke aviation's fail-safe assumption. Tear straps were engineered to arrest one crack growing into solid metal, but 89,680 pressurization cycles on a disbonded cold-cure lap joint grew dozens of tiny micro-cracks simultaneously along adjacent knife-edge rivet holes. When their plastic zones touched and linked up like perforations on a sheet of postage stamps, the crack jumped straight across the 10-inch tear straps and dropped cabin strength below operating pressure.",
+  "takeaway": "A safety backup built to stop one big failure can collapse instantly against a hundred tiny ones happening in the same place at the same time.",
+  "durationS": null,
+  "tags": [
+    "Aloha Airlines Flight 243",
+    "Boeing 737",
+    "engineering disaster",
+    "aviation safety",
+    "metal fatigue",
+    "multi-site damage",
+    "Why It Failed",
+    "The Missing Step"
+  ],
+  "chapters": [],
+  "chaptersAreMoments": true,
+  "thumbnail": null,
+  "ogImage": null,
+  "keyFacts": [
+    {
+      "text": "Boeing 737-200 N73711 had logged 35,496 flight hours but 89,680 flight cycles—the second-highest cycle count in the worldwide 737 fleet, averaging just 23.7 minutes per flight.",
+      "source": "https://www.faa.gov/lessons_learned/transport_airplane/accidents/N73711"
+    },
+    {
+      "text": "At 13:46 HST on April 28, 1988, while leveling at 24,000 feet, an 18-foot upper-crown fuselage section from Body Station 360 to 540 separated, resulting in one fatality and eight serious injuries among 95 occupants.",
+      "source": "https://libraryonline.erau.edu/online-full-text/ntsb/aircraft-accident-reports/AAR89-03.pdf"
+    },
+    {
+      "text": "Early 737-200 aircraft (line numbers 1 through 291, including N73711 at line 152) used a room-temperature cold-bonded epoxy scrim-cloth lap splice on 0.036-inch aluminum skin with full-thickness knife-edge countersunk rivet holes.",
+      "source": "https://www.faa.gov/lessons_learned/transport_airplane/accidents/N73711"
+    },
+    {
+      "text": "Contrary to popular accounts citing 20-inch spacing, NTSB/AAR-89/03 documents that fuselage Section 43 had chemically milled waffle doublers forming circumferential tear straps every 10 inches.",
+      "source": "https://libraryonline.erau.edu/online-full-text/ntsb/aircraft-accident-reports/AAR89-03.pdf"
+    },
+    {
+      "text": "The 1985 Boeing 737 Supplemental Structural Inspection Program excluded the minimum-gauge fuselage skin from mandatory damage-tolerance inspections on the assumption that cracks would arrest into safe controlled flapping.",
+      "source": "https://www.faa.gov/lessons_learned/transport_airplane/accidents/N73711"
+    },
+    {
+      "text": "NASA Langley fracture-mechanics research demonstrated that Multi-Site Damage cracks coalesce unstably the instant the lead crack's plastic zone touches the plastic zone of an adjacent rivet-hole micro-crack.",
+      "source": "https://ntrs.nasa.gov/api/citations/19950013072/downloads/19950013072.pdf?attachment=true"
+    },
+    {
+      "text": "Flight 243 led to the FAA's Widespread Fatigue Damage final rule (75 FR 69746, effective January 14, 2011, codified at 14 CFR 26.21), establishing a mandatory test-verified Limit of Validity (LOV) for commercial transport airliners.",
+      "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-C/part-26/subpart-C/section-26.21"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.faa.gov/lessons_learned/transport_airplane/accidents/N73711",
+      "label": "faa.gov: N73711"
+    },
+    {
+      "url": "https://libraryonline.erau.edu/online-full-text/ntsb/aircraft-accident-reports/AAR89-03.pdf",
+      "label": "libraryonline.erau.edu: AAR89 03"
+    },
+    {
+      "url": "https://ntrs.nasa.gov/api/citations/19950013072/downloads/19950013072.pdf?attachment=true",
+      "label": "ntrs.nasa.gov"
+    },
+    {
+      "url": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-C/part-26/subpart-C/section-26.21",
+      "label": "ecfr.gov: section 26.21"
+    }
+  ],
+  "credits": [],
+  "hasArticle": true,
+  "hasResearch": true,
+  "transcript": [],
+  "exportedAt": "2026-12-15T15:08:26+00:00"
+}

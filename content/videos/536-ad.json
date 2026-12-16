@@ -1,0 +1,93 @@
+{
+  "slug": "536-ad",
+  "videoId": null,
+  "status": "draft",
+  "publishAt": "2027-01-05T17:00:00Z",
+  "publishedAt": null,
+  "title": "Why 536 AD Was the Worst Year in Human History",
+  "series": "curiosities",
+  "summary": "In 536 AD, the sun dimmed to the brightness of the moon for 18 months, triggering the coldest decade in 2,000 years. A single volcano's haze clears in one to three years—what locked Eurasia into a century of cold was a compound volcanic triple-punch amplified by ocean cooling and a 200-kilometer expansion of reflective Arctic sea ice.",
+  "hook": "Ask anyone for the worst year in human history and they will say 1348 or 1918—so why do historians and climate scientists point to 536 AD, when the sun dimmed for 18 months and parts of Eurasia didn't warm back up for a century?",
+  "missingStep": "Stratospheric sulfate aerosols from a single volcano fall out within one to three years, so 536 AD alone should have faded by 538. The missing step was compound timing plus a planetary feedback loop: before Earth's oceans could warm back up, a massive tropical eruption struck in 540 AD (and another in 547 AD), chilling North Atlantic heat transport and pushing bright, reflective Arctic sea ice up to 200 kilometers farther south. That sea-ice mirror bounced sunlight back into space for decades—and combined with later eruptions and a seventh-century solar minimum to lock in the Late Antique Little Ice Age until roughly 660 AD.",
+  "takeaway": "Earth's climate does not just react to how big a shock is—it reacts to whether the next shock hits before the oceans and ice have time to bounce back.",
+  "durationS": null,
+  "tags": [
+    "536 AD",
+    "worst year in history",
+    "Late Antique Little Ice Age",
+    "volcanic winter",
+    "ice cores",
+    "Plague of Justinian",
+    "Fimbulwinter",
+    "The Missing Step"
+  ],
+  "chapters": [],
+  "chaptersAreMoments": true,
+  "thumbnail": null,
+  "ogImage": null,
+  "keyFacts": [
+    {
+      "text": "Byzantine historian Procopius recorded in 536 AD that the sun gave forth its light without brightness, like the moon, for the whole year, while Cassiodorus in Italy described summer without heat and bodies casting no midday shadows.",
+      "source": "https://www.loebclassics.com/view/procopius-history_wars/1914/pb_LCL081.329.xml"
+    },
+    {
+      "text": "High-elevation tree-ring reconstructions identify the 540s AD as the coldest decade of the past 2,000 years in Russia's Altai Mountains (-3.2 degrees C) and the second-coldest in the European Alps (-1.9 degrees C).",
+      "source": "https://www.nature.com/articles/ngeo2652"
+    },
+    {
+      "text": "Using the 774/775 CE Miyake cosmic-ray spike in tree rings and polar ice, Sigl et al. (2015) corrected a 7-year dating offset in Greenland ice cores, aligning major volcanic sulfate spikes directly with 536, 540, and 547 AD and refuting the comet-impact hypothesis.",
+      "source": "https://www.repository.cam.ac.uk/bitstreams/41f04f76-8944-40e4-97b6-9879034f040d/download"
+    },
+    {
+      "text": "Coupled Earth system simulations show the 536/540 AD double eruption dropped Northern Hemisphere air temperatures up to 2 degrees C, weakened northward Atlantic ocean heat transport at 60 degrees N, and pushed Arctic sea ice up to 200 kilometers farther south for over 20 years.",
+      "source": "https://cp.copernicus.org/articles/19/357/2023/"
+    },
+    {
+      "text": "In October 2020, radiocarbon dating of a buried tree and 14 to 15 tephra shards in Greenland's TUNU2013 ice core re-dated El Salvador's Ilopango eruption to 431 CE (plus or minus 2 years), ruling it out and leaving the 540 AD tropical volcano unidentified.",
+      "source": "https://www.pnas.org/doi/10.1073/pnas.2003008117"
+    },
+    {
+      "text": "A 72-meter ice core from Switzerland's Colle Gnifetti glacier revealed sharp non-volcanic industrial lead spikes at roughly 640 AD and 660 AD from silver smelting at Melle, France, marking Western Europe's economic pivot from gold to silver coinage.",
+      "source": "https://www.cambridge.org/core/journals/antiquity/article/alpine-icecore-evidence-for-the-transformation-of-the-european-monetary-system-ad-640670/0727B4230C5DA92634B6251B9FBD3898"
+    },
+    {
+      "text": "Ancient DNA confirms Yersinia pestis caused the 541 AD Plague of Justinian, though quantitative multi-proxy audits in 2019 sparked ongoing debate over whether mortality was uniformly catastrophic across the entire empire or concentrated in urban hubs like Constantinople.",
+      "source": "https://www.pnas.org/doi/10.1073/pnas.1903797116"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.loebclassics.com/view/procopius-history_wars/1914/pb_LCL081.329.xml",
+      "label": "loebclassics.com: pb LCL081.329.xml"
+    },
+    {
+      "url": "https://www.nature.com/articles/ngeo2652",
+      "label": "nature.com: ngeo2652"
+    },
+    {
+      "url": "https://www.repository.cam.ac.uk/bitstreams/41f04f76-8944-40e4-97b6-9879034f040d/download",
+      "label": "repository.cam.ac.uk: download"
+    },
+    {
+      "url": "https://cp.copernicus.org/articles/19/357/2023/",
+      "label": "cp.copernicus.org"
+    },
+    {
+      "url": "https://www.pnas.org/doi/10.1073/pnas.2003008117",
+      "label": "pnas.org: pnas.2003008117"
+    },
+    {
+      "url": "https://www.cambridge.org/core/journals/antiquity/article/alpine-icecore-evidence-for-the-transformation-of-the-european-monetary-system-ad-640670/0727B4230C5DA92634B6251B9FBD3898",
+      "label": "cambridge.org: 0727B4230C5DA92634B6251B9FBD3898"
+    },
+    {
+      "url": "https://www.pnas.org/doi/10.1073/pnas.1903797116",
+      "label": "pnas.org: pnas.1903797116"
+    }
+  ],
+  "credits": [],
+  "hasArticle": true,
+  "hasResearch": true,
+  "transcript": [],
+  "exportedAt": "2026-12-15T15:51:49+00:00"
+}

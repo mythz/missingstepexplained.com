@@ -1,0 +1,77 @@
+{
+  "slug": "deepwater-horizon-bop-failure",
+  "videoId": null,
+  "status": "draft",
+  "publishAt": "2027-01-11T17:00:00Z",
+  "publishedAt": null,
+  "title": "Why a 400-Ton Fail-Safe Couldn't Cut One Pipe",
+  "series": "why-it-failed",
+  "summary": "On April 20, 2010, Deepwater Horizon's 400-ton subsea Blowout Preventer actually fired its automatic Blind Shear Ram, yet failed to seal the well because pressure-driven effective compression had buckled the 5.5-inch drill pipe off-center.",
+  "hook": "Why couldn't a 400-ton hydraulic guillotine sitting five thousand feet beneath the Gulf of Mexico cut one five-and-a-half-inch steel drill pipe?",
+  "missingStep": "When the crew closed the variable bore pipe ram at 9:47 p.m. and briefly sealed the annulus, internal drill-pipe pressure surged past 5,000 psig while external riser pressure dropped. That pressure difference across the pipe's slight natural curvature created effective compression, elastically buckling the 5.5-inch pipe off-center against the 18.75-inch BOP wall so the Blind Shear Ram punctured its edge, jammed open, and reopened the well.",
+  "takeaway": "A 400-ton fail-safe is only as reliable as the geometry it assumes — and under extreme pressure differentials, even a steel drill pipe hanging in tension can buckle out of the blades' reach.",
+  "durationS": null,
+  "tags": [
+    "Deepwater Horizon",
+    "Blowout Preventer",
+    "engineering disaster",
+    "Macondo well",
+    "effective compression",
+    "blind shear ram",
+    "why it failed",
+    "The Missing Step"
+  ],
+  "chapters": [],
+  "chaptersAreMoments": true,
+  "thumbnail": null,
+  "ogImage": null,
+  "keyFacts": [
+    {
+      "text": "The Macondo well reached a total measured depth of 18,360 feet in roughly 5,000 feet of water and was more than $58 million over budget by April 20, 2010.",
+      "source": "https://www.bsee.gov/sites/bsee.gov/files/reports/safety/dwhfinal.pdf"
+    },
+    {
+      "text": "Halliburton's April 15 OptiCem simulation predicted no cement channeling with 21 centralizers, yet BP ran only 6 centralizers on the production casing.",
+      "source": "https://www.bsee.gov/sites/bsee.gov/files/reports/safety/dwhfinal.pdf"
+    },
+    {
+      "text": "During the April 20 negative-pressure test, drill-pipe pressure climbed to 1,400 psi while the kill line read 0 psi, a discrepancy dismissed with an unfounded bladder-effect theory.",
+      "source": "https://www.bsee.gov/sites/bsee.gov/files/reports/safety/dwhfinal.pdf"
+    },
+    {
+      "text": "At roughly 9:47 p.m. CDT, closing the variable bore pipe rams sealed the annulus and drove internal drill-pipe pressure above 5,000 psig, two minutes before the 9:49 p.m. explosions killed 11 of 126 crew members.",
+      "source": "https://www.csb.gov/assets/1/7/vol_2_final_version.pdf"
+    },
+    {
+      "text": "The Blue Pod's 27-volt backup battery was drained by miswiring, while the Yellow Pod's miswired Y103 solenoid valve only fired because a dead 9-volt SEM B battery disabled its opposing coil.",
+      "source": "https://www.csb.gov/assets/1/7/vol_2_final_version.pdf"
+    },
+    {
+      "text": "Effective compression buckled the 5.5-inch Grade S-135 drill pipe off-center inside the 18.75-inch Cameron BOP bore, causing the Blind Shear Ram to puncture the pipe and jam open.",
+      "source": "https://www.csb.gov/assets/1/7/vol_2_final_version.pdf"
+    },
+    {
+      "text": "The well flowed for 87 days; U.S. District Judge Carl Barbier ruled 4.0 million barrels exited the reservoir and 3.19 million barrels entered the Gulf net after capture.",
+      "source": "https://www.uscourts.gov/courts/laed/9092014RevisedFindingsofFactandConclusionsofLaw.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.bsee.gov/sites/bsee.gov/files/reports/safety/dwhfinal.pdf",
+      "label": "bsee.gov: dwhfinal"
+    },
+    {
+      "url": "https://www.csb.gov/assets/1/7/vol_2_final_version.pdf",
+      "label": "csb.gov: vol 2 final version"
+    },
+    {
+      "url": "https://www.uscourts.gov/courts/laed/9092014RevisedFindingsofFactandConclusionsofLaw.pdf",
+      "label": "uscourts.gov: 9092014RevisedFindingsofFactandConclusionsofLaw"
+    }
+  ],
+  "credits": [],
+  "hasArticle": true,
+  "hasResearch": true,
+  "transcript": [],
+  "exportedAt": "2026-12-16T01:06:16+00:00"
+}

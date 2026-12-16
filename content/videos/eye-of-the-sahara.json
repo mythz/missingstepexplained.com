@@ -1,0 +1,84 @@
+{
+  "slug": "eye-of-the-sahara",
+  "videoId": null,
+  "status": "draft",
+  "publishAt": "2027-01-03T17:00:00Z",
+  "publishedAt": null,
+  "title": "Why Is There a Giant Bullseye in the Sahara?",
+  "series": "impossible-places",
+  "summary": "The Eye of the Sahara is a 40 km bullseye of rock rings in Mauritania, once taken for an impact crater and now claimed as Atlantis. It is neither: it is a dome of rock layers pushed up by magma about 100 million years ago, with its top worn flat by erosion.",
+  "hook": "What draws a 40-kilometre bullseye on the Sahara, if it was not an asteroid or a lost city?",
+  "missingStep": "The rings were never built: they are the cut edges of rock layers. About 100 million years ago, rising magma pushed flat, stacked layers into a dome, and erosion later wore its top away. Slicing through a dome shows every layer as a ring, oldest in the middle, and hard quartzite layers stand up as ridges while soft ones wear into valleys.",
+  "takeaway": "The Eye of the Sahara is not a crater or a city but a cross-section through a buried dome, laid open by erosion.",
+  "durationS": null,
+  "tags": [],
+  "chapters": [],
+  "chaptersAreMoments": true,
+  "thumbnail": null,
+  "ogImage": null,
+  "keyFacts": [
+    {
+      "text": "The Richat Structure is a dome at least 40 km in diameter, with three nested rings of ridges whose layers dip outward at 10 to 20 degrees.",
+      "source": "https://doi.org/10.1130/G21542.1"
+    },
+    {
+      "text": "Coesite reported from the Richat in 1964 was shown in 1969 to be barite introduced by groundwater.",
+      "source": "https://doi.org/10.1126/science.166.3902.228"
+    },
+    {
+      "text": "A 1969 study found no evidence of shock metamorphism and concluded the Richat is a dome, not an impact structure.",
+      "source": "https://doi.org/10.1130/0016-7606(1969)80[1367:RASDMN]2.0.CO;2"
+    },
+    {
+      "text": "Carbonatite in the dome is dated to 99 plus or minus 5 million years by fission tracks, and the central breccia to 98.2 plus or minus 2.6 million years.",
+      "source": "https://doi.org/10.1130/G21542.1"
+    },
+    {
+      "text": "The central breccia, a collapsed hydrothermal cave system, is about 3 km across and at least 40 m thick.",
+      "source": "https://doi.org/10.1130/G21542.1"
+    },
+    {
+      "text": "By Plato's own figures the ringed citadel of Atlantis was 27 stadia, about 5 km, across.",
+      "source": "https://www.gutenberg.org/ebooks/1571"
+    },
+    {
+      "text": "In 2022 the IUGS named the Richat Structure one of its first 100 geological heritage sites.",
+      "source": "https://iugs-geoheritage.org/videos-pdfs/iugs_first_100_book_v2.pdf"
+    },
+    {
+      "text": "Most young sediment in the valleys of the eye was laid down between 15,000 and 8,000 years ago, during the African Humid Period.",
+      "source": "https://doi.org/10.1016/j.anthro.2011.12.001"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://doi.org/10.1130/G21542.1",
+      "label": "doi.org: G21542.1"
+    },
+    {
+      "url": "https://doi.org/10.1126/science.166.3902.228",
+      "label": "doi.org: science.166.3902.228"
+    },
+    {
+      "url": "https://doi.org/10.1130/0016-7606(1969)80[1367:RASDMN]2.0.CO;2",
+      "label": "doi.org: 0016 7606(1969)80[1367:RASDMN]2.0.CO"
+    },
+    {
+      "url": "https://www.gutenberg.org/ebooks/1571",
+      "label": "gutenberg.org"
+    },
+    {
+      "url": "https://iugs-geoheritage.org/videos-pdfs/iugs_first_100_book_v2.pdf",
+      "label": "iugs-geoheritage.org: iugs first 100 book v2"
+    },
+    {
+      "url": "https://doi.org/10.1016/j.anthro.2011.12.001",
+      "label": "doi.org: j.anthro.2011.12.001"
+    }
+  ],
+  "credits": [],
+  "hasArticle": true,
+  "hasResearch": true,
+  "transcript": [],
+  "exportedAt": "2026-12-16T06:11:34+00:00"
+}

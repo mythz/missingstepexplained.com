@@ -1,0 +1,92 @@
+{
+  "slug": "greenland-ice-iceland-green",
+  "videoId": null,
+  "status": "draft",
+  "publishAt": "2027-01-09T17:00:00Z",
+  "publishedAt": null,
+  "title": "Why Is Greenland Ice and Iceland Green?",
+  "series": "impossible-places",
+  "summary": "Greenland is about 80% ice and Iceland about 10%, yet latitude and ocean currents only explain why Greenland's coasts are colder, and those coasts are mostly free of ice. The ice sheet survives because its own 3 km height keeps its surface in cold air: it is a survivor of colder times that makes its own cold.",
+  "hook": "Why is Greenland buried under three kilometres of ice while its neighbour Iceland is mostly free of it?",
+  "missingStep": "The ice sheet makes its own cold. Air cools by roughly 6 °C per kilometre of height, and the ice surface stands more than 3 km up, so it sits in air about 19 °C colder than at sea level. Lowered to sea level, the same snow would melt every summer, as it does on Greenland's own coasts. Ice built in colder times survives by holding its own surface up in the cold, which is why a lost ice sheet might not grow back.",
+  "takeaway": "Greenland is icy because it was icy: its ice sheet is a survivor of colder times that keeps itself frozen by standing three kilometres tall.",
+  "durationS": null,
+  "tags": [],
+  "chapters": [],
+  "chaptersAreMoments": true,
+  "thumbnail": null,
+  "ogImage": null,
+  "keyFacts": [
+    {
+      "text": "The Greenland ice sheet covers about 1.7 million square kilometres, about 80% of the island, and would raise sea level by about 7.4 metres if it melted.",
+      "source": "https://nsidc.org/learn/parts-cryosphere/ice-sheets/ice-sheet-quick-facts"
+    },
+    {
+      "text": "Glaciers cover about 10% of Iceland; the largest, Vatnajökull, covered about 7,700 square kilometres in 2019.",
+      "source": "https://doi.org/10.3389/feart.2020.523646"
+    },
+    {
+      "text": "Nuuk and Reykjavík sit at the same latitude, yet over 1991 to 2020 Nuuk averaged about −0.9 °C a year and Reykjavík about 5.1 °C.",
+      "source": "https://en.wikipedia.org/wiki/Template:Reykjav%C3%ADk_weatherbox"
+    },
+    {
+      "text": "At Summit, about 3,200 metres up on the ice sheet, the 1991–2020 July average was −11.7 °C.",
+      "source": "https://en.wikipedia.org/wiki/Summit_Station_(Greenland)"
+    },
+    {
+      "text": "Sediment beneath the ice at Camp Century shows north-west Greenland was ice-free about 416,000 years ago.",
+      "source": "https://doi.org/10.1126/science.ade4248"
+    },
+    {
+      "text": "Glacial sediment from under 3 km of ice at Summit contains a willow bud, a poppy seed, fungi, wood and an insect's eye.",
+      "source": "https://doi.org/10.1073/pnas.2407465121"
+    },
+    {
+      "text": "The last of Iceland's ice-age ice sheet left the lowlands of northern Iceland about 11,800 years ago.",
+      "source": "https://doi.org/10.7554/eLife.87749"
+    },
+    {
+      "text": "About 22% of the ground beneath the Greenland ice sheet lies below sea level.",
+      "source": "https://doi.org/10.5194/tc-7-499-2013"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://nsidc.org/learn/parts-cryosphere/ice-sheets/ice-sheet-quick-facts",
+      "label": "nsidc.org: ice sheet quick facts"
+    },
+    {
+      "url": "https://doi.org/10.3389/feart.2020.523646",
+      "label": "doi.org: feart.2020.523646"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Template:Reykjav%C3%ADk_weatherbox",
+      "label": "Wikipedia: Template:Reykjavík weatherbox"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Summit_Station_(Greenland)",
+      "label": "Wikipedia: Summit Station (Greenland)"
+    },
+    {
+      "url": "https://doi.org/10.1126/science.ade4248",
+      "label": "doi.org: science.ade4248"
+    },
+    {
+      "url": "https://doi.org/10.1073/pnas.2407465121",
+      "label": "doi.org: pnas.2407465121"
+    },
+    {
+      "url": "https://doi.org/10.7554/eLife.87749",
+      "label": "doi.org: eLife.87749"
+    },
+    {
+      "url": "https://doi.org/10.5194/tc-7-499-2013",
+      "label": "doi.org: tc 7 499 2013"
+    }
+  ],
+  "credits": [],
+  "hasArticle": true,
+  "hasResearch": true,
+  "transcript": [],
+  "exportedAt": "2026-12-16T13:05:35+00:00"
+}
