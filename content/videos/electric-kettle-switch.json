@@ -1,0 +1,76 @@
+{
+  "slug": "electric-kettle-switch",
+  "videoId": null,
+  "status": "draft",
+  "publishAt": "2027-01-10T17:00:00Z",
+  "publishedAt": null,
+  "title": "How Does a Kettle Know When Water Boils?",
+  "series": "how-it-actually-works",
+  "summary": "A kettle can switch off because steam carries heat to a part hidden from the water. A small disc snaps and opens the heater circuit.",
+  "hook": "How does a kettle know when water boils if the switch is tucked away from the water?",
+  "missingStep": "Steam from the boiling water travels through a passage to a heat-sensitive switch. A shaped disc of two bonded metals snaps and mechanically opens the heater circuit.",
+  "takeaway": "The click is the sound of heat from the boil turning into a movement that cuts power.",
+  "durationS": null,
+  "tags": [],
+  "chapters": [],
+  "chaptersAreMoments": true,
+  "thumbnail": null,
+  "ogImage": null,
+  "keyFacts": [
+    {
+      "text": "Otter Controls published a design in 1983 with a steam duct molded into the kettle handle.",
+      "source": "https://patents.google.com/patent/GB2108825A/en"
+    },
+    {
+      "text": "The Bosch TWK7901GB manual says automatic shutoff requires the lid to be closed and the limescale filter fitted.",
+      "source": "https://media3.bosch-home.com/Documents/9001320815_A.pdf#page=6"
+    },
+    {
+      "text": "The Strix switch in EP1312290B1 links a dished bimetal disc to a lever that opens the heater contacts.",
+      "source": "https://patents.google.com/patent/EP1312290B1/en"
+    },
+    {
+      "text": "The design in GB2056777A uses a hot-spot sensor and a steam actuator that can each open the same contact pair.",
+      "source": "https://patents.google.com/patent/GB2056777A/en"
+    },
+    {
+      "text": "Pure water has a saturation pressure of about 101.4 kPa at 100 °C and 70.2 kPa at 90 °C.",
+      "source": "https://www.nist.gov/system/files/documents/srd/NISTIR5078-Tab1.pdf"
+    },
+    {
+      "text": "The Breville BKE825 guide lists five selectable temperature settings from 80 °C through 100 °C.",
+      "source": "https://assets.breville.com/Instruction-Booklets/ANZ/Kettles/BKE825_ANZ_IB_H17_WEB.pdf#page=8"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://patents.google.com/patent/GB2108825A/en",
+      "label": "patents.google.com: en"
+    },
+    {
+      "url": "https://media3.bosch-home.com/Documents/9001320815_A.pdf#page=6",
+      "label": "media3.bosch-home.com: 9001320815 A"
+    },
+    {
+      "url": "https://patents.google.com/patent/EP1312290B1/en",
+      "label": "patents.google.com: en"
+    },
+    {
+      "url": "https://patents.google.com/patent/GB2056777A/en",
+      "label": "patents.google.com: en"
+    },
+    {
+      "url": "https://www.nist.gov/system/files/documents/srd/NISTIR5078-Tab1.pdf",
+      "label": "nist.gov: NISTIR5078 Tab1"
+    },
+    {
+      "url": "https://assets.breville.com/Instruction-Booklets/ANZ/Kettles/BKE825_ANZ_IB_H17_WEB.pdf#page=8",
+      "label": "assets.breville.com: BKE825 ANZ IB H17 WEB"
+    }
+  ],
+  "credits": [],
+  "hasArticle": true,
+  "hasResearch": true,
+  "transcript": [],
+  "exportedAt": "2026-12-16T18:29:27+00:00"
+}
