@@ -1,0 +1,84 @@
+{
+  "slug": "great-molasses-flood-1919",
+  "videoId": null,
+  "status": "draft",
+  "publishAt": "2027-01-17T17:00:00Z",
+  "publishedAt": null,
+  "title": "Why a Tank of Molasses Exploded at 35 Miles Per Hour",
+  "series": "why-it-failed",
+  "summary": "In January 1919, a 50-foot steel tank in Boston burst and unleashed a 35-mile-per-hour wave of winter molasses. Brittle, half-thick steel triggered the rupture, while gravity-current inertia and rapid winter cooling turned a famously slow syrup into a lethal trap.",
+  "hook": "How could a tank of freezing January molasses—the literal symbol of slowness—burst like a bomb and race through Boston at 35 miles per hour?",
+  "missingStep": "The flood was governed by two opposite physical regimes in sequence. First, removing the wall around a 50-foot column of fluid 40 percent denser than water launched an inertia-dominated gravity current whose 35-mile-per-hour speed depended on height and gravity rather than viscosity. Then, as the warm Caribbean syrup spread thin across frozen winter streets, rapid cooling tripled its viscosity and locked victims in place like quicksand.",
+  "takeaway": "A five-story tank holding 13,000 tons of liquid is not a passive container; skipping steel thickness, metallurgy, and inspection turns even an everyday kitchen staple into a deadly weapon.",
+  "durationS": null,
+  "tags": [
+    "Great Molasses Flood",
+    "Boston Molasses Flood",
+    "1919",
+    "engineering disaster",
+    "why it failed",
+    "fluid dynamics",
+    "gravity current",
+    "brittle fracture",
+    "structural engineering",
+    "metallurgy",
+    "The Missing Step"
+  ],
+  "chapters": [],
+  "chaptersAreMoments": true,
+  "thumbnail": null,
+  "ogImage": null,
+  "keyFacts": [
+    {
+      "text": "The Purity Distilling tank at 529 Commercial Street stood 50 feet tall and 90 feet wide and held roughly 2.3 million U.S. gallons (8.7 million liters) of molasses weighing more than 13,400 short tons.",
+      "source": "https://www.sciencedaily.com/releases/2016/11/161121090721.htm"
+    },
+    {
+      "text": "Oversight was handled by company treasurer Arthur Jell with no engineering training, and the 50-foot tank was tested with only 6 inches of water before being painted reddish-brown to hide persistent leaks.",
+      "source": "https://www.cedengineering.ca/userfiles/LE2-010%20-%20The%20Molasses%20Flood%20of%201919%20and%20Other%20Ethical%20Failures%20in%20Engineering%20-%20CA.pdf"
+    },
+    {
+      "text": "On January 15, 1919, between 12:30 and 12:41 p.m., the tank ruptured into a wave up to 25 feet (7.6 meters) high traveling faster than 15 meters per second (about 35 miles per hour), killing 21 people and injuring about 150.",
+      "source": "https://www.sciencedaily.com/releases/2016/11/161121090721.htm"
+    },
+    {
+      "text": "Structural engineer Ronald Mayville's 2014 analysis found the 0.67-inch bottom ring was roughly half as thick as needed and failed at unreamed punched rivet holes above a 20.5-inch base manhole.",
+      "source": "https://www.cedengineering.ca/userfiles/LE2-010%20-%20The%20Molasses%20Flood%20of%201919%20and%20Other%20Ethical%20Failures%20in%20Engineering%20-%20CA.pdf"
+    },
+    {
+      "text": "The tank's low-manganese open-hearth steel had a ductile-to-brittle transition temperature up to 59 degrees Fahrenheit (15 degrees Celsius), leaving it brittle at Boston's 40-degree-Fahrenheit (4-degree-Celsius) midday air temperature.",
+      "source": "https://www.cedengineering.ca/userfiles/LE2-010%20-%20The%20Molasses%20Flood%20of%201919%20and%20Other%20Ethical%20Failures%20in%20Engineering%20-%20CA.pdf"
+    },
+    {
+      "text": "Harvard and APS fluid-dynamics experiments in 2016 showed shear-thinning was negligible in winter cold, while cooling blackstrap molasses from 10 degrees Celsius to 0 degrees Celsius triples its viscosity.",
+      "source": "https://www.sciencedaily.com/releases/2016/11/161121090721.htm"
+    },
+    {
+      "text": "On April 28, 1925, court auditor Hugh W. Ogden rejected the anarchist bomb defense and held U.S. Industrial Alcohol solely liable, leading to roughly $628,000 in settlements and stricter Professional Engineer plan-stamping laws.",
+      "source": "https://oldnorth.com/blog/the-1919-molasses-flood/"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.sciencedaily.com/releases/2016/11/161121090721.htm",
+      "label": "American Institute of Physics / ScienceDaily (Nov 21, 2016), \"Molasses creates a sticky situation\" (Sharp, Kennedy & Rubinstein, Harvard / APS DFD)"
+    },
+    {
+      "url": "https://www.cedengineering.ca/userfiles/LE2-010%20-%20The%20Molasses%20Flood%20of%201919%20and%20Other%20Ethical%20Failures%20in%20Engineering%20-%20CA.pdf",
+      "label": "Mark Rossow, P.E., Ph.D. (2022), CED Engineering LE2-010 (citing Ronald A. Mayville, Ph.D., P.E., 2014)"
+    },
+    {
+      "url": "https://vitabrevis.americanancestors.org/2019/01/the-great-molasses-flood",
+      "label": "Susan Donnelly, American Ancestors / Vita Brevis (Jan 15, 2019), \"The Great Molasses Flood\""
+    },
+    {
+      "url": "https://oldnorth.com/blog/the-1919-molasses-flood/",
+      "label": "Old North Church Historical Archive, \"The 1919 Molasses Flood\""
+    }
+  ],
+  "credits": [],
+  "hasArticle": true,
+  "hasResearch": true,
+  "transcript": [],
+  "exportedAt": "2026-12-17T15:17:18+00:00"
+}

@@ -1,0 +1,96 @@
+{
+  "slug": "citicorp-center-crisis",
+  "videoId": null,
+  "status": "draft",
+  "publishAt": "2027-01-14T17:00:00Z",
+  "publishedAt": null,
+  "title": "Why a 59-Story Skyscraper Almost Toppled in a Normal Storm",
+  "series": "why-it-failed",
+  "summary": "In 1978, Manhattan's 59-story Citicorp Center stood on four mid-face stilts that silently broke the building code's perpendicular-wind assumption, turning a 40% diagonal wind increase into a 160% overload on swapped bolted joints.",
+  "hook": "How did a 915-foot Manhattan skyscraper pass every building code and still stand with a 1-in-16 annual chance of collapsing in an ordinary storm?",
+  "missingStep": "Placing the four support stilts at the midpoints of each side instead of the corners broke the building code's hidden assumption that straight-on wind is always worst. A 45-degree quartering wind pushed two faces at once, raising diagonal chevron forces by 40 percent, and because constant downward gravity offsets most upward wind tension, that 40 percent jump multiplied net tension on the under-bolted joints by 160 percent.",
+  "takeaway": "Building codes are written for ordinary shapes; the moment you invent an extraordinary structure, you inherit the job of checking every assumption the code quietly took for granted.",
+  "durationS": null,
+  "tags": [
+    "Citicorp Center",
+    "William LeMessurier",
+    "engineering disaster",
+    "structural engineering",
+    "why it failed",
+    "skyscraper",
+    "quartering winds",
+    "tuned mass damper",
+    "Hurricane Ella",
+    "Diane Hartley",
+    "The Missing Step"
+  ],
+  "chapters": [],
+  "chaptersAreMoments": true,
+  "thumbnail": null,
+  "ogImage": null,
+  "keyFacts": [
+    {
+      "text": "Citicorp Center stood 59 stories and 915 feet tall on four 114-foot mid-side stilts, cantilevering all four corners 72 feet over St. Peter's Lutheran Church and a public plaza.",
+      "source": "https://www.asce.org/publications-and-news/civil-engineering-source/article/2025/09/09/an-inside-look-resolving-the-danger-surrounding-nycs-citicorp-tower"
+    },
+    {
+      "text": "The tower used a 410-ton concrete Tuned Mass Damper built by MTS Systems Corporation floating on an oil film on the 59th floor to cut wind sway by up to 50 percent.",
+      "source": "https://people.duke.edu/~hpgavin/cee421/citicorp1.htm"
+    },
+    {
+      "text": "During construction, more than 200 diagonal chevron joints were switched from full-penetration welds to bolts and classified as trusses rather than columns under AISC rules, cutting bolt counts roughly in half.",
+      "source": "https://www.engr.psu.edu/ae/thesis/failures/MKP/failures/failures.wikispaces.com/Citicorp_Center.html"
+    },
+    {
+      "text": "Princeton senior Diane Lee Hartley calculated higher quartering-wind stresses for her 1978 thesis and called LeMessurier's New York office, speaking with junior engineer Joel Weinstein.",
+      "source": "https://onlineethics.virginia.edu/cases/william-lemessurier-fifty-nine-story-crisis-lesson-professional-behavior"
+    },
+    {
+      "text": "Under 45-degree quartering winds, a 40 percent rise in chevron force became a 160 percent surge in net bolt tension, giving the weakest 30th-floor joint a 1-in-16 annual collapse risk without the damper.",
+      "source": "https://people.duke.edu/~hpgavin/cee421/citicorp1.htm"
+    },
+    {
+      "text": "During an 88-day New York City newspaper strike, Karl Koch Erecting Company secretly welded steel plates over more than 200 joints at night while Category 4 Hurricane Ella (140 mph, 956 mbar) threatened the East Coast before curving out to sea.",
+      "source": "https://www.nhc.noaa.gov/data/mwreview/1978.pdf"
+    },
+    {
+      "text": "Modern NIST Database-Assisted Design studies (2019–2020) later found that flat-face across-wind vortex shedding actually generates larger overturning moments than diagonal quartering winds.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8240665/"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://people.duke.edu/~hpgavin/cee421/citicorp1.htm",
+      "label": "Joseph Morgenstern, \"The Fifty-Nine-Story Crisis,\" The New Yorker (May 29, 1995)"
+    },
+    {
+      "url": "https://onlineethics.virginia.edu/cases/william-lemessurier-fifty-nine-story-crisis-lesson-professional-behavior",
+      "label": "Online Ethics Center (UVA), \"William LeMessurier — The Fifty-Nine-Story Crisis\""
+    },
+    {
+      "url": "https://www.asce.org/publications-and-news/civil-engineering-source/article/2025/09/09/an-inside-look-resolving-the-danger-surrounding-nycs-citicorp-tower",
+      "label": "ASCE Civil Engineering Source (2025), \"An inside look: Resolving the danger surrounding NYC's Citicorp Tower\""
+    },
+    {
+      "url": "https://www.researchgate.net/publication/331550376_Wind_Effects_on_a_Tall_Building_with_Square_Cross-Section_and_Mid-Side_Base_Columns_Database-Assisted_Design_Approach",
+      "label": "Park, Duthinh, Simiu, & Yeo (2019), ASCE Journal of Structural Engineering / NIST"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8240665/",
+      "label": "Dat Duthinh (2020), \"Blown away: Citicorp Center Tower repairs revisited\" (NIST / PMC)"
+    },
+    {
+      "url": "https://www.nhc.noaa.gov/data/mwreview/1978.pdf",
+      "label": "NOAA / NHC, Monthly Weather Review — Atlantic Hurricane Season of 1978"
+    },
+    {
+      "url": "https://www.engr.psu.edu/ae/thesis/failures/MKP/failures/failures.wikispaces.com/Citicorp_Center.html",
+      "label": "engr.psu.edu: Citicorp Center"
+    }
+  ],
+  "credits": [],
+  "hasArticle": true,
+  "hasResearch": true,
+  "transcript": [],
+  "exportedAt": "2026-12-17T15:02:48+00:00"
+}
