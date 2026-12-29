@@ -1,0 +1,64 @@
+{
+  "slug": "seat-belt-lock",
+  "videoId": null,
+  "status": "draft",
+  "publishAt": "2027-01-19T17:00:00Z",
+  "publishedAt": null,
+  "title": "Why Does a Seat Belt Lock When You Tug It?",
+  "series": "how-it-actually-works",
+  "summary": "A sudden tug can leave a flywheel a fraction of a turn behind. That tiny gap lets the reel drive its own lock.",
+  "hook": "Why can you reach across the whole car slowly but barely move when you tug the belt?",
+  "missingStep": "A small catch couples a turning wheel to a ring. The reel then turns the ring just far enough to swing a locking bar into the teeth of the spool. The bar transfers the load to the frame.",
+  "takeaway": "The same pull that draws out the strap can finish locking the reel.",
+  "durationS": null,
+  "tags": [],
+  "chapters": [],
+  "chaptersAreMoments": true,
+  "thumbnail": null,
+  "ogImage": null,
+  "keyFacts": [
+    {
+      "text": "A 1991 US patent describes two ways to trigger the same locking bar.",
+      "source": "https://patents.google.com/patent/US5014926A/en"
+    },
+    {
+      "text": "The locking bar engages 2 toothed wheels fixed to the spool.",
+      "source": "https://patents.google.com/patent/US5014926A/en"
+    },
+    {
+      "text": "A 2013 General Motors bulletin describes belts locking on steep San Francisco streets.",
+      "source": "https://static.nhtsa.gov/odi/tsbs/2013/SB-10068978-5448.pdf"
+    },
+    {
+      "text": "The US dynamic tests start with the webbing at 75 percent extension.",
+      "source": "https://www.law.cornell.edu/cfr/text/49/571.209"
+    },
+    {
+      "text": "The specified US 0.7 g test limits payout before locking to 25 millimetres.",
+      "source": "https://www.law.cornell.edu/cfr/text/49/571.209"
+    },
+    {
+      "text": "At no more than 0.3 g in the US low acceleration test, a withdrawal-sensitive reel must allow at least 51 millimetres before locking.",
+      "source": "https://www.law.cornell.edu/cfr/text/49/571.209"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://patents.google.com/patent/US5014926A/en",
+      "label": "patents.google.com: en"
+    },
+    {
+      "url": "https://static.nhtsa.gov/odi/tsbs/2013/SB-10068978-5448.pdf",
+      "label": "static.nhtsa.gov: SB 10068978 5448"
+    },
+    {
+      "url": "https://www.law.cornell.edu/cfr/text/49/571.209",
+      "label": "law.cornell.edu"
+    }
+  ],
+  "credits": [],
+  "hasArticle": true,
+  "hasResearch": true,
+  "transcript": [],
+  "exportedAt": "2026-12-29T08:54:30+00:00"
+}

@@ -1,0 +1,68 @@
+{
+  "slug": "gas-nozzle",
+  "videoId": null,
+  "status": "draft",
+  "publishAt": "2027-01-16T17:00:00Z",
+  "publishedAt": null,
+  "title": "Why Does a Gas Pump Click Off While You Still Squeeze?",
+  "series": "how-it-actually-works",
+  "summary": "A gas nozzle draws air in as gasoline pours out. When liquid blocks the air inlet, a latch releases the handle’s pivot and a spring shuts the valve.",
+  "hook": "Why does a gas pump click off while you’re still squeezing the handle?",
+  "missingStep": "The lever turns on a pin that can slide down. When the air supply stops during a fill, falling pressure trips a latch and the pin drops. The valve spring can then close the valve even with your hand still raised.",
+  "takeaway": "An early click can mean fuel reached the little air inlet while there was still space in the tank.",
+  "durationS": null,
+  "tags": [],
+  "chapters": [],
+  "chaptersAreMoments": true,
+  "thumbnail": null,
+  "ogImage": null,
+  "keyFacts": [
+    {
+      "text": "US rules limit motor vehicle gasoline dispensing to 10 gallons per minute.",
+      "source": "https://www.law.cornell.edu/cfr/text/40/1090.1550"
+    },
+    {
+      "text": "At that steady maximum rate, 1 US gallon takes 6 seconds.",
+      "source": "https://www.law.cornell.edu/cfr/text/40/1090.1550"
+    },
+    {
+      "text": "The outside diameter at the end of the gasoline nozzle may be at most 21.3 millimeters under the US rule.",
+      "source": "https://www.law.cornell.edu/cfr/text/40/1090.1550"
+    },
+    {
+      "text": "The same rule requires a straight section at least 63 millimeters long at the end.",
+      "source": "https://www.law.cornell.edu/cfr/text/40/1090.1550"
+    },
+    {
+      "text": "The retaining spring must end at least 76 millimeters from the tip.",
+      "source": "https://www.law.cornell.edu/cfr/text/40/1090.1550"
+    },
+    {
+      "text": "A patent issued on June 22, 1971 describes a movable lever support with 3 locking balls as one example.",
+      "source": "https://patents.google.com/patent/US3586071A/en"
+    },
+    {
+      "text": "A US patent granted on June 6, 2017 describes a nozzle that can also trip when a rolling ball blocks its air path.",
+      "source": "https://patents.google.com/patent/US9670052B2/en"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.law.cornell.edu/cfr/text/40/1090.1550",
+      "label": "law.cornell.edu"
+    },
+    {
+      "url": "https://patents.google.com/patent/US3586071A/en",
+      "label": "patents.google.com: en"
+    },
+    {
+      "url": "https://patents.google.com/patent/US9670052B2/en",
+      "label": "patents.google.com: en"
+    }
+  ],
+  "credits": [],
+  "hasArticle": true,
+  "hasResearch": true,
+  "transcript": [],
+  "exportedAt": "2026-12-29T08:59:14+00:00"
+}

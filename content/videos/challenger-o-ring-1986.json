@@ -1,0 +1,72 @@
+{
+  "slug": "challenger-o-ring-1986",
+  "videoId": null,
+  "status": "draft",
+  "publishAt": "2027-01-14T17:00:00Z",
+  "publishedAt": null,
+  "title": "Why One Rubber Ring Destroyed a Space Shuttle",
+  "series": "why-it-failed",
+  "summary": "Space Shuttle Challenger's right booster breached less than a second after ignition, yet flew for 56 more seconds on an accidental plug of molten rocket ash until record wind shear knocked it loose.",
+  "hook": "If Challenger's right Solid Rocket Booster breached at 0.678 seconds, how did it fly cleanly for almost a full minute before breaking apart at 73 seconds?",
+  "missingStep": "Under ignition pressure, the booster's steel tang-and-clevis joint rotated open faster than freezing Viton rubber could spring back, defeating both O-rings in less than a second. Molten aluminum-oxide slag from the solid propellant solidified inside the breach and sealed it for 56 seconds until record high-altitude wind shear flexed the casing and dislodged the plug at 58.788 seconds.",
+  "takeaway": "Surviving a known flaw repeatedly without understanding why it held is not proof of a safety margin.",
+  "durationS": null,
+  "tags": [],
+  "chapters": [],
+  "chaptersAreMoments": true,
+  "thumbnail": null,
+  "ogImage": null,
+  "keyFacts": [
+    {
+      "text": "High-speed launch cameras caught nine puffs of black smoke escaping the right Solid Rocket Booster aft field joint between T+0.678 and T+2.500 seconds.",
+      "source": "https://www.nasa.gov/history/rogersrep/v1ch3.htm"
+    },
+    {
+      "text": "Ambient air temperature at launch was 36 degrees Fahrenheit, while the shaded 300-degree side of the right aft field joint sat at an estimated 28 degrees Fahrenheit plus or minus 5 degrees.",
+      "source": "https://www.nasa.gov/history/rogersrep/v1ch4.htm"
+    },
+    {
+      "text": "Under roughly 1,000 pounds per square inch of ignition pressure, joint rotation widened the 0.004-inch tang-and-clevis gap to roughly 0.042 to 0.060 inches in under a second.",
+      "source": "https://www.nasa.gov/history/rogersrep/v1ch4.htm"
+    },
+    {
+      "text": "Raising the pre-launch leak-check stabilization pressure from 50 psi to 200 psi increased field-joint O-ring anomaly rates from 14 percent to 56 percent by blowing pinholes through the zinc chromate putty.",
+      "source": "https://www.nasa.gov/history/rogersrep/v1ch4.htm"
+    },
+    {
+      "text": "At T+58.788 seconds, record high-altitude wind shear dislodged the fragile aluminum-oxide slag plug, unleashing a continuous flame plume by T+59.262 seconds that breached the liquid hydrogen tank at T+64.660 seconds.",
+      "source": "https://www.nasa.gov/history/rogersrep/v1ch3.htm"
+    },
+    {
+      "text": "All four prior Space Shuttle flights below 66 degrees Fahrenheit suffered O-ring thermal distress, whereas all 16 zero-damage flights launched between 66 and 81 degrees Fahrenheit.",
+      "source": "https://doi.org/10.1080/01621459.1989.10478858"
+    },
+    {
+      "text": "Richard Feynman's Appendix F documented that working engineers estimated catastrophic Shuttle failure odds near 1 in 100 while NASA management claimed 1 in 100,000.",
+      "source": "https://www.nasa.gov/history/rogersrep/v2appf.htm"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.nasa.gov/history/rogersrep/v1ch3.htm",
+      "label": "nasa.gov: v1ch3"
+    },
+    {
+      "url": "https://www.nasa.gov/history/rogersrep/v1ch4.htm",
+      "label": "nasa.gov: v1ch4"
+    },
+    {
+      "url": "https://doi.org/10.1080/01621459.1989.10478858",
+      "label": "doi.org"
+    },
+    {
+      "url": "https://www.nasa.gov/history/rogersrep/v2appf.htm",
+      "label": "nasa.gov: v2appf"
+    }
+  ],
+  "credits": [],
+  "hasArticle": true,
+  "hasResearch": true,
+  "transcript": [],
+  "exportedAt": "2026-12-29T10:26:07+00:00"
+}

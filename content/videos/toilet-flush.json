@@ -1,0 +1,72 @@
+{
+  "slug": "toilet-flush",
+  "videoId": null,
+  "status": "draft",
+  "publishAt": "2027-01-13T17:00:00Z",
+  "publishedAt": null,
+  "title": "Why Does Adding Water Empty a Toilet?",
+  "series": "how-it-actually-works",
+  "summary": "A trickle can spill down the drain for minutes. A rush drives air out of the bend and starts a siphon that draws the bowl down.",
+  "hook": "Why can adding water leave less in a toilet bowl than you started with?",
+  "missingStep": "A surge drives enough air out of the descending passage to start a siphon. Falling water on the far side helps draw more over the bend even after the bowl drops below the spill level.",
+  "takeaway": "The bend sets the spill level, the siphon draws the pool below it and the refill restores the seal.",
+  "durationS": null,
+  "tags": [],
+  "chapters": [],
+  "chaptersAreMoments": true,
+  "thumbnail": null,
+  "ogImage": null,
+  "keyFacts": [
+    {
+      "text": "A gravity flush has 3 jobs in the design description, clearing waste, washing the bowl and restoring the pool.",
+      "source": "https://patents.google.com/patent/CA2735002A1/en"
+    },
+    {
+      "text": "A teaching example sends about 7.6 litres into the bowl in about 3 seconds.",
+      "source": "https://www.physics.hku.hk/~phys1055/lectures/chap02.html"
+    },
+    {
+      "text": "One experimental toilet design used 32 rim ports and a single jet outlet 30 millimetres across.",
+      "source": "https://patents.google.com/patent/US9487941B2/en"
+    },
+    {
+      "text": "In 2020 researchers reported tests using 100 polypropylene balls per run.",
+      "source": "https://journals.itb.ac.id/index.php/jets/article/download/11676/5210"
+    },
+    {
+      "text": "Each test ball measured 17.5 millimetres across and had a density of 910 kilograms per cubic metre.",
+      "source": "https://journals.itb.ac.id/index.php/jets/article/download/11676/5210"
+    },
+    {
+      "text": "The researchers metered 5.5 litres of water per test and averaged the ball count across 6 sets of experiments.",
+      "source": "https://journals.itb.ac.id/index.php/jets/article/download/11676/5210"
+    },
+    {
+      "text": "The simulation favoured pipe diameters of 50 to 53 millimetres for the geometry studied.",
+      "source": "https://journals.itb.ac.id/index.php/jets/article/download/11676/5210"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://patents.google.com/patent/CA2735002A1/en",
+      "label": "patents.google.com: en"
+    },
+    {
+      "url": "https://www.physics.hku.hk/~phys1055/lectures/chap02.html",
+      "label": "physics.hku.hk: chap02"
+    },
+    {
+      "url": "https://patents.google.com/patent/US9487941B2/en",
+      "label": "patents.google.com: en"
+    },
+    {
+      "url": "https://journals.itb.ac.id/index.php/jets/article/download/11676/5210",
+      "label": "journals.itb.ac.id"
+    }
+  ],
+  "credits": [],
+  "hasArticle": true,
+  "hasResearch": true,
+  "transcript": [],
+  "exportedAt": "2026-12-29T08:35:21+00:00"
+}
