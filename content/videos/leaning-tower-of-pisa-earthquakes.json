@@ -1,0 +1,85 @@
+{
+  "slug": "leaning-tower-of-pisa-earthquakes",
+  "videoId": null,
+  "status": "draft",
+  "publishAt": null,
+  "publishedAt": null,
+  "title": "Why Earthquakes Haven't Toppled the Leaning Tower of Pisa",
+  "series": "curiosities",
+  "summary": "The Leaning Tower of Pisa came through earthquakes that damaged buildings around it. The soft soil that made it lean also slowed its sway, moving it out of step with the strongest shaking.",
+  "hook": "How does a tower that can barely stand up survive an earthquake that breaks the buildings around it?",
+  "missingStep": "The soft soil slowed the tower's sway. Fixed to rock, the stiff tower would sway about three times a second, where the shaking expected at Pisa is strongest. On soft clay it rocks about once a second, and engineers calculate that the force on it falls by more than half.",
+  "takeaway": "In an earthquake, survival depends on rhythm as well as strength.",
+  "durationS": null,
+  "tags": [
+    "why doesn't the leaning tower of pisa fall",
+    "leaning tower of pisa earthquake",
+    "leaning tower of pisa",
+    "why is the leaning tower of pisa leaning",
+    "tower of pisa",
+    "how engineers saved the leaning tower of pisa",
+    "torre di pisa",
+    "soil structure interaction",
+    "resonance in buildings",
+    "natural period of a building",
+    "earthquake engineering",
+    "1846 pisa earthquake"
+  ],
+  "chapters": [],
+  "chaptersAreMoments": true,
+  "thumbnail": null,
+  "ogImage": null,
+  "keyFacts": [
+    {
+      "text": "Seven earthquakes of intensity 6 or more have been recorded in Pisa since the tower was completed around 1370.",
+      "source": "https://research-information.bris.ac.uk/ws/files/163835310/180522_paper_11598_Fiorentino_et_al.pdf"
+    },
+    {
+      "text": "The strongest, on 14 August 1846, collapsed a church vault in Pisa, but no damage was reported on the tower.",
+      "source": "https://research-information.bris.ac.uk/ws/files/163835310/180522_paper_11598_Fiorentino_et_al.pdf"
+    },
+    {
+      "text": "Instruments show that the tower sways about once per second.",
+      "source": "https://research-information.bris.ac.uk/ws/portalfiles/portal/183971374/181008_Pisa_manuscript_R1_GM.pdf"
+    },
+    {
+      "text": "With its base fixed, the tower's natural period would be about 0.35 seconds instead of more than 1 second.",
+      "source": "https://research-information.bris.ac.uk/ws/portalfiles/portal/183971374/181008_Pisa_manuscript_R1_GM.pdf"
+    },
+    {
+      "text": "Engineers calculate that soft soil cuts the sideways force on the tower by more than half.",
+      "source": "https://research-information.bris.ac.uk/ws/portalfiles/portal/183971374/181008_Pisa_manuscript_R1_GM.pdf"
+    },
+    {
+      "text": "In Mexico City in 1985, soft lake bed soil moved with a period of about 2 seconds, and many buildings of 6 to 17 storeys failed.",
+      "source": "https://nvlpubs.nist.gov/nistpubs/Legacy/BSS/nbsbuildingscience165.pdf"
+    },
+    {
+      "text": "Engineers reduced the tower's tilt by half a degree by removing soil between 1999 and 2001.",
+      "source": "https://www.jstage.jst.go.jp/article/sandf1995/43/5/43_5_63/_article"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://research-information.bris.ac.uk/ws/files/163835310/180522_paper_11598_Fiorentino_et_al.pdf",
+      "label": "research-information.bris.ac.uk: 180522 paper 11598 Fiorentino et al"
+    },
+    {
+      "url": "https://research-information.bris.ac.uk/ws/portalfiles/portal/183971374/181008_Pisa_manuscript_R1_GM.pdf",
+      "label": "research-information.bris.ac.uk: 181008 Pisa manuscript R1 GM"
+    },
+    {
+      "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/BSS/nbsbuildingscience165.pdf",
+      "label": "nvlpubs.nist.gov: nbsbuildingscience165"
+    },
+    {
+      "url": "https://www.jstage.jst.go.jp/article/sandf1995/43/5/43_5_63/_article",
+      "label": "jstage.jst.go.jp: article"
+    }
+  ],
+  "credits": [],
+  "hasArticle": true,
+  "hasResearch": true,
+  "transcript": [],
+  "exportedAt": "2026-12-30T03:03:58+00:00"
+}

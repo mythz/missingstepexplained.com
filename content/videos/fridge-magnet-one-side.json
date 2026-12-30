@@ -1,0 +1,97 @@
+{
+  "slug": "fridge-magnet-one-side",
+  "videoId": null,
+  "status": "draft",
+  "publishAt": null,
+  "publishedAt": null,
+  "title": "Why Does a Fridge Magnet Only Stick on One Side?",
+  "series": "how-it-actually-works",
+  "summary": "A flat fridge magnet holds on one face and slides off on the other. Hidden stripes are only half of the answer: sideways magnetism between them cancels the field on the back.",
+  "hook": "How can a magnet have a side that hardly works?",
+  "missingStep": "The gripping face has narrow stripes of north and south, but stripes alone would make both faces equally strong. Between the stripes, the magnetism lies sideways along the sheet. Its field adds to the stripes' field on one face and cancels it on the other.",
+  "takeaway": "A one-sided magnet is not missing a pole: its poles are all on one face, and its own magnetism cancels on the other.",
+  "durationS": null,
+  "tags": [
+    "why do fridge magnets only stick on one side",
+    "fridge magnet",
+    "refrigerator magnet",
+    "how do fridge magnets work",
+    "halbach array",
+    "halbach array explained",
+    "flexible magnet",
+    "one sided magnet",
+    "magnetic stripes",
+    "magnetic viewing film",
+    "ferrite magnet",
+    "magnetic field cancellation"
+  ],
+  "chapters": [],
+  "chaptersAreMoments": true,
+  "thumbnail": null,
+  "ogImage": null,
+  "keyFacts": [
+    {
+      "text": "One flexible fridge magnet scanned by researchers had a pattern that repeated every 3.2 mm, with stripes about 1.6 mm wide.",
+      "source": "https://iopscience.iop.org/article/10.1088/1361-6501/acde9b"
+    },
+    {
+      "text": "A 1970 loudspeaker patent describes a flexible ferrite sheet with a field on both faces when magnetised from both sides, and mostly on one face when magnetised from one side.",
+      "source": "https://patents.google.com/patent/US3674946A/en"
+    },
+    {
+      "text": "In the ideal turning pattern, one side of a magnet has almost no field and the other has double.",
+      "source": "https://patents.google.com/patent/US2981871A/en"
+    },
+    {
+      "text": "For one 0.76 mm flexible sheet, a gap of 0.25 mm cuts the typical pull from about 20 to about 5 ounces per square inch.",
+      "source": "https://www.arnoldmagnetics.com/wp-content/uploads/2017/10/Plastiform-1016-Magnetic-Strip-and-Sheeting-Datasheet.pdf"
+    },
+    {
+      "text": "Max Baermann's American patent on flexible magnets with alternating surface poles, filed on 31 October 1957, showed a version for sealing refrigerator doors.",
+      "source": "https://patents.google.com/patent/US2959832A/en"
+    },
+    {
+      "text": "John Mallinson published the one-sided effect in December 1973 under the title One-Sided Fluxes: A Magnetic Curiosity?",
+      "source": "https://doi.org/10.1109/TMAG.1973.1067714"
+    },
+    {
+      "text": "Two one-sided magnet rows with their strong faces together form an undulator, which shakes electron beams to make intense light.",
+      "source": "https://arxiv.org/abs/1103.1573"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://iopscience.iop.org/article/10.1088/1361-6501/acde9b",
+      "label": "iopscience.iop.org: acde9b"
+    },
+    {
+      "url": "https://patents.google.com/patent/US3674946A/en",
+      "label": "patents.google.com: en"
+    },
+    {
+      "url": "https://patents.google.com/patent/US2981871A/en",
+      "label": "patents.google.com: en"
+    },
+    {
+      "url": "https://www.arnoldmagnetics.com/wp-content/uploads/2017/10/Plastiform-1016-Magnetic-Strip-and-Sheeting-Datasheet.pdf",
+      "label": "arnoldmagnetics.com: Plastiform 1016 Magnetic Strip and Sheeting Datasheet"
+    },
+    {
+      "url": "https://patents.google.com/patent/US2959832A/en",
+      "label": "patents.google.com: en"
+    },
+    {
+      "url": "https://doi.org/10.1109/TMAG.1973.1067714",
+      "label": "doi.org: TMAG.1973.1067714"
+    },
+    {
+      "url": "https://arxiv.org/abs/1103.1573",
+      "label": "arxiv.org"
+    }
+  ],
+  "credits": [],
+  "hasArticle": true,
+  "hasResearch": false,
+  "transcript": [],
+  "exportedAt": "2026-12-30T04:10:08+00:00"
+}
