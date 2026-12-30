@@ -1,21 +1,57 @@
 {
   "slug": "zipper-slider",
-  "videoId": null,
-  "status": "draft",
-  "publishAt": "2026-12-20T17:00:00Z",
-  "publishedAt": null,
+  "videoId": "py5LzSFVd7M",
+  "status": "public",
+  "publishAt": "2026-12-30T17:00:33Z",
+  "publishedAt": "2026-12-30T17:00:33Z",
   "title": "How Does a Zipper Know Which Way to Zip?",
   "series": "how-it-actually-works",
   "summary": "A zipper slider joins two rows of teeth in one direction and splits the same seam in the other. The fixed fork inside it makes both movements possible.",
   "hook": "How can the same tiny slider lock two rows of teeth together and split them apart a second later?",
   "missingStep": "The slider guides the teeth through a fork. Its outside walls bring the two rows together when you close the zipper. Reverse the motion and the center divider sends the joined rows into separate branches.",
   "takeaway": "Your hand moves the guide, and the teeth hold the arrangement the guide leaves behind.",
-  "durationS": null,
-  "tags": [],
-  "chapters": [],
+  "durationS": 262,
+  "tags": [
+    "How Does a Zipper Know Which Way to Zip",
+    "science explained",
+    "explainer",
+    "The Missing Step"
+  ],
+  "chapters": [
+    {
+      "t": 15,
+      "title": null,
+      "image": "ch-01.webp"
+    },
+    {
+      "t": 50,
+      "title": null,
+      "image": "ch-02.webp"
+    },
+    {
+      "t": 88,
+      "title": null,
+      "image": "ch-03.webp"
+    },
+    {
+      "t": 126,
+      "title": null,
+      "image": "ch-04.webp"
+    },
+    {
+      "t": 163,
+      "title": null,
+      "image": "ch-05.webp"
+    },
+    {
+      "t": 201,
+      "title": null,
+      "image": "ch-06.webp"
+    }
+  ],
   "chaptersAreMoments": true,
-  "thumbnail": null,
-  "ogImage": null,
+  "thumbnail": "thumb.webp",
+  "ogImage": "og.jpg",
   "keyFacts": [
     {
       "text": "YKK divides the ordinary zipper mechanism into three main components: elements, slider and tape.",
@@ -56,16 +92,28 @@
       "label": "ykk.com"
     },
     {
-      "url": "https://patents.google.com/patent/US1219881A/en",
-      "label": "patents.google.com: en"
-    },
-    {
       "url": "https://ykkamericas.com/wp-content/uploads/2021/10/ykk-zipper-instruction-manual-compressed.pdf#page=3",
       "label": "ykkamericas.com: ykk zipper instruction manual compressed"
     },
     {
+      "url": "https://patents.google.com/patent/US1219881A/en",
+      "label": "patents.google.com: en"
+    },
+    {
+      "url": "https://patents.google.com/patent/EP2755521B1/en",
+      "label": "patents.google.com: en"
+    },
+    {
+      "url": "https://ykkamericas.com/choose-correct-zipper-handbag/",
+      "label": "ykkamericas.com: choose correct zipper handbag"
+    },
+    {
       "url": "https://patents.google.com/patent/US504038A/en",
       "label": "patents.google.com: en"
+    },
+    {
+      "url": "https://americanhistory.si.edu/collections/object/nmah_860486",
+      "label": "americanhistory.si.edu: nmah 860486"
     },
     {
       "url": "https://patents.google.com/patent/US1302606A/en",
@@ -80,5 +128,5 @@
   "hasArticle": true,
   "hasResearch": true,
   "transcript": [],
-  "exportedAt": "2026-12-14T06:01:17+00:00"
+  "exportedAt": "2026-12-30T17:03:27+00:00"
 }
