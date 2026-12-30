@@ -1,0 +1,80 @@
+{
+  "slug": "car-differential",
+  "videoId": "SNYxEChYWBo",
+  "status": "public",
+  "publishAt": "2026-12-23T17:00:29Z",
+  "publishedAt": "2026-12-23T17:00:29Z",
+  "title": "Why Your Car's Wheels Turn at Different Speeds",
+  "series": "how-it-actually-works",
+  "summary": "Follow a mark on each tire as a car turns a corner, then look inside the gears between the wheels.",
+  "hook": "How can the engine drive both wheels through a turn when the outside tire has farther to travel?",
+  "missingStep": "The small gears inside an open differential can spin on their own axes as the carrier turns. Relative to the carrier, the extra rotation one wheel gains is exactly what the other gives up.",
+  "takeaway": "",
+  "durationS": 307,
+  "tags": [
+    "car differential",
+    "open differential",
+    "how differential gears work",
+    "automotive engineering",
+    "how it actually works"
+  ],
+  "chapters": [
+    {
+      "t": 17,
+      "title": null,
+      "image": "ch-01.webp"
+    },
+    {
+      "t": 59,
+      "title": null,
+      "image": "ch-02.webp"
+    },
+    {
+      "t": 103,
+      "title": null,
+      "image": "ch-03.webp"
+    },
+    {
+      "t": 148,
+      "title": null,
+      "image": "ch-04.webp"
+    },
+    {
+      "t": 193,
+      "title": null,
+      "image": "ch-05.webp"
+    },
+    {
+      "t": 237,
+      "title": null,
+      "image": "ch-06.webp"
+    }
+  ],
+  "chaptersAreMoments": true,
+  "thumbnail": "thumb.webp",
+  "ogImage": "og.jpg",
+  "keyFacts": [],
+  "sources": [
+    {
+      "url": "https://mechanics.ju.se/MachineElements/transmissions.html#sec-tr-differential",
+      "label": "Applied Mechanics, Gear Transmissions"
+    },
+    {
+      "url": "https://www.govinfo.gov/content/pkg/GOVPUB-W-6dfc6e0375832e323235f7e009fd2f76/pdf/GOVPUB-W-6dfc6e0375832e323235f7e009fd2f76.pdf#page=85",
+      "label": "Automotive Power Transmission Units, TM 10-585"
+    },
+    {
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/11-1-rolling-motion",
+      "label": "OpenStax, University Physics"
+    },
+    {
+      "url": "https://archive.org/details/Aroundth1937",
+      "label": "Prelinger Archives, Around the Corner (1937)"
+    }
+  ],
+  "credits": [],
+  "hasArticle": false,
+  "hasResearch": false,
+  "transcript": [],
+  "exportedAt": "2026-12-30T04:50:13+00:00"
+}

@@ -1,0 +1,80 @@
+{
+  "slug": "noise-cancelling-headphones",
+  "videoId": "722yAGxVGss",
+  "status": "public",
+  "publishAt": "2026-12-20T17:00:39Z",
+  "publishedAt": "2026-12-20T17:00:39Z",
+  "title": "How Do Headphones Cancel Noise by Playing Sound?",
+  "series": "how-it-actually-works",
+  "summary": "Follow the sound from the cabin to your ear, then trace the second sound the headphones add to it.",
+  "hook": "Why can headphones quiet the drone of an airplane engine while you can still hear the person next to you?",
+  "missingStep": "The two pressure waves have to cancel at your ear. A small delay moves a low hum only a little way through its cycle. For a higher note, the same delay can move a crest right past the trough it was supposed to meet.",
+  "takeaway": "",
+  "durationS": 382,
+  "tags": [
+    "active noise cancellation",
+    "noise cancelling headphones",
+    "destructive interference",
+    "sound waves",
+    "how it actually works"
+  ],
+  "chapters": [
+    {
+      "t": 22,
+      "title": null,
+      "image": "ch-01.webp"
+    },
+    {
+      "t": 74,
+      "title": null,
+      "image": "ch-02.webp"
+    },
+    {
+      "t": 130,
+      "title": null,
+      "image": "ch-03.webp"
+    },
+    {
+      "t": 186,
+      "title": null,
+      "image": "ch-04.webp"
+    },
+    {
+      "t": 241,
+      "title": null,
+      "image": "ch-05.webp"
+    },
+    {
+      "t": 297,
+      "title": null,
+      "image": "ch-06.webp"
+    }
+  ],
+  "chaptersAreMoments": true,
+  "thumbnail": "thumb.webp",
+  "ogImage": "og.jpg",
+  "keyFacts": [],
+  "sources": [
+    {
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/16-5-interference-of-waves",
+      "label": "OpenStax, Interference of Waves"
+    },
+    {
+      "url": "https://www.mdpi.com/2076-3417/12/3/977",
+      "label": "An, Wu and Liu, Feedback Controller Optimization for Active Noise Control Headphones"
+    },
+    {
+      "url": "https://patents.google.com/patent/US2043416A/en",
+      "label": "Paul Lueg, U.S. Patent 2,043,416"
+    },
+    {
+      "url": "https://www.si.edu/object/nasm_A19880548000",
+      "label": "Smithsonian Institution, Rutan Voyager"
+    }
+  ],
+  "credits": [],
+  "hasArticle": false,
+  "hasResearch": false,
+  "transcript": [],
+  "exportedAt": "2026-12-30T04:50:18+00:00"
+}

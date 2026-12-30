@@ -1,21 +1,57 @@
 {
   "slug": "netherlands-below-sea-level",
-  "videoId": null,
-  "status": "draft",
-  "publishAt": "2026-12-31T17:00:00Z",
-  "publishedAt": null,
+  "videoId": "Eqmr-uBS0e4",
+  "status": "public",
+  "publishAt": "2026-12-27T17:00:04Z",
+  "publishedAt": "2026-12-27T17:00:04Z",
   "title": "The Dutch Sank Their Own Country",
   "series": "impossible-places",
   "summary": "A quarter of the Netherlands lies below sea level, but a thousand years ago the same land stood above the sea. Draining the peat to farm it made the ground shrink and rot away, lowering it by about 2.5 metres.",
   "hook": "How does a whole country end up below the sea, when a thousand years ago the same land stood above it?",
   "missingStep": "The land was not below the sea when people moved in: draining it made it sink. Drained peat shrinks, compacts and rots away into carbon dioxide, so the ground drops, and lower ground needs deeper drainage, which makes it drop again. Over a thousand years this loop lowered the Dutch coastal lowlands by about 2.5 metres, while the sea rose only about 0.3 metres relative to the land.",
   "takeaway": "The dikes and pumps are the response to the low land, not its cause: the Dutch lowered their own country by draining it.",
-  "durationS": null,
-  "tags": [],
-  "chapters": [],
+  "durationS": 399,
+  "tags": [
+    "The Dutch Sank Their Own Country",
+    "science explained",
+    "explainer",
+    "The Missing Step"
+  ],
+  "chapters": [
+    {
+      "t": 23,
+      "title": null,
+      "image": "ch-01.webp"
+    },
+    {
+      "t": 77,
+      "title": null,
+      "image": "ch-02.webp"
+    },
+    {
+      "t": 136,
+      "title": null,
+      "image": "ch-03.webp"
+    },
+    {
+      "t": 194,
+      "title": null,
+      "image": "ch-04.webp"
+    },
+    {
+      "t": 252,
+      "title": null,
+      "image": "ch-05.webp"
+    },
+    {
+      "t": 311,
+      "title": null,
+      "image": "ch-06.webp"
+    }
+  ],
   "chaptersAreMoments": true,
-  "thumbnail": null,
-  "ogImage": null,
+  "thumbnail": "thumb.webp",
+  "ogImage": "og.jpg",
   "keyFacts": [
     {
       "text": "26% of the Dutch land surface lies below sea level and 59% is susceptible to flooding.",
@@ -56,25 +92,61 @@
       "label": "pbl.nl: correction wording flood risks for the netherlands in ipcc report"
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Amsterdam_Ordnance_Datum",
+      "label": "Wikipedia: Amsterdam Ordnance Datum"
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Zuidplaspolder",
       "label": "Wikipedia: Zuidplaspolder"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/North_Sea_flood_of_1953",
+      "label": "Wikipedia: North Sea flood of 1953"
     },
     {
       "url": "https://doi.org/10.1007/s10040-016-1380-4",
       "label": "doi.org: s10040 016 1380 4"
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Flood_control_in_the_Netherlands",
+      "label": "Wikipedia: Flood control in the Netherlands"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Water_board_(Netherlands",
+      "label": "Wikipedia: Water board (Netherlands"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Kinderdijk",
+      "label": "Wikipedia: Kinderdijk"
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Haarlemmermeer",
       "label": "Wikipedia: Haarlemmermeer"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/North_Sea_flood_of_1953",
-      "label": "Wikipedia: North Sea flood of 1953"
+      "url": "https://en.wikipedia.org/wiki/Beemster",
+      "label": "Wikipedia: Beemster"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Jan_Leeghwater",
+      "label": "Wikipedia: Jan Leeghwater"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Afsluitdijk",
+      "label": "Wikipedia: Afsluitdijk"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/St._Elizabeth%27s_flood_(1421",
+      "label": "Wikipedia: St. Elizabeth's flood (1421"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Groningen_gas_field",
+      "label": "Wikipedia: Groningen gas field"
     }
   ],
   "credits": [],
   "hasArticle": true,
   "hasResearch": true,
   "transcript": [],
-  "exportedAt": "2026-12-14T07:31:48+00:00"
+  "exportedAt": "2026-12-30T04:50:17+00:00"
 }

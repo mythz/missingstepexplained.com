@@ -1,16 +1,16 @@
 {
   "slug": "vajont-dam",
-  "videoId": null,
-  "status": "draft",
-  "publishAt": "2026-12-27T17:00:00Z",
-  "publishedAt": null,
+  "videoId": "l6SKe1H4DEU",
+  "status": "public",
+  "publishAt": "2026-12-29T17:00:21Z",
+  "publishedAt": "2026-12-29T17:00:21Z",
   "title": "Why the Dam Didn't Break — And Still Wiped Out a Town",
   "series": "why-it-failed",
   "summary": "In 1963, a massive wave from the Vajont Reservoir wiped out Longarone in four minutes while the 261.6-meter concrete arch dam stood completely intact. Pressurized groundwater inside thin smectite clay seams floated a mountainside off its base and dropped its sliding friction toward zero.",
   "hook": "At 10:39 PM on October 9, 1963, a 70-meter wall of water erased an Italian valley town in four minutes — yet the world's tallest thin concrete arch dam stood right above the ruins without a single structural crack. If the dam didn't break, what unleashed the megatsunami?",
   "missingStep": "Raising the reservoir injected pressurized water into thin buried seams of smectite clay inside Monte Toc, lifting part of the mountain's weight off its frictional grip by Terzaghi's principle of effective stress. Once brittle rock bridges snapped and slip speed crossed a few centimeters per second, wet smectite velocity-weakening plunged basal friction toward zero, launching 260 to 270 million cubic meters of limestone into the lake in under 45 seconds.",
   "takeaway": "A structure can be an engineering masterpiece and still trigger a catastrophe if the living geology around it is treated as a passive container.",
-  "durationS": null,
+  "durationS": 500,
   "tags": [
     "Vajont Dam",
     "Vajont disaster",
@@ -22,10 +22,41 @@
     "Why It Failed",
     "The Missing Step"
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "t": 29,
+      "title": null,
+      "image": "ch-01.webp"
+    },
+    {
+      "t": 98,
+      "title": null,
+      "image": "ch-02.webp"
+    },
+    {
+      "t": 171,
+      "title": null,
+      "image": "ch-03.webp"
+    },
+    {
+      "t": 245,
+      "title": null,
+      "image": "ch-04.webp"
+    },
+    {
+      "t": 318,
+      "title": null,
+      "image": "ch-05.webp"
+    },
+    {
+      "t": 392,
+      "title": null,
+      "image": "ch-06.webp"
+    }
+  ],
   "chaptersAreMoments": true,
-  "thumbnail": null,
-  "ogImage": null,
+  "thumbnail": "thumb.webp",
+  "ogImage": "og.jpg",
   "keyFacts": [
     {
       "text": "The double-curved thin concrete Vajont Dam stood 261.60 meters tall with a crest just 3.40 meters thick (a 77-to-1 slenderness ratio) and survived five to eight times its design load without structural cracking.",
@@ -62,6 +93,14 @@
       "label": "damfailures.org: vajont dam italy 1963"
     },
     {
+      "url": "https://fondazionevajont.org/wp-content/uploads/2024/09/TIMELINE_VAJONT_inglese.pdf",
+      "label": "fondazionevajont.org: TIMELINE VAJONT inglese"
+    },
+    {
+      "url": "https://sociologica.unibo.it/article/view/23297/21222",
+      "label": "sociologica.unibo.it"
+    },
+    {
       "url": "http://people.3sr-grenoble.fr/users/bloret/enseee/ai/vaiont/Genevois-Ghirotti-2005.pdf",
       "label": "people.3sr-grenoble.fr: Genevois Ghirotti 2005"
     },
@@ -78,17 +117,25 @@
       "label": "researchgate.net"
     },
     {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11554770/",
+      "label": "pmc.ncbi.nlm.nih.gov: PMC11554770"
+    },
+    {
       "url": "https://www.aria.developpement-durable.gouv.fr/fiche_detaillee/23607_en/?lang=en",
       "label": "aria.developpement-durable.gouv.fr: 23607 en"
     },
     {
       "url": "https://www.unesco.org/en/memory-world/criminal-proceedings-vajont-dam-disaster",
       "label": "unesco.org: criminal proceedings vajont dam disaster"
+    },
+    {
+      "url": "https://polaris.irpi.cnr.it/9-ottobre-1963-il-disastro-del-vajont/",
+      "label": "polaris.irpi.cnr.it: 9 ottobre 1963 il disastro del vajont"
     }
   ],
   "credits": [],
   "hasArticle": true,
   "hasResearch": true,
   "transcript": [],
-  "exportedAt": "2026-12-14T04:26:55+00:00"
+  "exportedAt": "2026-12-30T04:50:21+00:00"
 }

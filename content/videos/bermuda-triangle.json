@@ -1,0 +1,131 @@
+{
+  "slug": "bermuda-triangle",
+  "videoId": "Gan1lW6Exgs",
+  "status": "public",
+  "publishAt": "2026-12-24T17:00:38Z",
+  "publishedAt": "2026-12-24T17:00:38Z",
+  "title": "Is the Bermuda Triangle Actually Dangerous?",
+  "series": "curiosities",
+  "summary": "A list of disappearances can grow for two very different reasons. More journeys can end badly, or more ships and planes can pass through the area.",
+  "hook": "What would you have to count to find out whether the Bermuda Triangle is unusually dangerous?",
+  "missingStep": "Count the crossings as well as the losses. To compare the risks in two regions, you need to know how many journeys were made in each over comparable periods and under similar conditions.",
+  "takeaway": "",
+  "durationS": 364,
+  "tags": [
+    "Is the Bermuda Triangle Actually Dangerous",
+    "science explained",
+    "explainer",
+    "The Missing Step"
+  ],
+  "chapters": [
+    {
+      "t": 21,
+      "title": null,
+      "image": "ch-01.webp"
+    },
+    {
+      "t": 70,
+      "title": null,
+      "image": "ch-02.webp"
+    },
+    {
+      "t": 123,
+      "title": null,
+      "image": "ch-03.webp"
+    },
+    {
+      "t": 177,
+      "title": null,
+      "image": "ch-04.webp"
+    },
+    {
+      "t": 230,
+      "title": null,
+      "image": "ch-05.webp"
+    },
+    {
+      "t": 283,
+      "title": null,
+      "image": "ch-06.webp"
+    }
+  ],
+  "chaptersAreMoments": true,
+  "thumbnail": "thumb.webp",
+  "ogImage": "og.jpg",
+  "keyFacts": [],
+  "sources": [
+    {
+      "url": "https://oceanservice.noaa.gov/facts/bermudatri.html",
+      "label": "oceanservice.noaa.gov: bermudatri"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Bermuda_Triangle",
+      "label": "Wikipedia: Bermuda Triangle"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Vincent_Gaddis",
+      "label": "Wikipedia: Vincent Gaddis"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Larry_Kusche",
+      "label": "Wikipedia: Larry Kusche"
+    },
+    {
+      "url": "https://skepticalinquirer.org/si/show/the_bermuda_triangle_mystery_delusion",
+      "label": "skepticalinquirer.org: the bermuda triangle mystery delusion"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Flight_19",
+      "label": "Wikipedia: Flight 19"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/USS_Cyclops",
+      "label": "Wikipedia: USS Cyclops"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/BSAA_Star_Tiger_disappearance",
+      "label": "Wikipedia: BSAA Star Tiger disappearance"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/BSAA_Star_Ariel_disappearance",
+      "label": "Wikipedia: BSAA Star Ariel disappearance"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/1948_Airborne_Transport_DC-3_disappearance",
+      "label": "Wikipedia: 1948 Airborne Transport DC 3 disappearance"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/SS_Marine_Sulphur_Queen",
+      "label": "Wikipedia: SS Marine Sulphur Queen"
+    },
+    {
+      "url": "https://oceanservice.noaa.gov/facts/gulfstreamspeed.html",
+      "label": "oceanservice.noaa.gov: gulfstreamspeed"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Pride_of_Baltimore",
+      "label": "Wikipedia: Pride of Baltimore"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/PortMiami",
+      "label": "Wikipedia: PortMiami"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Port_Everglades",
+      "label": "Wikipedia: Port Everglades"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Port_Canaveral",
+      "label": "Wikipedia: Port Canaveral"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Miami_International_Airport",
+      "label": "Wikipedia: Miami International Airport"
+    }
+  ],
+  "credits": [],
+  "hasArticle": false,
+  "hasResearch": false,
+  "transcript": [],
+  "exportedAt": "2026-12-30T04:50:12+00:00"
+}

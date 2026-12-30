@@ -1,16 +1,16 @@
 {
   "slug": "escalator-steps",
-  "videoId": "_pjZMaPmUMg",
-  "status": "deleted",
-  "publishAt": "2026-12-14T17:00:00Z",
-  "publishedAt": null,
+  "videoId": "mZ-z4uVs_iI",
+  "status": "public",
+  "publishAt": "2026-12-22T17:00:20Z",
+  "publishedAt": "2026-12-22T17:00:20Z",
   "title": "Why Escalator Steps Flatten Out",
   "series": "how-it-actually-works",
   "summary": "One orange step climbs, goes flat, and vanishes underneath the floor. Follow it around an escalator to see what its two guides do, why the last riser disappears, and where your weight goes.",
   "hook": "On every escalator, the staircase you ride flattens into a level floor just before the top and then slips out of sight under the comb plate. Each step is a rigid block. How does a staircase turn into a flat floor?",
   "missingStep": "Each step rides on two rollers running in two separate fixed tracks. Where the tracks run parallel on the incline, neighbouring steps sit at different heights and form a staircase. Near the landing, the tracks bring every step's tread to the same height, so the staircase becomes a flat row of plates before it disappears.",
   "takeaway": "",
-  "durationS": 323,
+  "durationS": 324,
   "tags": [
     "escalator",
     "how escalators work",
@@ -22,23 +22,28 @@
   "chapters": [
     {
       "t": 0,
-      "title": "Watch one step disappear"
+      "title": "Watch one step disappear",
+      "image": "ch-01.webp"
     },
     {
       "t": 63,
-      "title": "What changes at the top?"
+      "title": "What changes at the top?",
+      "image": "ch-02.webp"
     },
     {
       "t": 135,
-      "title": "Beneath the comb plate"
+      "title": "Beneath the comb plate",
+      "image": "ch-03.webp"
     },
     {
       "t": 225,
-      "title": "What actually holds you up?"
+      "title": "What actually holds you up?",
+      "image": "ch-04.webp"
     },
     {
       "t": 299,
-      "title": "A hidden guide you can hold"
+      "title": "A hidden guide you can hold",
+      "image": "ch-05.webp"
     }
   ],
   "chaptersAreMoments": false,
@@ -104,5 +109,5 @@
       "text": "Next time you step off, look for the last visible riser. It gets smaller before it disappears beside the comb. Look at how much motion is going on under that narrow strip of metal. Those rails do something a zipper does in your hand. A hidden guide controls how solid pieces come together. A zipper just does it one tooth at a time. Try pulling a closed zipper sideways. The teeth hold. But run the slider back and they come apart. That's where we'll look next."
     }
   ],
-  "exportedAt": "2026-12-14T03:09:27+00:00"
+  "exportedAt": "2026-12-30T04:50:15+00:00"
 }

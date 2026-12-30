@@ -1,0 +1,144 @@
+{
+  "slug": "sewing-machine-stitch",
+  "videoId": "yTmJ2aIFdo8",
+  "status": "public",
+  "publishAt": "2026-12-26T17:00:06Z",
+  "publishedAt": "2026-12-26T17:00:06Z",
+  "title": "How Does a Sewing Machine Make a Stitch?",
+  "series": "how-it-actually-works",
+  "summary": "Follow the amber needle thread and the white bobbin thread through a single lockstitch, from the first puncture to the moment the fabric moves forward.",
+  "hook": "The needle comes back out of the same hole it went in. Why doesn’t it pull the thread back out with it?",
+  "missingStep": "The needle rises a little before the hook arrives. That small movement leaves enough slack for a loop to open. The hook slips inside and carries the loop around the bobbin case. When the take-up lever draws the slack back, the two threads interlock inside the cloth.",
+  "takeaway": "",
+  "durationS": 307,
+  "tags": [
+    "How Does a Sewing Machine Make a Stitch",
+    "science explained",
+    "explainer",
+    "The Missing Step"
+  ],
+  "chapters": [
+    {
+      "t": 0,
+      "title": "Why doesn't the thread pull back out?",
+      "image": "ch-01.webp"
+    },
+    {
+      "t": 25,
+      "title": "Hand sewing vs machine sewing",
+      "image": "ch-02.webp"
+    },
+    {
+      "t": 54,
+      "title": "Why sewing machines need two threads",
+      "image": "ch-03.webp"
+    },
+    {
+      "t": 69,
+      "title": "Why the needle's eye is at the tip",
+      "image": "ch-04.webp"
+    },
+    {
+      "t": 115,
+      "title": "How the rotary hook catches the thread",
+      "image": "ch-05.webp"
+    },
+    {
+      "t": 141,
+      "title": "How the thread travels around the bobbin",
+      "image": "ch-06.webp"
+    },
+    {
+      "t": 181,
+      "title": "Elias Howe's 1846 sewing machine invention",
+      "image": "ch-07.webp"
+    },
+    {
+      "t": 224,
+      "title": "How the take-up lever tightens the stitch",
+      "image": "ch-08.webp"
+    },
+    {
+      "t": 244,
+      "title": "How feed dogs move the fabric",
+      "image": "ch-09.webp"
+    },
+    {
+      "t": 257,
+      "title": "Making 5,500 stitches per minute",
+      "image": "ch-10.webp"
+    },
+    {
+      "t": 280,
+      "title": "The hidden journey behind every stitch",
+      "image": "ch-11.webp"
+    }
+  ],
+  "chaptersAreMoments": false,
+  "thumbnail": "thumb.webp",
+  "ogImage": "og.jpg",
+  "keyFacts": [],
+  "sources": [
+    {
+      "url": "https://www.coats.com/en/info-hub/basic-stitch-types/",
+      "label": "coats.com: basic stitch types"
+    },
+    {
+      "url": "https://www.schmetz.com/en/household-needles/knowledge/needle-anatomy/",
+      "label": "schmetz.com: needle anatomy"
+    },
+    {
+      "url": "https://www.schmetzneedles.com/pages/sewing-machine-needle-dictionary",
+      "label": "schmetzneedles.com: sewing machine needle dictionary"
+    },
+    {
+      "url": "https://www.supsew.com/download/Singer/Singer%20206K25%20Service%20Manual.pdf#page=6",
+      "label": "supsew.com: Singer 206K25 Service Manual"
+    },
+    {
+      "url": "https://patents.google.com/patent/US3040681A/en",
+      "label": "patents.google.com: en"
+    },
+    {
+      "url": "https://patents.google.com/patent/US3693565A/en",
+      "label": "patents.google.com: en"
+    },
+    {
+      "url": "https://patents.google.com/patent/US4691650A/en",
+      "label": "patents.google.com: en"
+    },
+    {
+      "url": "https://patents.google.com/patent/US20240392485A1/en",
+      "label": "patents.google.com: en"
+    },
+    {
+      "url": "https://www.juki.co.jp/industrial_j/download_j/manual_j/ddl8700/menu/ddl8700/pdf/instruction_eg.pdf#page=11",
+      "label": "juki.co.jp: instruction eg"
+    },
+    {
+      "url": "https://www.brother-usa.com/-/media/brother/product-catalog-media/documents/2020/08/19/09/09/um_cs_8072_pc_2800_en_192.pdf#page=23",
+      "label": "brother-usa.com: um cs 8072 pc 2800 en 192"
+    },
+    {
+      "url": "https://www.juki.co.jp/industrial_j/download_j/manual_j/ddl8700/menu/ddl8700/pdf/instruction_eg.pdf#page=12",
+      "label": "juki.co.jp: instruction eg"
+    },
+    {
+      "url": "https://www.juki.co.jp/industrial_e/products_e/apparel_e/1needle_lock_e/detail.php?cd=DDL-8700_E",
+      "label": "juki.co.jp: detail.php"
+    },
+    {
+      "url": "https://patents.google.com/patent/US4750A/en",
+      "label": "patents.google.com: en"
+    },
+    {
+      "url": "https://americanhistory.si.edu/collections/object/nmah_630930",
+      "label": "americanhistory.si.edu: nmah 630930"
+    }
+  ],
+  "credits": [],
+  "hasArticle": false,
+  "hasResearch": true,
+  "transcript": [],
+  "exportedAt": "2026-12-30T04:50:19+00:00"
+}

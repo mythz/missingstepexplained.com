@@ -1,21 +1,52 @@
 {
   "slug": "train-wheels",
-  "videoId": null,
-  "status": "draft",
-  "publishAt": "2026-12-26T17:00:00Z",
-  "publishedAt": null,
+  "videoId": "kxGnzC1M5i4",
+  "status": "public",
+  "publishAt": "2026-12-28T17:00:30Z",
+  "publishedAt": "2026-12-28T17:00:30Z",
   "title": "How Can Train Wheels Turn If They're Locked Together?",
   "series": "how-it-actually-works",
   "summary": "The outside train wheel takes the longer route around a bend, yet both wheels turn together. A sideways shift lets them roll on different-sized circles.",
   "hook": "How can one train wheel travel farther than the other when both are locked to the same axle?",
   "missingStep": "A railway wheel has a range of possible rolling circles across its tread. As a conventional wheelset shifts towards the outside of a bend, the outer rail meets a larger circle and the inner rail a smaller one. The larger circle can cover more ground in the same turn.",
   "takeaway": "The axle sets the turn count, and the circle touching each rail sets the distance that turn can cover.",
-  "durationS": null,
+  "durationS": 382,
   "tags": [],
-  "chapters": [],
+  "chapters": [
+    {
+      "t": 22,
+      "title": null,
+      "image": "ch-01.webp"
+    },
+    {
+      "t": 74,
+      "title": null,
+      "image": "ch-02.webp"
+    },
+    {
+      "t": 130,
+      "title": null,
+      "image": "ch-03.webp"
+    },
+    {
+      "t": 186,
+      "title": null,
+      "image": "ch-04.webp"
+    },
+    {
+      "t": 241,
+      "title": null,
+      "image": "ch-05.webp"
+    },
+    {
+      "t": 297,
+      "title": null,
+      "image": "ch-06.webp"
+    }
+  ],
   "chaptersAreMoments": true,
-  "thumbnail": null,
-  "ogImage": null,
+  "thumbnail": "thumb.webp",
+  "ogImage": "og.jpg",
   "keyFacts": [
     {
       "text": "In the model, two paths 1.50 m apart differ by about 2.36 m through any circular 90° bend.",
@@ -80,5 +111,5 @@
   "hasArticle": true,
   "hasResearch": true,
   "transcript": [],
-  "exportedAt": "2026-12-14T11:31:06+00:00"
+  "exportedAt": "2026-12-30T04:50:20+00:00"
 }

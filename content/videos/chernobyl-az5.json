@@ -1,16 +1,16 @@
 {
   "slug": "chernobyl-az5",
-  "videoId": null,
-  "status": "draft",
-  "publishAt": "2026-12-30T17:00:00Z",
-  "publishedAt": null,
+  "videoId": "tasab7jn7eA",
+  "status": "public",
+  "publishAt": "2026-12-25T17:00:14Z",
+  "publishedAt": "2026-12-25T17:00:14Z",
   "title": "Why the Emergency Stop Button Blew Up Chernobyl",
   "series": "why-it-failed",
   "summary": "At 1:23:40 AM on April 26, 1986, pressing Chernobyl Unit 4's AZ-5 emergency shutdown switch triggered an explosion in three seconds. Shortened 4.5-meter graphite displacers expelled a 1.25-meter bottom water column all at once, turning the emergency brake into a localized accelerator.",
   "hook": "At 1:23:40 AM on April 26, 1986, inside Chernobyl Reactor 4, an engineer pressed AZ-5 — the reactor's emergency shutdown button — with zero alarms ringing, and three seconds later the core blew apart. How does pressing the emergency brake on a nuclear reactor turn it into an explosion?",
   "missingStep": "Every top-entry RBMK control rod except 12 automatic rods carried a 4.5-meter graphite displacer hanging above a 1.25-meter column of neutron-absorbing water at the bottom of the 7-meter core. When operators pressed AZ-5 with roughly 140 top-entry rods fully withdrawn and coolant sitting right at its boiling point, the descending graphite tips expelled that bottom water column over the first 3.1 seconds. That localized positive scram surge flashed the bottom coolant into steam, engaging the reactor's +5.0 beta positive void coefficient and driving Unit 4 past prompt criticality before the boron-carbide absorbers could ever reach the bottom.",
   "takeaway": "An emergency shutdown system is only as safe as its worst-case physics, and a hidden design flaw withheld from operators turns their last line of defense into the trigger.",
-  "durationS": null,
+  "durationS": 547,
   "tags": [
     "Chernobyl",
     "AZ-5",
@@ -23,10 +23,41 @@
     "Why It Failed",
     "The Missing Step"
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "t": 32,
+      "title": null,
+      "image": "ch-01.webp"
+    },
+    {
+      "t": 107,
+      "title": null,
+      "image": "ch-02.webp"
+    },
+    {
+      "t": 187,
+      "title": null,
+      "image": "ch-03.webp"
+    },
+    {
+      "t": 268,
+      "title": null,
+      "image": "ch-04.webp"
+    },
+    {
+      "t": 349,
+      "title": null,
+      "image": "ch-05.webp"
+    },
+    {
+      "t": 429,
+      "title": null,
+      "image": "ch-06.webp"
+    }
+  ],
   "chaptersAreMoments": true,
-  "thumbnail": null,
-  "ogImage": null,
+  "thumbnail": "thumb.webp",
+  "ogImage": "og.jpg",
   "keyFacts": [
     {
       "text": "Chernobyl Unit 4's RBMK-1000 core measured 11.8 meters across by 7.0 meters tall, with roughly 1,700 tonnes of solid graphite moderator, 1,661 pressure tubes (1,659 fueled), and 211 boron-carbide control rods.",
@@ -63,8 +94,20 @@
       "label": "www-pub.iaea.org: Pub913e web"
     },
     {
+      "url": "http://www.rri.kyoto-u.ac.jp/NSRG/reports/kr79/kr79pdf/kr79.pdf",
+      "label": "rri.kyoto-u.ac.jp: kr79"
+    },
+    {
+      "url": "https://world-nuclear.org/information-library/appendices/chernobyl-accident-appendix-1-sequence-of-events",
+      "label": "world-nuclear.org: chernobyl accident appendix 1 sequence of events"
+    },
+    {
       "url": "https://www.tandfonline.com/doi/full/10.1080/00295450.2017.1384269",
       "label": "tandfonline.com"
+    },
+    {
+      "url": "https://world-nuclear.org/information-library/appendices/rbmk-reactors",
+      "label": "world-nuclear.org: rbmk reactors"
     },
     {
       "url": "https://www.unscear.org/unscear/uploads/documents/publications/UNSCEAR_2008_Annex-D-CORR.pdf",
@@ -75,5 +118,5 @@
   "hasArticle": true,
   "hasResearch": true,
   "transcript": [],
-  "exportedAt": "2026-12-14T11:18:16+00:00"
+  "exportedAt": "2026-12-30T04:50:14+00:00"
 }
