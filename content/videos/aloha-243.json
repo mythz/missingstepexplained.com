@@ -1,16 +1,16 @@
 {
   "slug": "aloha-243",
-  "videoId": null,
-  "status": "draft",
-  "publishAt": "2027-01-02T17:00:00Z",
-  "publishedAt": null,
+  "videoId": "jCjE3LXnWtA",
+  "status": "public",
+  "publishAt": "2026-12-31T17:00:28Z",
+  "publishedAt": "2026-12-31T17:00:28Z",
   "title": "Why a Boeing 737's Roof Peeled Off at 24,000 Feet",
   "series": "why-it-failed",
   "summary": "On April 28, 1988, an 18-foot section of a fail-safe Boeing 737's roof peeled off at 24,000 feet over Hawaii. The culprit wasn't one giant crack—it was dozens of microscopic rivet cracks linking up simultaneously to overwhelm the aircraft's 10-inch tear straps.",
   "hook": "Modern airliners have thick tear straps spaced every ten inches specifically to stop a fuselage crack from unzipping the cabin—so how did an 18-foot section of Aloha Airlines Flight 243's roof peel off in an instant at 24,000 feet?",
   "missingStep": "Widespread Fatigue Damage, specifically Multi-Site Damage, broke aviation's fail-safe assumption. Tear straps were engineered to arrest one crack growing into solid metal, but 89,680 pressurization cycles on a disbonded cold-cure lap joint grew dozens of tiny micro-cracks simultaneously along adjacent knife-edge rivet holes. When their plastic zones touched and linked up like perforations on a sheet of postage stamps, the crack jumped straight across the 10-inch tear straps and dropped cabin strength below operating pressure.",
   "takeaway": "A safety backup built to stop one big failure can collapse instantly against a hundred tiny ones happening in the same place at the same time.",
-  "durationS": null,
+  "durationS": 526,
   "tags": [
     "Aloha Airlines Flight 243",
     "Boeing 737",
@@ -21,10 +21,41 @@
     "Why It Failed",
     "The Missing Step"
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "t": 30,
+      "title": null,
+      "image": "ch-01.webp"
+    },
+    {
+      "t": 103,
+      "title": null,
+      "image": "ch-02.webp"
+    },
+    {
+      "t": 180,
+      "title": null,
+      "image": "ch-03.webp"
+    },
+    {
+      "t": 258,
+      "title": null,
+      "image": "ch-04.webp"
+    },
+    {
+      "t": 335,
+      "title": null,
+      "image": "ch-05.webp"
+    },
+    {
+      "t": 412,
+      "title": null,
+      "image": "ch-06.webp"
+    }
+  ],
   "chaptersAreMoments": true,
-  "thumbnail": null,
-  "ogImage": null,
+  "thumbnail": "thumb.webp",
+  "ogImage": "og.jpg",
   "keyFacts": [
     {
       "text": "Boeing 737-200 N73711 had logged 35,496 flight hours but 89,680 flight cycles—the second-highest cycle count in the worldwide 737 fleet, averaging just 23.7 minutes per flight.",
@@ -57,16 +88,28 @@
   ],
   "sources": [
     {
-      "url": "https://www.faa.gov/lessons_learned/transport_airplane/accidents/N73711",
-      "label": "faa.gov: N73711"
-    },
-    {
       "url": "https://libraryonline.erau.edu/online-full-text/ntsb/aircraft-accident-reports/AAR89-03.pdf",
       "label": "libraryonline.erau.edu: AAR89 03"
     },
     {
+      "url": "https://www.faa.gov/lessons_learned/transport_airplane/accidents/N73711",
+      "label": "faa.gov: N73711"
+    },
+    {
+      "url": "https://ntrs.nasa.gov/api/citations/19980018329/downloads/19980018329.pdf",
+      "label": "ntrs.nasa.gov"
+    },
+    {
       "url": "https://ntrs.nasa.gov/api/citations/19950013072/downloads/19950013072.pdf?attachment=true",
       "label": "ntrs.nasa.gov"
+    },
+    {
+      "url": "https://the.honoluluadvertiser.com/2001/Jan/18/118localnews1.html",
+      "label": "the.honoluluadvertiser.com: 118localnews1"
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2010/11/15/2010-28363/aging-airplane-program-widespread-fatigue-damage",
+      "label": "federalregister.gov: aging airplane program widespread fatigue damage"
     },
     {
       "url": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-C/part-26/subpart-C/section-26.21",
@@ -77,5 +120,5 @@
   "hasArticle": true,
   "hasResearch": true,
   "transcript": [],
-  "exportedAt": "2026-12-15T15:08:26+00:00"
+  "exportedAt": "2026-12-31T17:03:58+00:00"
 }
