@@ -1,16 +1,16 @@
 {
   "slug": "536-ad",
-  "videoId": null,
-  "status": "draft",
-  "publishAt": "2027-01-05T17:00:00Z",
-  "publishedAt": null,
+  "videoId": "8HMDpePt8Q4",
+  "status": "public",
+  "publishAt": "2027-01-01T17:00:31Z",
+  "publishedAt": "2027-01-01T17:00:31Z",
   "title": "Why 536 AD Was the Worst Year in Human History",
   "series": "curiosities",
   "summary": "In 536 AD, the sun dimmed to the brightness of the moon for 18 months, triggering the coldest decade in 2,000 years. A single volcano's haze clears in one to three years—what locked Eurasia into a century of cold was a compound volcanic triple-punch amplified by ocean cooling and a 200-kilometer expansion of reflective Arctic sea ice.",
   "hook": "Ask anyone for the worst year in human history and they will say 1348 or 1918—so why do historians and climate scientists point to 536 AD, when the sun dimmed for 18 months and parts of Eurasia didn't warm back up for a century?",
   "missingStep": "Stratospheric sulfate aerosols from a single volcano fall out within one to three years, so 536 AD alone should have faded by 538. The missing step was compound timing plus a planetary feedback loop: before Earth's oceans could warm back up, a massive tropical eruption struck in 540 AD (and another in 547 AD), chilling North Atlantic heat transport and pushing bright, reflective Arctic sea ice up to 200 kilometers farther south. That sea-ice mirror bounced sunlight back into space for decades—and combined with later eruptions and a seventh-century solar minimum to lock in the Late Antique Little Ice Age until roughly 660 AD.",
   "takeaway": "Earth's climate does not just react to how big a shock is—it reacts to whether the next shock hits before the oceans and ice have time to bounce back.",
-  "durationS": null,
+  "durationS": 442,
   "tags": [
     "536 AD",
     "worst year in history",
@@ -21,10 +21,41 @@
     "Fimbulwinter",
     "The Missing Step"
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "t": 25,
+      "title": null,
+      "image": "ch-01.webp"
+    },
+    {
+      "t": 86,
+      "title": null,
+      "image": "ch-02.webp"
+    },
+    {
+      "t": 151,
+      "title": null,
+      "image": "ch-03.webp"
+    },
+    {
+      "t": 216,
+      "title": null,
+      "image": "ch-04.webp"
+    },
+    {
+      "t": 280,
+      "title": null,
+      "image": "ch-05.webp"
+    },
+    {
+      "t": 345,
+      "title": null,
+      "image": "ch-06.webp"
+    }
+  ],
   "chaptersAreMoments": true,
-  "thumbnail": null,
-  "ogImage": null,
+  "thumbnail": "thumb.webp",
+  "ogImage": "og.jpg",
   "keyFacts": [
     {
       "text": "Byzantine historian Procopius recorded in 536 AD that the sun gave forth its light without brightness, like the moon, for the whole year, while Cassiodorus in Italy described summer without heat and bodies casting no midday shadows.",
@@ -61,8 +92,20 @@
       "label": "loebclassics.com: pb LCL081.329.xml"
     },
     {
+      "url": "https://www.gutenberg.org/files/18590/18590-h/18590-h.htm",
+      "label": "gutenberg.org: 18590 h"
+    },
+    {
+      "url": "https://www.researchgate.net/publication/277510231_The_Mystery_Cloud_of_536_CE_in_the_Mediterranean_Sources",
+      "label": "researchgate.net: 277510231 The Mystery Cloud of 536 CE in the Mediterranean Sources"
+    },
+    {
       "url": "https://www.nature.com/articles/ngeo2652",
       "label": "nature.com: ngeo2652"
+    },
+    {
+      "url": "https://www.researchgate.net/publication/329469072_Frost_rings_in_1627_BC_and_AD_536_in_subfossil_pinewood_from_Finnish_Lapland",
+      "label": "researchgate.net"
     },
     {
       "url": "https://www.repository.cam.ac.uk/bitstreams/41f04f76-8944-40e4-97b6-9879034f040d/download",
@@ -73,21 +116,33 @@
       "label": "cp.copernicus.org"
     },
     {
-      "url": "https://www.pnas.org/doi/10.1073/pnas.2003008117",
-      "label": "pnas.org: pnas.2003008117"
-    },
-    {
       "url": "https://www.cambridge.org/core/journals/antiquity/article/alpine-icecore-evidence-for-the-transformation-of-the-european-monetary-system-ad-640670/0727B4230C5DA92634B6251B9FBD3898",
       "label": "cambridge.org: 0727B4230C5DA92634B6251B9FBD3898"
     },
     {
+      "url": "https://www.pnas.org/doi/10.1073/pnas.2003008117",
+      "label": "pnas.org: pnas.2003008117"
+    },
+    {
       "url": "https://www.pnas.org/doi/10.1073/pnas.1903797116",
       "label": "pnas.org: pnas.1903797116"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7192389/",
+      "label": "pmc.ncbi.nlm.nih.gov: PMC7192389"
+    },
+    {
+      "url": "https://www.cambridge.org/core/journals/antiquity/article/twilight-of-the-gods-the-dust-veil-event-of-ad-536-in-critical-perspective/4FABB859643B4B4213B97D0F98ED8D85",
+      "label": "cambridge.org: 4FABB859643B4B4213B97D0F98ED8D85"
+    },
+    {
+      "url": "https://www.frontiersin.org/journals/ecology-and-evolution/articles/10.3389/fevo.2022.911780/full",
+      "label": "frontiersin.org: full"
     }
   ],
   "credits": [],
   "hasArticle": true,
   "hasResearch": true,
   "transcript": [],
-  "exportedAt": "2026-12-15T15:51:49+00:00"
+  "exportedAt": "2027-01-01T17:03:16+00:00"
 }
